@@ -1,0 +1,1148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     viewBox="0 0 1240 936"
+     width="1240"
+     height="936"
+     role="img"
+     aria-label="Physical IC layout of a 4-bit thermometer-coded 3-turn octagonal LC DCO">
+
+  <defs>
+    <style>
+      .font-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .font-mono { font-family: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      .title-main { font-size: 19px; font-weight: 700; fill: #0f172a; letter-spacing: -0.2px; }
+      .title-sub { font-size: 11.5px; font-weight: 500; fill: #475569; }
+      .card-hdr { font-size: 11px; font-weight: 700; fill: #0f172a; letter-spacing: 0.6px; }
+      .card-sub { font-size: 10px; font-weight: 500; fill: #64748b; }
+      .axis-lbl { font-size: 9px; font-weight: 600; fill: #64748b; }
+      .callout-lbl { font-size: 10px; font-weight: 600; fill: #1e293b; }
+      .callout-sub { font-size: 9px; font-weight: 500; fill: #64748b; }
+      .cell-id { font-size: 8.5px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .port-lbl { font-size: 10px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .block-lbl { font-size: 10px; font-weight: 700; fill: #0f172a; text-anchor: middle; }
+      .leg-name { font-size: 10.5px; font-weight: 700; fill: #1e293b; }
+      .leg-desc { font-size: 9.5px; font-weight: 400; fill: #475569; }
+      .schem-lbl { font-size: 9.5px; font-weight: 600; fill: #1e293b; }
+      .schem-sub { font-size: 8.5px; font-weight: 500; fill: #475569; }
+    </style>
+
+    <!-- Subtle drop shadow for side reference cards -->
+    <filter id="card-shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2.5" flood-color="#0f172a" flood-opacity="0.06"/>
+    </filter>
+
+    <!-- Minor 20px and Major 100px CAD Layout Grid -->
+    <pattern id="cad-grid-minor" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#edf2f7" stroke-width="0.7"/>
+    </pattern>
+    <pattern id="cad-grid" width="100" height="100" patternUnits="userSpaceOnUse">
+      <rect width="100" height="100" fill="url(#cad-grid-minor)"/>
+      <path d="M 100 0 L 0 0 0 100" fill="none" stroke="#dbe3ee" stroke-width="0.9"/>
+    </pattern>
+
+    <!-- UTM (M9) Gold Metallic Diagonal Hatch -->
+    <pattern id="utm-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#92400e" stroke-width="1.3" stroke-opacity="0.22"/>
+    </pattern>
+
+    <!-- M8 Cobalt Cross Hatch -->
+    <pattern id="m8-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#0c2d4d" stroke-width="1.1" stroke-opacity="0.24"/>
+    </pattern>
+
+    <!-- M7 Cerulean Fine Hatch -->
+    <pattern id="m7-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#0c4a6e" stroke-width="0.9" stroke-opacity="0.22"/>
+    </pattern>
+
+    <!-- Guard Ring P+/N+ Isolation Hatch -->
+    <pattern id="guard-hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="6" height="6" fill="#d1fae5" fill-opacity="0.75"/>
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#059669" stroke-width="1.2" stroke-opacity="0.45"/>
+    </pattern>
+
+    <!-- Reusable 3x3 Via Array (centered at 0,0) -->
+    <g id="via-3x3">
+      <rect x="-5.5" y="-5.5" width="2.8" height="2.8" fill="#0f172a" stroke="#ffffff" stroke-width="0.45"/>
+      <rect x="-1.4" y="-5.5" width="2.8" height="2.8" fill="#0f172a" stroke="#ffffff" stroke-width="0.45"/>
+      <rect x="2.7"  y="-5.5" width="2.8" height="2.8" fill="#0f172a" stroke="#ffffff" stroke-width="0.45"/>
+      <rect x="-5.5" y="-1.4" width="2.8" height="2.8" fill="#0f172a" stroke="#ffffff" stroke-width="0.45"/>
+      <rect x="-1.4" y="-1.4" width="2.8" height="2.8" fill="#0f172a" stroke="#ffffff" stroke-width="0.45"/>
+      <rect x="2.7"  y="-1.4" width="2.8" height="2.8" fill="#0f172a" stroke="#ffffff" stroke-width="0.45"/>
+      <rect x="-5.5" y="2.7"  width="2.8" height="2.8" fill="#0f172a" stroke="#ffffff" stroke-width="0.45"/>
+      <rect x="-1.4" y="2.7"  width="2.8" height="2.8" fill="#0f172a" stroke="#ffffff" stroke-width="0.45"/>
+      <rect x="2.7"  y="2.7"  width="2.8" height="2.8" fill="#0f172a" stroke="#ffffff" stroke-width="0.45"/>
+    </g>
+
+    <!-- Reusable 2x2 Via Array (centered at 0,0) -->
+    <g id="via-2x2">
+      <rect x="-3.4" y="-3.4" width="2.6" height="2.6" fill="#0f172a" stroke="#ffffff" stroke-width="0.4"/>
+      <rect x="0.8"  y="-3.4" width="2.6" height="2.6" fill="#0f172a" stroke="#ffffff" stroke-width="0.4"/>
+      <rect x="-3.4" y="0.8"  width="2.6" height="2.6" fill="#0f172a" stroke="#ffffff" stroke-width="0.4"/>
+      <rect x="0.8"  y="0.8"  width="2.6" height="2.6" fill="#0f172a" stroke="#ffffff" stroke-width="0.4"/>
+    </g>
+
+    <!-- Reusable Differential Switched-Capacitor Unit Cell (96x44 centered at 0,0) -->
+    <!-- Connects adjacent M7 vertical tank rails at x = -55 and x = +55 (inner edges at -50 and +50) -->
+    <g id="unit-cap-cell">
+      <!-- Subtle Cell Boundary -->
+      <rect x="-48" y="-22" width="96" height="44" rx="2" fill="#ffffff" fill-opacity="0.82" stroke="#cbd5e1" stroke-width="0.7"/>
+
+      <!-- Left M7-to-M6 Tie & Via Strip -->
+      <rect x="-53" y="-14" width="7" height="28" fill="#0d9488" fill-opacity="0.85" stroke="#115e59" stroke-width="0.6"/>
+      <rect x="-51.2" y="-10" width="2.4" height="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="0.35"/>
+      <rect x="-51.2" y="-1.2" width="2.4" height="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="0.35"/>
+      <rect x="-51.2" y="7.6"  width="2.4" height="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="0.35"/>
+
+      <!-- Right M7-to-M6 Tie & Via Strip -->
+      <rect x="46" y="-14" width="7" height="28" fill="#0d9488" fill-opacity="0.85" stroke="#115e59" stroke-width="0.6"/>
+      <rect x="48.8" y="-10" width="2.4" height="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="0.35"/>
+      <rect x="48.8" y="-1.2" width="2.4" height="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="0.35"/>
+      <rect x="48.8" y="7.6"  width="2.4" height="2.4" fill="#0f172a" stroke="#ffffff" stroke-width="0.35"/>
+
+      <!-- LEFT INTERDIGITATED MOM CAPACITOR (C_u, M6/M5) -->
+      <!-- Outer comb bar + 4 fingers extending right -->
+      <path d="M -46 -17 H -43 V -15 H -21 V -12.4 H -43 V -6.2 H -21 V -3.6 H -43 V 2.6 H -21 V 5.2 H -43 V 11.4 H -21 V 14 H -43 V 17 H -46 Z"
+            fill="#0d9488" stroke="#115e59" stroke-width="0.45"/>
+      <!-- Inner comb bar + 3 interleaved fingers extending left -->
+      <path d="M -17 -15 H -14 V 15 H -17 V 9.6 H -39 V 7 H -17 V 0.8 H -39 V -1.8 H -17 V -8 H -39 V -10.6 H -17 Z"
+            fill="#14b8a6" stroke="#0f766e" stroke-width="0.45"/>
+
+      <!-- RIGHT INTERDIGITATED MOM CAPACITOR (C_u, M6/M5, exact mirror) -->
+      <!-- Outer comb bar + 4 fingers extending left -->
+      <path d="M 46 -17 H 43 V -15 H 21 V -12.4 H 43 V -6.2 H 21 V -3.6 H 43 V 2.6 H 21 V 5.2 H 43 V 11.4 H 21 V 14 H 43 V 17 H 46 Z"
+            fill="#0d9488" stroke="#115e59" stroke-width="0.45"/>
+      <!-- Inner comb bar + 3 interleaved fingers extending right -->
+      <path d="M 17 -15 H 14 V 15 H 17 V 9.6 H 39 V 7 H 17 V 0.8 H 39 V -1.8 H 17 V -8 H 39 V -10.6 H 17 Z"
+            fill="#14b8a6" stroke="#0f766e" stroke-width="0.45"/>
+
+      <!-- CENTER DIFFERENTIAL NMOS SWITCH (M_SW) -->
+      <!-- Active (OD) diffusion -->
+      <rect x="-10" y="-12" width="20" height="24" rx="0.8" fill="#22c55e" fill-opacity="0.62" stroke="#15803d" stroke-width="0.8"/>
+      <!-- M1 drain/source straps connecting MOM inner combs to switch diffusion -->
+      <rect x="-14.5" y="-10" width="6.5" height="20" fill="#64748b" fill-opacity="0.85" stroke="#334155" stroke-width="0.45"/>
+      <rect x="8"     y="-10" width="6.5" height="20" fill="#64748b" fill-opacity="0.85" stroke="#334155" stroke-width="0.45"/>
+      <rect x="-1.5"  y="-10" width="3"   height="20" fill="#94a3b8" fill-opacity="0.85" stroke="#475569" stroke-width="0.4"/>
+      <!-- Contacts on M1 straps -->
+      <rect x="-9.6" y="-7.5" width="1.8" height="1.8" fill="#0f172a"/>
+      <rect x="-9.6" y="-0.9" width="1.8" height="1.8" fill="#0f172a"/>
+      <rect x="-9.6" y="5.7"  width="1.8" height="1.8" fill="#0f172a"/>
+      <rect x="7.8"  y="-7.5" width="1.8" height="1.8" fill="#0f172a"/>
+      <rect x="7.8"  y="-0.9" width="1.8" height="1.8" fill="#0f172a"/>
+      <rect x="7.8"  y="5.7"  width="1.8" height="1.8" fill="#0f172a"/>
+      <!-- Dual Poly Gate Fingers tied at bottom gate bar -->
+      <rect x="-5.6" y="-15" width="2.8" height="33" fill="#dc2626" stroke="#991b1b" stroke-width="0.45"/>
+      <rect x="2.8"  y="-15" width="2.8" height="33" fill="#dc2626" stroke="#991b1b" stroke-width="0.45"/>
+      <rect x="-6.5" y="16.5" width="13" height="3.2" fill="#dc2626" stroke="#991b1b" stroke-width="0.45"/>
+      <!-- Gate Contact / M3-M4 Thermometer Control Landing -->
+      <rect x="-2.2" y="16.6" width="4.4" height="3.6" fill="#7c3aed" stroke="#4c1d95" stroke-width="0.5"/>
+      <rect x="-0.9" y="17.5" width="1.8" height="1.8" fill="#ffffff"/>
+    </g>
+
+    <!-- Reusable Dummy Half-Cap Cell (34x44 centered at 0,0) -->
+    <g id="dummy-cap-cell">
+      <rect x="-17" y="-22" width="34" height="44" rx="1.5" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.7" stroke-dasharray="2.5,1.5"/>
+      <path d="M -13 -16 H -10.5 V -13 H 9 V -10.6 H -10.5 V -4.8 H 9 V -2.4 H -10.5 V 3.4 H 9 V 5.8 H -10.5 V 11.6 H 9 V 14 H -10.5 V 16 H -13 Z"
+            fill="#0d9488" fill-opacity="0.34" stroke="#115e59" stroke-opacity="0.45" stroke-width="0.45"/>
+      <path d="M 10.5 -14 H 13 V 14 H 10.5 V 8.8 H -7 V 6.4 H 10.5 V 0.6 H -7 V -1.8 H 10.5 V -7.6 H -7 V -10 H 10.5 Z"
+            fill="#14b8a6" fill-opacity="0.32" stroke="#0f766e" stroke-opacity="0.45" stroke-width="0.45"/>
+      <text x="0" y="3" class="font-mono" font-size="7.5" font-weight="700" fill="#64748b" text-anchor="middle">DMY</text>
+    </g>
+
+    <!-- Arrowhead marker for callouts and schematic -->
+    <marker id="arr-dark" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1 1 L 7 4 L 1 7 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-purple" viewBox="0 0 8 8" refX="6.5" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+      <path d="M 1 1 L 7 4 L 1 7 Z" fill="#7c3aed"/>
+    </marker>
+  </defs>
+
+  <!-- ==================== PAGE BACKGROUND ==================== -->
+  <rect x="0" y="0" width="1240" height="936" fill="#f1f5f9"/>
+
+  <!-- ==================== TOP HEADER BAR ==================== -->
+  <g id="header">
+    <text x="36" y="33" class="font-sans title-main">4-Bit Thermometer-Coded 3-Turn Octagonal LC DCO — Physical IC Layout</text>
+    <text x="36" y="51" class="font-sans title-sub">Differential Symmetric RFIC Floorplan · 3-Turn Center-Tapped Inductor · 15-Cell Common-Centroid MOM Array · Cross-Coupled −gₘ Core</text>
+    <rect x="1032" y="16" width="172" height="34" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <text x="1118" y="31" class="font-mono" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">RF CMOS 9M1P LAYOUT</text>
+    <text x="1118" y="44" class="font-mono" font-size="9" font-weight="500" fill="#64748b" text-anchor="middle">Scale: 2 px = 1 µm · Sym X=0</text>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!--                     MAIN SILICON LAYOUT VIEWPORT                       -->
+  <!--               x = 36..844 (w=808), y = 68..898 (h=830)                 -->
+  <!--                    Exact Symmetry Axis: cx = 440                       -->
+  <!-- ====================================================================== -->
+  <g id="layout-viewport">
+    <!-- Frame + CAD Grid -->
+    <rect x="36" y="68" width="808" height="830" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2" filter="url(#card-shadow)"/>
+    <rect x="40" y="72" width="800" height="822" rx="6" fill="url(#cad-grid)"/>
+
+    <!-- Top X-Coordinate Micron Ruler (origin at cx = 440) -->
+    <g id="rulers" class="font-mono axis-lbl">
+      <line x1="140" y1="72" x2="140" y2="78" stroke="#94a3b8" stroke-width="1"/>
+      <text x="140" y="87" text-anchor="middle">−150</text>
+      <line x1="240" y1="72" x2="240" y2="78" stroke="#94a3b8" stroke-width="1"/>
+      <text x="240" y="87" text-anchor="middle">−100</text>
+      <line x1="340" y1="72" x2="340" y2="78" stroke="#94a3b8" stroke-width="1"/>
+      <text x="340" y="87" text-anchor="middle">−50</text>
+      <line x1="440" y1="72" x2="440" y2="79" stroke="#ef4444" stroke-width="1.2"/>
+      <text x="440" y="87" text-anchor="middle" fill="#dc2626" font-weight="700">0 µm</text>
+      <line x1="540" y1="72" x2="540" y2="78" stroke="#94a3b8" stroke-width="1"/>
+      <text x="540" y="87" text-anchor="middle">+50</text>
+      <line x1="640" y1="72" x2="640" y2="78" stroke="#94a3b8" stroke-width="1"/>
+      <text x="640" y="87" text-anchor="middle">+100</text>
+      <line x1="740" y1="72" x2="740" y2="78" stroke="#94a3b8" stroke-width="1"/>
+      <text x="740" y="87" text-anchor="middle">+150</text>
+    </g>
+
+    <!-- Differential Symmetry Centerline -->
+    <line x1="440" y1="92" x2="440" y2="862" stroke="#ef4444" stroke-width="1" stroke-opacity="0.32" stroke-dasharray="5,4"/>
+
+    <!-- ==================== DUAL P+/N+ SUBSTRATE GUARD RING ==================== -->
+    <g id="guard-ring">
+      <path d="M 62 94 H 818 V 864 H 62 Z M 74 106 V 852 H 806 V 106 Z"
+            fill="url(#guard-hatch)" fill-rule="evenodd" stroke="#047857" stroke-width="1.1"/>
+      <!-- Guard ring substrate contact dots along perimeter -->
+      <path d="M 68 100 H 812 V 858 H 68 Z"
+            fill="none" stroke="#065f46" stroke-width="2" stroke-dasharray="2,10" stroke-opacity="0.55"/>
+      <!-- Digital / Analog Substrate Isolation Bar between Core and Decoder -->
+      <rect x="74" y="781" width="732" height="7" fill="url(#guard-hatch)" stroke="#047857" stroke-width="0.8"/>
+      <line x1="80" y1="784.5" x2="800" y2="784.5" stroke="#065f46" stroke-width="1.8" stroke-dasharray="2,9" stroke-opacity="0.6"/>
+      <text x="136" y="786.5" class="font-mono" font-size="6.8" font-weight="700" fill="#064e3b">P+ ISO GUARD BAR</text>
+      <text x="744" y="786.5" class="font-mono" font-size="6.8" font-weight="700" fill="#064e3b" text-anchor="end">P+ ISO GUARD BAR</text>
+    </g>
+
+    <!-- ==================== TOP VDD & BOTTOM VSS SUPPLY RAILS (M8) ==================== -->
+    <g id="supply-rails">
+      <!-- Top VDD Supply Rail (M8) -->
+      <rect x="82" y="109" width="716" height="11" fill="#2b6cb0" fill-opacity="0.85" stroke="#1a4971" stroke-width="1.1"/>
+      <rect x="82" y="109" width="716" height="11" fill="url(#m8-hatch)"/>
+      <text x="106" y="117.5" class="font-mono" font-size="8.5" font-weight="700" fill="#ffffff">VDD (M8)</text>
+      <text x="774" y="117.5" class="font-mono" font-size="8.5" font-weight="700" fill="#ffffff" text-anchor="end">VDD (M8)</text>
+      <!-- Bottom VSS/GND Supply Rail (M8) -->
+      <rect x="82" y="841" width="716" height="9" fill="#2b6cb0" fill-opacity="0.85" stroke="#1a4971" stroke-width="1.1"/>
+      <rect x="82" y="841" width="716" height="9" fill="url(#m8-hatch)"/>
+      <text x="106" y="848" class="font-mono" font-size="8" font-weight="700" fill="#ffffff">VSS / GND (M8)</text>
+      <text x="774" y="848" class="font-mono" font-size="8" font-weight="700" fill="#ffffff" text-anchor="end">VSS / GND (M8)</text>
+    </g>
+
+    <!-- ====================================================================== -->
+    <!--     SECTION 1: 3-TURN SYMMETRIC OCTAGONAL DIFFERENTIAL INDUCTOR        -->
+    <!--               Center (cx, cy) = (440, 296)                             -->
+    <!--               Apothems: a1=154, a2=130, a3=106 (W=15, S=9)             -->
+    <!-- ====================================================================== -->
+    <g id="inductor-block">
+      <!-- EM Keepout Halo Octagon (a = 172, h = 71) -->
+      <polygon points="369,124 511,124 612,225 612,367 511,468 369,468 268,367 268,225"
+               fill="#fffbeb" fill-opacity="0.35" stroke="#d97706" stroke-width="1" stroke-opacity="0.45" stroke-dasharray="5,4"/>
+
+      <!-- Subtle Radial Slotted Patterned Ground Shield (PGS, M1/Poly beneath coil) -->
+      <g id="pgs-shield" stroke="#64748b" stroke-width="2" stroke-opacity="0.14" fill="none">
+        <!-- Concentric slotted octagonal PGS traces broken at 8 radial spokes to block eddy currents -->
+        <path d="M 382 136 H 434 M 446 136 H 498 M 510 144 L 592 226 M 600 238 V 290 M 600 302 V 354 M 592 366 L 510 448 M 498 456 H 446 M 434 456 H 382 M 370 448 L 288 366 M 280 354 V 302 M 280 290 V 238 M 288 226 L 370 144"/>
+        <path d="M 388 154 H 434 M 446 154 H 492 M 502 162 L 574 234 M 582 244 V 290 M 582 302 V 348 M 574 358 L 502 430 M 492 438 H 446 M 434 438 H 388 M 378 430 L 306 358 M 298 348 V 302 M 298 290 V 244 M 306 234 L 378 162"/>
+        <path d="M 394 178 H 434 M 446 178 H 486 M 495 186 L 550 241 M 558 250 V 290 M 558 302 V 342 M 550 351 L 495 406 M 486 414 H 446 M 434 414 H 394 M 385 406 L 330 351 M 322 342 V 302 M 322 290 V 250 M 330 241 L 385 186"/>
+      </g>
+
+      <!-- LAYER 1: M7 CENTER-TAP EXIT (VDD_CT from inner Turn 3 top up to VDD rail) -->
+      <g id="inductor-center-tap-m7">
+        <path d="M 440 190 L 440 114" fill="none" stroke="#0369a1" stroke-width="15" stroke-linecap="butt"/>
+        <path d="M 440 190 L 440 114" fill="none" stroke="#0284c7" stroke-width="12.6" stroke-linecap="butt"/>
+        <path d="M 440 190 L 440 114" fill="none" stroke="url(#m7-hatch)" stroke-width="12.6" stroke-linecap="butt"/>
+        <!-- VDD Rail Via Landing (M8-M7) -->
+        <rect x="431.5" y="109" width="17" height="11" fill="#2b6cb0" stroke="#1a4971" stroke-width="1"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="440" y="114.5"/>
+      </g>
+
+      <!-- LAYER 2: M8 SYMMETRIC CROSSOVER UNDERPASSES -->
+      <g id="inductor-m8-underpasses" stroke-linejoin="miter" stroke-miterlimit="4" stroke-linecap="butt" fill="none">
+        <!-- Top Crossover M8 Underpass: Track 2 Left (406,166) -> Track 1 Right (474,142) -->
+        <path d="M 406 166 L 428 166 L 452 142 L 474 142" stroke="#1a4971" stroke-width="17"/>
+        <path d="M 406 166 L 428 166 L 452 142 L 474 142" stroke="#2b6cb0" stroke-width="14.4"/>
+        <path d="M 406 166 L 428 166 L 452 142 L 474 142" stroke="url(#m8-hatch)" stroke-width="14.4"/>
+
+        <!-- Bottom Crossover M8 Underpass: Track 2 Right (474,426) -> Track 3 Left (406,402) -->
+        <path d="M 474 426 L 452 426 L 428 402 L 406 402" stroke="#1a4971" stroke-width="17"/>
+        <path d="M 474 426 L 452 426 L 428 402 L 406 402" stroke="#2b6cb0" stroke-width="14.4"/>
+        <path d="M 474 426 L 452 426 L 428 402 L 406 402" stroke="url(#m8-hatch)" stroke-width="14.4"/>
+      </g>
+
+      <!-- LAYER 3: UTM (M9) CONTINUOUS 3-TURN OCTAGONAL SPIRAL SEGMENTS -->
+      <!-- Note: Port P & Port N stems pass over tank manifold; we draw the main spiral here and stems just below -->
+      <g id="inductor-utm-spiral" stroke-linejoin="miter" stroke-miterlimit="4" stroke-linecap="butt" fill="none">
+        <!-- Piece A: Port P (422,476) -> Left T1 -> Top Overpass -> Right T2 -> Bottom Pad (474,426) -->
+        <path d="M 422 476 L 422 456 L 416 450 L 376 450 L 286 360 L 286 232 L 376 142 L 428 142 L 452 166 L 494 166 L 570 242 L 570 350 L 494 426 L 474 426"
+              stroke="#9a5b08" stroke-width="17.2"/>
+        <path d="M 422 476 L 422 456 L 416 450 L 376 450 L 286 360 L 286 232 L 376 142 L 428 142 L 452 166 L 494 166 L 570 242 L 570 350 L 494 426 L 474 426"
+              stroke="#e59a24" stroke-width="14.6"/>
+        <path d="M 422 476 L 422 456 L 416 450 L 376 450 L 286 360 L 286 232 L 376 142 L 428 142 L 452 166 L 494 166 L 570 242 L 570 350 L 494 426 L 474 426"
+              stroke="url(#utm-hatch)" stroke-width="14.6"/>
+
+        <!-- Piece B: Bottom Pad (406,402) -> Left T3 -> Top T3 (VDD_CT) -> Right T3 -> Bottom Overpass -> Left T2 -> Top Pad (406,166) -->
+        <path d="M 406 402 L 396 402 L 334 340 L 334 252 L 396 190 L 484 190 L 546 252 L 546 340 L 484 402 L 452 402 L 428 426 L 386 426 L 310 350 L 310 242 L 386 166 L 406 166"
+              stroke="#9a5b08" stroke-width="17.2"/>
+        <path d="M 406 402 L 396 402 L 334 340 L 334 252 L 396 190 L 484 190 L 546 252 L 546 340 L 484 402 L 452 402 L 428 426 L 386 426 L 310 350 L 310 242 L 386 166 L 406 166"
+              stroke="#e59a24" stroke-width="14.6"/>
+        <path d="M 406 402 L 396 402 L 334 340 L 334 252 L 396 190 L 484 190 L 546 252 L 546 340 L 484 402 L 452 402 L 428 426 L 386 426 L 310 350 L 310 242 L 386 166 L 406 166"
+              stroke="url(#utm-hatch)" stroke-width="14.6"/>
+
+        <!-- Piece C: Top Pad (474,142) -> Right T1 -> Port N (458,494) -->
+        <path d="M 474 142 L 504 142 L 594 232 L 594 360 L 504 450 L 464 450 L 458 456 L 458 494"
+              stroke="#9a5b08" stroke-width="17.2"/>
+        <path d="M 474 142 L 504 142 L 594 232 L 594 360 L 504 450 L 464 450 L 458 456 L 458 494"
+              stroke="#e59a24" stroke-width="14.6"/>
+        <path d="M 474 142 L 504 142 L 594 232 L 594 360 L 504 450 L 464 450 L 458 456 L 458 494"
+              stroke="url(#utm-hatch)" stroke-width="14.6"/>
+      </g>
+
+      <!-- LAYER 4: INDUCTOR CROSSOVER & CENTER-TAP VIA ARRAYS (V8 / V8+V7) -->
+      <g id="inductor-vias">
+        <!-- Top Crossover Via Pads -->
+        <rect x="398.5" y="158.5" width="15" height="15" fill="#e59a24" stroke="#9a5b08" stroke-width="1.2"/>
+        <use href="#via-3x3" xlink:href="#via-3x3" x="406" y="166"/>
+
+        <rect x="466.5" y="134.5" width="15" height="15" fill="#e59a24" stroke="#9a5b08" stroke-width="1.2"/>
+        <use href="#via-3x3" xlink:href="#via-3x3" x="474" y="142"/>
+
+        <!-- Bottom Crossover Via Pads -->
+        <rect x="466.5" y="418.5" width="15" height="15" fill="#e59a24" stroke="#9a5b08" stroke-width="1.2"/>
+        <use href="#via-3x3" xlink:href="#via-3x3" x="474" y="426"/>
+
+        <rect x="398.5" y="394.5" width="15" height="15" fill="#e59a24" stroke="#9a5b08" stroke-width="1.2"/>
+        <use href="#via-3x3" xlink:href="#via-3x3" x="406" y="402"/>
+
+        <!-- Center Tap Stacked Via Array at Top of Turn 3 -->
+        <rect x="432.5" y="182.5" width="15" height="15" fill="#e59a24" stroke="#9a5b08" stroke-width="1.2"/>
+        <use href="#via-3x3" xlink:href="#via-3x3" x="440" y="190"/>
+      </g>
+
+      <!-- Inner Hollow Core Label (clean open octagon center) -->
+      <g id="inductor-core-label">
+        <rect x="366" y="268" width="148" height="56" rx="5" fill="#ffffff" fill-opacity="0.88" stroke="#cbd5e1" stroke-width="0.8"/>
+        <text x="440" y="287" class="font-sans" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle">L_TANK (3-Turn)</text>
+        <text x="440" y="302" class="font-mono" font-size="9.2" font-weight="600" fill="#9a5b08" text-anchor="middle">Octagonal Symmetric</text>
+        <text x="440" y="315" class="font-mono" font-size="8.5" font-weight="500" fill="#64748b" text-anchor="middle">OD ≈ 323 µm · ID ≈ 197 µm</text>
+      </g>
+    </g>
+
+    <!-- ====================================================================== -->
+    <!--    SECTION 2: DIGITAL THERMOMETER CONTROL BUS (M4/M3 — BELOW M5..M8)   -->
+    <!--               15 non-overlapping lines T[14:0] from Decoder to Gates   -->
+    <!-- ====================================================================== -->
+    <g id="thermometer-routing-m4-m3" fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <!-- Left Vertical Trunk (M4, x = 294..336) + Horizontal Channels (M3) -->
+      <g stroke="#7c3aed" stroke-width="1.8" stroke-opacity="0.78">
+        <!-- T11 -> Row 0, Col 0 (220, 549) -->
+        <path d="M 294 794 V 555 H 220 V 549"/>
+        <!-- T9 -> Row 1, Col 0 (220, 605) -->
+        <path d="M 300 794 V 611 H 220 V 605"/>
+        <!-- T13 -> Row 2, Col 0 (220, 661) -->
+        <path d="M 306 794 V 665.5 H 220 V 661"/>
+        <!-- T5 -> Row 0, Col 1 (330, 549) -->
+        <path d="M 312 794 V 558 H 330 V 549"/>
+        <!-- T1 -> Row 1, Col 1 (330, 605) -->
+        <path d="M 318 794 V 614 H 330 V 605"/>
+        <!-- T7 -> Row 2, Col 1 (330, 661) -->
+        <path d="M 324 794 V 668 H 330 V 661"/>
+        <!-- T3 -> Row 0, Col 2 (440, 549) -->
+        <path d="M 330 794 V 561 H 440 V 549"/>
+        <!-- T0 -> Row 1, Col 2 (440, 605) -->
+        <path d="M 336 794 V 617 H 440 V 605"/>
+      </g>
+
+      <!-- Right Vertical Trunk (M4, x = 544..580) + Horizontal Channels (M3) -->
+      <g stroke="#7c3aed" stroke-width="1.8" stroke-opacity="0.78">
+        <!-- T4 -> Row 2, Col 2 (440, 661) -->
+        <path d="M 544 794 V 670.5 H 440 V 661"/>
+        <!-- T8 -> Row 2, Col 3 (550, 661) -->
+        <path d="M 550 794 V 661"/>
+        <!-- T2 -> Row 1, Col 3 (550, 605) -->
+        <path d="M 556 794 V 614 H 550 V 605"/>
+        <!-- T6 -> Row 0, Col 3 (550, 549) -->
+        <path d="M 562 794 V 558 H 550 V 549"/>
+        <!-- T14 -> Row 2, Col 4 (660, 661) -->
+        <path d="M 568 794 V 665.5 H 660 V 661"/>
+        <!-- T10 -> Row 1, Col 4 (660, 605) -->
+        <path d="M 574 794 V 611 H 660 V 605"/>
+        <!-- T12 -> Row 0, Col 4 (660, 549) -->
+        <path d="M 580 794 V 555 H 660 V 549"/>
+      </g>
+
+      <!-- Corner M4-to-M3 Via Dots -->
+      <g fill="#4c1d95">
+        <circle cx="294" cy="555" r="2.1"/>
+        <circle cx="300" cy="611" r="2.1"/>
+        <circle cx="306" cy="665.5" r="2.1"/>
+        <circle cx="312" cy="558" r="2.1"/>
+        <circle cx="318" cy="614" r="2.1"/>
+        <circle cx="324" cy="668" r="2.1"/>
+        <circle cx="330" cy="561" r="2.1"/>
+        <circle cx="336" cy="617" r="2.1"/>
+        <circle cx="544" cy="670.5" r="2.1"/>
+        <circle cx="556" cy="614" r="2.1"/>
+        <circle cx="562" cy="558" r="2.1"/>
+        <circle cx="568" cy="665.5" r="2.1"/>
+        <circle cx="574" cy="611" r="2.1"/>
+        <circle cx="580" cy="555" r="2.1"/>
+      </g>
+    </g>
+
+    <!-- ====================================================================== -->
+    <!--     SECTION 3: 4-BIT THERMOMETER-CODED SWITCHED-CAPACITOR BANK         -->
+    <!--               3 Rows × 5 Columns = 15 Unit Cells + 6 Outer Dummies     -->
+    <!--               Interdigitated Differential Tank Spines (P-N-P-N-P-N)    -->
+    <!-- ====================================================================== -->
+    <g id="cap-bank-block">
+      <!-- 6 VERTICAL INTERDIGITATED TANK SPINES (M7, width = 10px) -->
+      <g id="tank-vertical-spines-m7">
+        <!-- TANK_P Vertical Spines: x = 165, 385, 605 (span y = 472..682; x=385 extends to M_N1 at y=708) -->
+        <rect x="160" y="472" width="10" height="210" fill="#0284c7" fill-opacity="0.82" stroke="#0369a1" stroke-width="0.9"/>
+        <rect x="160" y="472" width="10" height="210" fill="url(#m7-hatch)"/>
+
+        <rect x="380" y="472" width="10" height="236" fill="#0284c7" fill-opacity="0.82" stroke="#0369a1" stroke-width="0.9"/>
+        <rect x="380" y="472" width="10" height="236" fill="url(#m7-hatch)"/>
+
+        <rect x="600" y="472" width="10" height="210" fill="#0284c7" fill-opacity="0.82" stroke="#0369a1" stroke-width="0.9"/>
+        <rect x="600" y="472" width="10" height="210" fill="url(#m7-hatch)"/>
+
+        <!-- TANK_N Vertical Spines: x = 275, 495, 715 (span y = 490..697; x=495 extends to M_N2 at y=708) -->
+        <rect x="270" y="490" width="10" height="207" fill="#0284c7" fill-opacity="0.82" stroke="#0369a1" stroke-width="0.9"/>
+        <rect x="270" y="490" width="10" height="207" fill="url(#m7-hatch)"/>
+
+        <rect x="490" y="490" width="10" height="218" fill="#0284c7" fill-opacity="0.82" stroke="#0369a1" stroke-width="0.9"/>
+        <rect x="490" y="490" width="10" height="218" fill="url(#m7-hatch)"/>
+
+        <rect x="710" y="490" width="10" height="207" fill="#0284c7" fill-opacity="0.82" stroke="#0369a1" stroke-width="0.9"/>
+        <rect x="710" y="490" width="10" height="207" fill="url(#m7-hatch)"/>
+
+        <!-- Symmetric M7 Tank Drops to Output Buffers BUF_P (x=232) and BUF_N (x=648) -->
+        <rect x="228" y="677" width="8" height="33" fill="#0284c7" fill-opacity="0.82" stroke="#0369a1" stroke-width="0.8"/>
+        <rect x="644" y="692" width="8" height="18" fill="#0284c7" fill-opacity="0.82" stroke="#0369a1" stroke-width="0.8"/>
+      </g>
+
+      <!-- TOP & BOTTOM DIFFERENTIAL TANK MANIFOLDS (M8) -->
+      <g id="tank-manifolds-m8">
+        <!-- Top TANK_P Horizontal Manifold (y = 476) -->
+        <rect x="160" y="471" width="450" height="10" fill="#2b6cb0" fill-opacity="0.85" stroke="#1a4971" stroke-width="1"/>
+        <rect x="160" y="471" width="450" height="10" fill="url(#m8-hatch)"/>
+
+        <!-- Top TANK_N Horizontal Manifold (y = 494) -->
+        <rect x="270" y="489" width="450" height="10" fill="#2b6cb0" fill-opacity="0.85" stroke="#1a4971" stroke-width="1"/>
+        <rect x="270" y="489" width="450" height="10" fill="url(#m8-hatch)"/>
+
+        <!-- Bottom TANK_P Horizontal Manifold (y = 677) -->
+        <rect x="160" y="672" width="450" height="10" fill="#2b6cb0" fill-opacity="0.85" stroke="#1a4971" stroke-width="1"/>
+        <rect x="160" y="672" width="450" height="10" fill="url(#m8-hatch)"/>
+
+        <!-- Bottom TANK_N Horizontal Manifold (y = 692) -->
+        <rect x="270" y="687" width="450" height="10" fill="#2b6cb0" fill-opacity="0.85" stroke="#1a4971" stroke-width="1"/>
+        <rect x="270" y="687" width="450" height="10" fill="url(#m8-hatch)"/>
+
+        <!-- Re-draw Inductor Port N UTM Overpass segment cleanly ABOVE Top TANK_P M8 bar -->
+        <path d="M 458 462 L 458 494" fill="none" stroke="#9a5b08" stroke-width="17.2"/>
+        <path d="M 458 462 L 458 494" fill="none" stroke="#e59a24" stroke-width="14.6"/>
+        <path d="M 458 462 L 458 494" fill="none" stroke="url(#utm-hatch)" stroke-width="14.6"/>
+
+        <!-- UTM-to-M8 Inductor Port Via Landings -->
+        <rect x="414.5" y="469.5" width="15" height="13" fill="#e59a24" stroke="#9a5b08" stroke-width="1.1"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="422" y="476"/>
+
+        <rect x="450.5" y="487.5" width="15" height="13" fill="#e59a24" stroke="#9a5b08" stroke-width="1.1"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="458" y="494"/>
+
+        <!-- M8-to-M7 Spine Connection Via Arrays (Top & Bottom) -->
+        <use href="#via-2x2" xlink:href="#via-2x2" x="165" y="476"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="385" y="476"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="605" y="476"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="275" y="494"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="495" y="494"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="715" y="494"/>
+
+        <use href="#via-2x2" xlink:href="#via-2x2" x="165" y="677"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="232" y="677"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="385" y="677"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="605" y="677"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="275" y="692"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="495" y="692"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="648" y="692"/>
+        <use href="#via-2x2" xlink:href="#via-2x2" x="715" y="692"/>
+
+        <!-- Compact P/N Spine Labels along Top Edge -->
+        <g class="font-mono" font-size="8" font-weight="700" text-anchor="middle">
+          <rect x="155" y="458" width="20" height="11" rx="2" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.6"/>
+          <text x="165" y="466.5" fill="#1d4ed8">P</text>
+          <rect x="265" y="482" width="20" height="0" fill="none"/>
+          <rect x="375" y="458" width="20" height="11" rx="2" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.6"/>
+          <text x="385" y="466.5" fill="#1d4ed8">P</text>
+          <rect x="595" y="458" width="20" height="11" rx="2" fill="#eff6ff" stroke="#93c5fd" stroke-width="0.6"/>
+          <text x="605" y="466.5" fill="#1d4ed8">P</text>
+          <rect x="265" y="499.5" width="20" height="9" rx="2" fill="#fef2f2" stroke="#fca5a5" stroke-width="0.6"/>
+          <text x="275" y="506.5" fill="#b91c1c">N</text>
+          <rect x="485" y="499.5" width="20" height="9" rx="2" fill="#fef2f2" stroke="#fca5a5" stroke-width="0.6"/>
+          <text x="495" y="506.5" fill="#b91c1c">N</text>
+          <rect x="705" y="499.5" width="20" height="9" rx="2" fill="#fef2f2" stroke="#fca5a5" stroke-width="0.6"/>
+          <text x="715" y="506.5" fill="#b91c1c">N</text>
+        </g>
+      </g>
+
+      <!-- 15 IDENTICAL THERMOMETER-CODED UNIT CELLS (3 Rows × 5 Columns) -->
+      <g id="thermometer-unit-cells">
+        <!-- Row 0 (y = 530): T11, T5, T3, T6, T12 -->
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="220" y="530"/>
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="330" y="530"/>
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="440" y="530"/>
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="550" y="530"/>
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="660" y="530"/>
+
+        <!-- Row 1 (y = 586): T9, T1, T0, T2, T10 -->
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="220" y="586"/>
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="330" y="586"/>
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="440" y="586"/>
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="550" y="586"/>
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="660" y="586"/>
+
+        <!-- Row 2 (y = 642): T13, T7, T4, T8, T14 -->
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="220" y="642"/>
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="330" y="642"/>
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="440" y="642"/>
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="550" y="642"/>
+        <use href="#unit-cap-cell" xlink:href="#unit-cap-cell" x="660" y="642"/>
+
+        <!-- Outer Matching Dummy Columns (DMY_L at x=136, DMY_R at x=744) -->
+        <use href="#dummy-cap-cell" xlink:href="#dummy-cap-cell" x="136" y="530"/>
+        <use href="#dummy-cap-cell" xlink:href="#dummy-cap-cell" x="136" y="586"/>
+        <use href="#dummy-cap-cell" xlink:href="#dummy-cap-cell" x="136" y="642"/>
+        <use href="#dummy-cap-cell" xlink:href="#dummy-cap-cell" x="744" y="530"/>
+        <use href="#dummy-cap-cell" xlink:href="#dummy-cap-cell" x="744" y="586"/>
+        <use href="#dummy-cap-cell" xlink:href="#dummy-cap-cell" x="744" y="642"/>
+
+        <!-- Crisp Thermometer Cell ID Pills (T0..T14) centered over each switch top -->
+        <g class="font-mono cell-id">
+          <!-- Row 0 -->
+          <rect x="208" y="509" width="24" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.93" stroke="#94a3b8" stroke-width="0.6"/>
+          <text x="220" y="517.2">T11</text>
+          <rect x="319" y="509" width="22" height="11" rx="2.5" fill="#f0fdfa" fill-opacity="0.95" stroke="#0d9488" stroke-width="0.7"/>
+          <text x="330" y="517.2" fill="#0f766e">T5</text>
+          <rect x="429" y="509" width="22" height="11" rx="2.5" fill="#f0fdfa" fill-opacity="0.95" stroke="#0d9488" stroke-width="0.7"/>
+          <text x="440" y="517.2" fill="#0f766e">T3</text>
+          <rect x="539" y="509" width="22" height="11" rx="2.5" fill="#f0fdfa" fill-opacity="0.95" stroke="#0d9488" stroke-width="0.7"/>
+          <text x="550" y="517.2" fill="#0f766e">T6</text>
+          <rect x="648" y="509" width="24" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.93" stroke="#94a3b8" stroke-width="0.6"/>
+          <text x="660" y="517.2">T12</text>
+
+          <!-- Row 1 (Center Row, T0 at exact center) -->
+          <rect x="209" y="565" width="22" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.93" stroke="#94a3b8" stroke-width="0.6"/>
+          <text x="220" y="573.2">T9</text>
+          <rect x="319" y="565" width="22" height="11" rx="2.5" fill="#f0fdfa" fill-opacity="0.95" stroke="#0d9488" stroke-width="0.7"/>
+          <text x="330" y="573.2" fill="#0f766e">T1</text>
+          <rect x="429" y="565" width="22" height="11" rx="2.5" fill="#ccfbf1" stroke="#0f766e" stroke-width="0.9"/>
+          <text x="440" y="573.2" fill="#0f766e">T0</text>
+          <rect x="539" y="565" width="22" height="11" rx="2.5" fill="#f0fdfa" fill-opacity="0.95" stroke="#0d9488" stroke-width="0.7"/>
+          <text x="550" y="573.2" fill="#0f766e">T2</text>
+          <rect x="648" y="565" width="24" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.93" stroke="#94a3b8" stroke-width="0.6"/>
+          <text x="660" y="573.2">T10</text>
+
+          <!-- Row 2 -->
+          <rect x="208" y="621" width="24" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.93" stroke="#94a3b8" stroke-width="0.6"/>
+          <text x="220" y="629.2">T13</text>
+          <rect x="319" y="621" width="22" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.93" stroke="#94a3b8" stroke-width="0.6"/>
+          <text x="330" y="629.2">T7</text>
+          <rect x="429" y="621" width="22" height="11" rx="2.5" fill="#f0fdfa" fill-opacity="0.95" stroke="#0d9488" stroke-width="0.7"/>
+          <text x="440" y="629.2" fill="#0f766e">T4</text>
+          <rect x="539" y="621" width="22" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.93" stroke="#94a3b8" stroke-width="0.6"/>
+          <text x="550" y="629.2">T8</text>
+          <rect x="648" y="621" width="24" height="11" rx="2.5" fill="#ffffff" fill-opacity="0.93" stroke="#94a3b8" stroke-width="0.6"/>
+          <text x="660" y="629.2">T14</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- ====================================================================== -->
+    <!--     SECTION 4: CROSS-COUPLED -gm CORE, TAIL BIAS & OUTPUT BUFFERS      -->
+    <!--                y = 702 .. 776                                          -->
+    <!-- ====================================================================== -->
+    <g id="core-and-buffers">
+      <!-- LEFT CROSS-COUPLED NMOS M_N1 (x = 346..424, center 385, y = 704..738) -->
+      <g id="mn1">
+        <rect x="346" y="704" width="78" height="34" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.8"/>
+        <!-- Active OD -->
+        <rect x="352" y="711" width="66" height="20" fill="#22c55e" fill-opacity="0.62" stroke="#15803d" stroke-width="0.9"/>
+        <!-- Top Drain Bus (M1/M2 tied to TANK_P at x=385) -->
+        <rect x="352" y="706" width="66" height="5" fill="#475569" stroke="#1e293b" stroke-width="0.6"/>
+        <!-- Bottom Source Bus (M1/M2 tied to V_TAIL) -->
+        <rect x="352" y="732" width="66" height="4.5" fill="#64748b" stroke="#334155" stroke-width="0.5"/>
+        <!-- 6 Vertical Poly Gate Fingers -->
+        <g fill="#dc2626" stroke="#991b1b" stroke-width="0.45">
+          <rect x="358" y="709" width="3.5" height="26"/>
+          <rect x="368" y="709" width="3.5" height="26"/>
+          <rect x="378" y="709" width="3.5" height="26"/>
+          <rect x="388" y="709" width="3.5" height="26"/>
+          <rect x="398" y="709" width="3.5" height="26"/>
+          <rect x="408" y="709" width="3.5" height="26"/>
+          <!-- Bottom Poly Gate Tie Bar -->
+          <rect x="356" y="732" width="64" height="3"/>
+        </g>
+        <!-- Tank P Via Landing -->
+        <use href="#via-2x2" xlink:href="#via-2x2" x="385" y="708.5"/>
+        <rect x="369" y="716" width="32" height="10" rx="2" fill="#ffffff" fill-opacity="0.88"/>
+        <text x="385" y="724" class="font-mono" font-size="8.5" font-weight="700" fill="#0f172a" text-anchor="middle">M_N1</text>
+      </g>
+
+      <!-- RIGHT CROSS-COUPLED NMOS M_N2 (x = 456..534, center 495, y = 704..738) -->
+      <g id="mn2">
+        <rect x="456" y="704" width="78" height="34" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.8"/>
+        <!-- Active OD -->
+        <rect x="462" y="711" width="66" height="20" fill="#22c55e" fill-opacity="0.62" stroke="#15803d" stroke-width="0.9"/>
+        <!-- Top Drain Bus (tied to TANK_N at x=495) -->
+        <rect x="462" y="706" width="66" height="5" fill="#475569" stroke="#1e293b" stroke-width="0.6"/>
+        <!-- Bottom Source Bus (tied to V_TAIL) -->
+        <rect x="462" y="732" width="66" height="4.5" fill="#64748b" stroke="#334155" stroke-width="0.5"/>
+        <!-- 6 Vertical Poly Gate Fingers -->
+        <g fill="#dc2626" stroke="#991b1b" stroke-width="0.45">
+          <rect x="468" y="709" width="3.5" height="26"/>
+          <rect x="478" y="709" width="3.5" height="26"/>
+          <rect x="488" y="709" width="3.5" height="26"/>
+          <rect x="498" y="709" width="3.5" height="26"/>
+          <rect x="508" y="709" width="3.5" height="26"/>
+          <rect x="518" y="709" width="3.5" height="26"/>
+          <!-- Bottom Poly Gate Tie Bar -->
+          <rect x="460" y="732" width="64" height="3"/>
+        </g>
+        <!-- Tank N Via Landing -->
+        <use href="#via-2x2" xlink:href="#via-2x2" x="495" y="708.5"/>
+        <rect x="479" y="716" width="32" height="10" rx="2" fill="#ffffff" fill-opacity="0.88"/>
+        <text x="495" y="724" class="font-mono" font-size="8.5" font-weight="700" fill="#0f172a" text-anchor="middle">M_N2</text>
+      </g>
+
+      <!-- SYMMETRIC 90° CROSS-COUPLING BRIDGE (M3 / M2) BETWEEN M_N1 & M_N2 -->
+      <g id="cross-couple-x" fill="none" stroke-linecap="round">
+        <!-- M_N2 Drain (462,708.5) -> M_N1 Gate (420,733.5) on M2 -->
+        <path d="M 462 708.5 L 452 708.5 L 428 733.5 L 420 733.5" stroke="#475569" stroke-width="3.6"/>
+        <!-- M_N1 Drain (418,708.5) -> M_N2 Gate (460,733.5) on M3 -->
+        <path d="M 418 708.5 L 428 708.5 L 452 733.5 L 460 733.5" stroke="#9333ea" stroke-width="3.2"/>
+        <!-- Bridge Via Contacts -->
+        <circle cx="420" cy="708.5" r="2" fill="#0f172a"/>
+        <circle cx="460" cy="708.5" r="2" fill="#0f172a"/>
+        <circle cx="420" cy="733.5" r="2" fill="#0f172a"/>
+        <circle cx="460" cy="733.5" r="2" fill="#0f172a"/>
+      </g>
+
+      <!-- COMMON SOURCE BAR (V_TAIL) & MULTI-FINGER TAIL CURRENT SOURCE M_TAIL -->
+      <g id="mtail">
+        <!-- V_TAIL Metal Strap from M_N1/M_N2 sources to M_TAIL drain -->
+        <path d="M 385 737 V 742 H 495 V 737 M 440 742 V 749" fill="none" stroke="#475569" stroke-width="4.5"/>
+        <!-- M_TAIL Block (x = 368..512, y = 747..775) -->
+        <rect x="368" y="747" width="144" height="28" rx="2" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.8"/>
+        <rect x="376" y="752" width="128" height="17" fill="#22c55e" fill-opacity="0.62" stroke="#15803d" stroke-width="0.9"/>
+        <!-- 10 Poly Fingers -->
+        <g fill="#dc2626" stroke="#991b1b" stroke-width="0.4">
+          <rect x="383" y="750" width="3.2" height="22"/>
+          <rect x="395" y="750" width="3.2" height="22"/>
+          <rect x="407" y="750" width="3.2" height="22"/>
+          <rect x="419" y="750" width="3.2" height="22"/>
+          <rect x="431" y="750" width="3.2" height="22"/>
+          <rect x="443" y="750" width="3.2" height="22"/>
+          <rect x="455" y="750" width="3.2" height="22"/>
+          <rect x="467" y="750" width="3.2" height="22"/>
+          <rect x="479" y="750" width="3.2" height="22"/>
+          <rect x="491" y="750" width="3.2" height="22"/>
+          <rect x="381" y="770" width="116" height="2.4"/>
+        </g>
+        <rect x="405" y="755" width="70" height="11" rx="2" fill="#ffffff" fill-opacity="0.9"/>
+        <text x="440" y="763.5" class="font-mono" font-size="8.2" font-weight="700" fill="#0f172a" text-anchor="middle">M_TAIL (I_BIAS)</text>
+      </g>
+
+      <!-- LEFT RF OUTPUT BUFFER BUF_P (x = 184..280, y = 708..768) + OUTP PAD -->
+      <g id="buf-p">
+        <rect x="184" y="708" width="96" height="60" rx="3" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.9"/>
+        <!-- N-Well PMOS Top Section -->
+        <rect x="190" y="714" width="84" height="22" rx="2" fill="#bbf7d0" fill-opacity="0.45" stroke="#16a34a" stroke-width="0.7" stroke-dasharray="3,2"/>
+        <rect x="198" y="718" width="68" height="14" fill="#22c55e" fill-opacity="0.58" stroke="#15803d" stroke-width="0.7"/>
+        <!-- NMOS Bottom Section -->
+        <rect x="198" y="744" width="68" height="14" fill="#22c55e" fill-opacity="0.58" stroke="#15803d" stroke-width="0.7"/>
+        <!-- Shared Vertical Poly Fingers -->
+        <g fill="#dc2626" stroke="#991b1b" stroke-width="0.4">
+          <rect x="206" y="716" width="3" height="44"/>
+          <rect x="218" y="716" width="3" height="44"/>
+          <rect x="230" y="716" width="3" height="44"/>
+          <rect x="242" y="716" width="3" height="44"/>
+          <rect x="254" y="716" width="3" height="44"/>
+        </g>
+        <!-- AC Input Tap from TANK_P -->
+        <rect x="225" y="706" width="14" height="7" fill="#0284c7" stroke="#0369a1" stroke-width="0.7"/>
+        <rect x="206" y="732" width="52" height="11" rx="2" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="0.5"/>
+        <text x="232" y="740.5" class="font-mono" font-size="8.5" font-weight="700" fill="#0f172a" text-anchor="middle">BUF_P</text>
+        <!-- OUTP Trace & RF Output Pad -->
+        <path d="M 184 738 H 124" fill="none" stroke="#0369a1" stroke-width="9"/>
+        <path d="M 184 738 H 124" fill="none" stroke="#0284c7" stroke-width="7"/>
+        <rect x="84" y="724" width="42" height="28" rx="3" fill="#e59a24" fill-opacity="0.9" stroke="#9a5b08" stroke-width="1.3"/>
+        <rect x="84" y="724" width="42" height="28" rx="3" fill="url(#utm-hatch)"/>
+        <text x="105" y="741.5" class="font-mono port-lbl" fill="#ffffff">OUTP</text>
+      </g>
+
+      <!-- RIGHT RF OUTPUT BUFFER BUF_N (x = 600..696, y = 708..768) + OUTN PAD -->
+      <g id="buf-n">
+        <rect x="600" y="708" width="96" height="60" rx="3" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.9"/>
+        <!-- N-Well PMOS Top Section -->
+        <rect x="606" y="714" width="84" height="22" rx="2" fill="#bbf7d0" fill-opacity="0.45" stroke="#16a34a" stroke-width="0.7" stroke-dasharray="3,2"/>
+        <rect x="614" y="718" width="68" height="14" fill="#22c55e" fill-opacity="0.58" stroke="#15803d" stroke-width="0.7"/>
+        <!-- NMOS Bottom Section -->
+        <rect x="614" y="744" width="68" height="14" fill="#22c55e" fill-opacity="0.58" stroke="#15803d" stroke-width="0.7"/>
+        <!-- Shared Vertical Poly Fingers -->
+        <g fill="#dc2626" stroke="#991b1b" stroke-width="0.4">
+          <rect x="623" y="716" width="3" height="44"/>
+          <rect x="635" y="716" width="3" height="44"/>
+          <rect x="647" y="716" width="3" height="44"/>
+          <rect x="659" y="716" width="3" height="44"/>
+          <rect x="671" y="716" width="3" height="44"/>
+        </g>
+        <!-- AC Input Tap from TANK_N -->
+        <rect x="641" y="706" width="14" height="7" fill="#0284c7" stroke="#0369a1" stroke-width="0.7"/>
+        <rect x="622" y="732" width="52" height="11" rx="2" fill="#ffffff" fill-opacity="0.92" stroke="#cbd5e1" stroke-width="0.5"/>
+        <text x="648" y="740.5" class="font-mono" font-size="8.5" font-weight="700" fill="#0f172a" text-anchor="middle">BUF_N</text>
+        <!-- OUTN Trace & RF Output Pad -->
+        <path d="M 696 738 H 756" fill="none" stroke="#0369a1" stroke-width="9"/>
+        <path d="M 696 738 H 756" fill="none" stroke="#0284c7" stroke-width="7"/>
+        <rect x="754" y="724" width="42" height="28" rx="3" fill="#e59a24" fill-opacity="0.9" stroke="#9a5b08" stroke-width="1.3"/>
+        <rect x="754" y="724" width="42" height="28" rx="3" fill="url(#utm-hatch)"/>
+        <text x="775" y="741.5" class="font-mono port-lbl" fill="#ffffff">OUTN</text>
+      </g>
+    </g>
+
+    <!-- ====================================================================== -->
+    <!--     SECTION 5: 4-TO-15 THERMOMETER DECODER & D[3:0] INPUT PINS         -->
+    <!--                x = 186..694, y = 794..836                              -->
+    <!-- ====================================================================== -->
+    <g id="thermometer-decoder">
+      <!-- Standard Cell Macro Container -->
+      <rect x="186" y="794" width="508" height="42" rx="3" fill="#faf5ff" stroke="#7c3aed" stroke-width="1.1"/>
+      <!-- Upper PMOS N-Well Standard-Cell Row -->
+      <rect x="192" y="798" width="496" height="15" rx="1.5" fill="#bbf7d0" fill-opacity="0.4" stroke="#16a34a" stroke-width="0.6" stroke-dasharray="3,2"/>
+      <!-- Active strips for standard cells -->
+      <g fill="#22c55e" fill-opacity="0.5" stroke="#15803d" stroke-width="0.5">
+        <rect x="198" y="801" width="76" height="9"/>
+        <rect x="284" y="801" width="112" height="9"/>
+        <rect x="406" y="801" width="68" height="9"/>
+        <rect x="484" y="801" width="112" height="9"/>
+        <rect x="606" y="801" width="76" height="9"/>
+
+        <rect x="198" y="821" width="76" height="9"/>
+        <rect x="284" y="821" width="112" height="9"/>
+        <rect x="406" y="821" width="68" height="9"/>
+        <rect x="484" y="821" width="112" height="9"/>
+        <rect x="606" y="821" width="76" height="9"/>
+      </g>
+      <!-- Standard-Cell Poly Gate Array Pattern -->
+      <path d="M 205 799 V 832 M 216 799 V 832 M 227 799 V 832 M 238 799 V 832 M 249 799 V 832 M 260 799 V 832
+               M 294 799 V 832 M 306 799 V 832 M 318 799 V 832 M 330 799 V 832 M 342 799 V 832 M 354 799 V 832 M 366 799 V 832 M 378 799 V 832
+               M 416 799 V 832 M 428 799 V 832 M 440 799 V 832 M 452 799 V 832 M 464 799 V 832
+               M 494 799 V 832 M 506 799 V 832 M 518 799 V 832 M 530 799 V 832 M 542 799 V 832 M 554 799 V 832 M 566 799 V 832 M 578 799 V 832
+               M 615 799 V 832 M 626 799 V 832 M 637 799 V 832 M 648 799 V 832 M 659 799 V 832 M 670 799 V 832"
+            stroke="#dc2626" stroke-width="1.6" stroke-opacity="0.72"/>
+      <!-- Internal M2 Logic Bus -->
+      <line x1="200" y1="815.5" x2="680" y2="815.5" stroke="#7c3aed" stroke-width="1.4" stroke-opacity="0.6"/>
+
+      <!-- Output Driver Via Dots along Decoder Top Edge (15 Outputs) -->
+      <g fill="#4c1d95">
+        <rect x="292" y="792.5" width="4" height="3.5"/>
+        <rect x="298" y="792.5" width="4" height="3.5"/>
+        <rect x="304" y="792.5" width="4" height="3.5"/>
+        <rect x="310" y="792.5" width="4" height="3.5"/>
+        <rect x="316" y="792.5" width="4" height="3.5"/>
+        <rect x="322" y="792.5" width="4" height="3.5"/>
+        <rect x="328" y="792.5" width="4" height="3.5"/>
+        <rect x="334" y="792.5" width="4" height="3.5"/>
+        <rect x="542" y="792.5" width="4" height="3.5"/>
+        <rect x="548" y="792.5" width="4" height="3.5"/>
+        <rect x="554" y="792.5" width="4" height="3.5"/>
+        <rect x="560" y="792.5" width="4" height="3.5"/>
+        <rect x="566" y="792.5" width="4" height="3.5"/>
+        <rect x="572" y="792.5" width="4" height="3.5"/>
+        <rect x="578" y="792.5" width="4" height="3.5"/>
+      </g>
+
+      <!-- Decoder Title Pill -->
+      <rect x="304" y="807.5" width="272" height="15" rx="3" fill="#ffffff" fill-opacity="0.93" stroke="#a78bfa" stroke-width="0.8"/>
+      <text x="440" y="818" class="font-mono" font-size="9.2" font-weight="700" fill="#4c1d95" text-anchor="middle">4-TO-15 THERMOMETER DECODER (D[3:0] → T[14:0])</text>
+
+      <!-- 4-BIT BINARY INPUT BUS D[3:0] AT BOTTOM CENTER -->
+      <g id="binary-inputs">
+        <!-- M4 Vertical Pin Feeds passing beneath VSS M8 rail -->
+        <g stroke="#7c3aed" stroke-width="3">
+          <line x1="404" y1="836" x2="404" y2="866"/>
+          <line x1="428" y1="836" x2="428" y2="866"/>
+          <line x1="452" y1="836" x2="452" y2="866"/>
+          <line x1="476" y1="836" x2="476" y2="866"/>
+        </g>
+        <!-- Input Port Pads -->
+        <rect x="396" y="863" width="16" height="11" rx="2" fill="#7c3aed" stroke="#4c1d95" stroke-width="0.9"/>
+        <rect x="420" y="863" width="16" height="11" rx="2" fill="#7c3aed" stroke="#4c1d95" stroke-width="0.9"/>
+        <rect x="444" y="863" width="16" height="11" rx="2" fill="#7c3aed" stroke="#4c1d95" stroke-width="0.9"/>
+        <rect x="468" y="863" width="16" height="11" rx="2" fill="#7c3aed" stroke="#4c1d95" stroke-width="0.9"/>
+        <g class="font-mono" font-size="9.5" font-weight="700" fill="#4c1d95" text-anchor="middle">
+          <text x="404" y="886">D3</text>
+          <text x="428" y="886">D2</text>
+          <text x="452" y="886">D1</text>
+          <text x="476" y="886">D0</text>
+        </g>
+      </g>
+    </g>
+
+    <!-- ====================================================================== -->
+    <!--     CLEAN NON-OVERLAPPING ENGINEERING CALLOUTS IN KEEPOUT MARGINS      -->
+    <!-- ====================================================================== -->
+    <g id="layout-callouts" class="font-sans">
+      <!-- Left Inductor Keepout Callouts (x = 84..252) -->
+      <!-- 1. Top 90° Crossover -->
+      <line x1="250" y1="154" x2="394" y2="154" stroke="#64748b" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+      <circle cx="394" cy="154" r="2.3" fill="#1a4971"/>
+      <text x="86" y="150" class="callout-lbl">Top 90° Crossover</text>
+      <text x="86" y="162" class="callout-sub">UTM Overpass / M8 Underpass</text>
+
+      <!-- 2. 3-Turn Octagonal Coil -->
+      <line x1="242" y1="248" x2="286" y2="248" stroke="#64748b" stroke-width="0.9"/>
+      <circle cx="286" cy="248" r="2.3" fill="#9a5b08"/>
+      <text x="86" y="244" class="callout-lbl">3-Turn Octagonal Spiral</text>
+      <text x="86" y="256" class="callout-sub">Thick UTM (W = 15 µm, S = 9 µm)</text>
+
+      <!-- 3. EM Keepout & Slotted PGS -->
+      <line x1="234" y1="322" x2="268" y2="322" stroke="#64748b" stroke-width="0.9"/>
+      <circle cx="268" cy="322" r="2.3" fill="#d97706"/>
+      <text x="86" y="318" class="callout-lbl">EM Keepout &amp; Slotted PGS</text>
+      <text x="86" y="330" class="callout-sub">Radial Eddy-Current Shield</text>
+
+      <!-- 4. Bottom 90° Crossover -->
+      <line x1="250" y1="414" x2="394" y2="414" stroke="#64748b" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+      <circle cx="394" cy="414" r="2.3" fill="#1a4971"/>
+      <text x="86" y="410" class="callout-lbl">Bottom 90° Crossover</text>
+      <text x="86" y="422" class="callout-sub">M8 Underpass / UTM Overpass</text>
+
+      <!-- Right Inductor Keepout Callouts (x = 626..796) -->
+      <!-- 1. Center Tap VDD_CT -->
+      <line x1="448" y1="128" x2="634" y2="128" stroke="#64748b" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+      <circle cx="448" cy="128" r="2.3" fill="#0284c7"/>
+      <text x="794" y="138" class="callout-lbl" text-anchor="end">Center Tap VDD_CT</text>
+      <text x="794" y="150" class="callout-sub" text-anchor="end">M7 Exit Under Top Crossover</text>
+
+      <!-- 2. Matched Differential Halves -->
+      <line x1="594" y1="248" x2="640" y2="248" stroke="#64748b" stroke-width="0.9"/>
+      <circle cx="594" cy="248" r="2.3" fill="#9a5b08"/>
+      <text x="794" y="244" class="callout-lbl" text-anchor="end">Matched P / N Halves</text>
+      <text x="794" y="256" class="callout-sub" text-anchor="end">Equal Series R &amp; Via Count</text>
+
+      <!-- 3. Dual Guard Ring -->
+      <line x1="794" y1="322" x2="809" y2="322" stroke="#64748b" stroke-width="0.9"/>
+      <circle cx="809" cy="322" r="2.3" fill="#047857"/>
+      <text x="788" y="318" class="callout-lbl" text-anchor="end">Dual P+/N+ Guard Ring</text>
+      <text x="788" y="330" class="callout-sub" text-anchor="end">Low-Noise RF Substrate Ring</text>
+
+      <!-- 4. Differential Tank Feed -->
+      <line x1="470" y1="454" x2="634" y2="454" stroke="#64748b" stroke-width="0.9" stroke-dasharray="2.5,2"/>
+      <circle cx="470" cy="454" r="2.3" fill="#2b6cb0"/>
+      <text x="794" y="446" class="callout-lbl" text-anchor="end">Differential Tank Bus</text>
+      <text x="794" y="458" class="callout-sub" text-anchor="end">TANK_P / TANK_N Comb (M8/M7)</text>
+
+      <!-- Cap Bank Banner Badge (left/right margin of top manifold) -->
+      <text x="84" y="482" class="font-mono" font-size="8.5" font-weight="700" fill="#1e40af">TANK_P (M8)</text>
+      <text x="84" y="495" class="font-mono" font-size="8" font-weight="500" fill="#64748b">3×5 Unit Array</text>
+      <text x="796" y="482" class="font-mono" font-size="8.5" font-weight="700" fill="#991b1b" text-anchor="end">TANK_N (M8)</text>
+      <text x="796" y="495" class="font-mono" font-size="8" font-weight="500" fill="#64748b" text-anchor="end">15 Active + 6 DMY</text>
+
+      <!-- Core Trunk Labels -->
+      <text x="315" y="775" class="font-mono" font-size="7.5" font-weight="700" fill="#6d28d9" text-anchor="middle">T[L] (8)</text>
+      <text x="562" y="775" class="font-mono" font-size="7.5" font-weight="700" fill="#6d28d9" text-anchor="middle">T[R] (7)</text>
+    </g>
+
+    <!-- CAD Micron Scale Bar (bottom left inside viewport frame) -->
+    <g id="scale-bar">
+      <line x1="76" y1="881" x2="176" y2="881" stroke="#0f172a" stroke-width="1.8"/>
+      <line x1="76" y1="876" x2="76" y2="886" stroke="#0f172a" stroke-width="1.5"/>
+      <line x1="126" y1="878" x2="126" y2="884" stroke="#0f172a" stroke-width="1.2"/>
+      <line x1="176" y1="876" x2="176" y2="886" stroke="#0f172a" stroke-width="1.5"/>
+      <text x="126" y="874" class="font-mono" font-size="8.5" font-weight="700" fill="#0f172a" text-anchor="middle">50 µm</text>
+      <text x="796" y="884" class="font-mono" font-size="8.5" font-weight="600" fill="#64748b" text-anchor="end">Die Core Area: ~380 × 385 µm</text>
+    </g>
+  </g>
+
+  <!-- ====================================================================== -->
+  <!--                     RIGHT REFERENCE SIDE PANEL                         -->
+  <!--               x = 864..1204 (w=340), y = 68..898                       -->
+  <!-- ====================================================================== -->
+
+  <!-- ==================== CARD 1: PROCESS & METAL LAYER STACK ==================== -->
+  <g id="card-legend" filter="url(#card-shadow)">
+    <rect x="864" y="68" width="340" height="252" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="864" y="68" width="340" height="28" rx="8" fill="#f8fafc"/>
+    <line x1="864" y1="96" x2="1204" y2="96" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="878" y="86" class="font-sans card-hdr">PROCESS &amp; METAL LAYER STACK</text>
+
+    <!-- Legend Items (10 compact rows, dy = 21px, y = 106..295) -->
+    <g class="font-sans">
+      <!-- 1. UTM (M9) -->
+      <rect x="878" y="105" width="24" height="12" rx="1.5" fill="#e59a24" stroke="#9a5b08" stroke-width="1.1"/>
+      <rect x="878" y="105" width="24" height="12" rx="1.5" fill="url(#utm-hatch)"/>
+      <text x="910" y="114.5" class="leg-name">UTM (M9)</text>
+      <text x="980" y="114.5" class="leg-desc">3-Turn Octagonal Coil &amp; RF Pads</text>
+
+      <!-- 2. M8 -->
+      <rect x="878" y="126" width="24" height="12" rx="1.5" fill="#2b6cb0" stroke="#1a4971" stroke-width="1"/>
+      <rect x="878" y="126" width="24" height="12" rx="1.5" fill="url(#m8-hatch)"/>
+      <text x="910" y="135.5" class="leg-name">Metal 8</text>
+      <text x="980" y="135.5" class="leg-desc">Crossovers, Tank Manifolds, Rails</text>
+
+      <!-- 3. M7 -->
+      <rect x="878" y="147" width="24" height="12" rx="1.5" fill="#0284c7" stroke="#0369a1" stroke-width="1"/>
+      <rect x="878" y="147" width="24" height="12" rx="1.5" fill="url(#m7-hatch)"/>
+      <text x="910" y="156.5" class="leg-name">Metal 7</text>
+      <text x="980" y="156.5" class="leg-desc">Center Tap VDD_CT &amp; Tank Spines</text>
+
+      <!-- 4. M6/M5 -->
+      <rect x="878" y="168" width="24" height="12" rx="1.5" fill="#0d9488" stroke="#115e59" stroke-width="0.9"/>
+      <rect x="890" y="168" width="12" height="12" rx="1" fill="#14b8a6" stroke="#0f766e" stroke-width="0.7"/>
+      <text x="910" y="177.5" class="leg-name">M6 / M5</text>
+      <text x="980" y="177.5" class="leg-desc">Interdigitated MOM Unit Caps (Cᵤ)</text>
+
+      <!-- 5. M4/M3 -->
+      <rect x="878" y="189" width="24" height="12" rx="1.5" fill="#7c3aed" stroke="#4c1d95" stroke-width="0.9"/>
+      <text x="910" y="198.5" class="leg-name">M4 / M3</text>
+      <text x="980" y="198.5" class="leg-desc">Thermometer Bus T[14:0] &amp; X-Couple</text>
+
+      <!-- 6. M2/M1 -->
+      <rect x="878" y="210" width="24" height="12" rx="1.5" fill="#64748b" stroke="#334155" stroke-width="0.9"/>
+      <text x="910" y="219.5" class="leg-name">M2 / M1</text>
+      <text x="980" y="219.5" class="leg-desc">Local Drain/Source &amp; V_TAIL Strap</text>
+
+      <!-- 7. Poly -->
+      <rect x="878" y="231" width="24" height="12" rx="1.5" fill="#dc2626" stroke="#991b1b" stroke-width="0.9"/>
+      <text x="910" y="240.5" class="leg-name">Poly (PO)</text>
+      <text x="980" y="240.5" class="leg-desc">NMOS Switch, −gₘ Core &amp; Logic Gates</text>
+
+      <!-- 8. Active/OD + N-Well -->
+      <rect x="878" y="252" width="11" height="12" rx="1.5" fill="#22c55e" fill-opacity="0.65" stroke="#15803d" stroke-width="0.9"/>
+      <rect x="891" y="252" width="11" height="12" rx="1.5" fill="#bbf7d0" fill-opacity="0.55" stroke="#16a34a" stroke-width="0.8" stroke-dasharray="2,1"/>
+      <text x="910" y="261.5" class="leg-name">OD / NW</text>
+      <text x="980" y="261.5" class="leg-desc">Active Diffusion &amp; PMOS N-Well</text>
+
+      <!-- 9. Guard Ring -->
+      <rect x="878" y="273" width="24" height="12" rx="1.5" fill="url(#guard-hatch)" stroke="#047857" stroke-width="0.9"/>
+      <text x="910" y="282.5" class="leg-name">Guard Ring</text>
+      <text x="980" y="282.5" class="leg-desc">Dual P+/N+ RF/Digital Isolation</text>
+
+      <!-- 10. Via Arrays -->
+      <rect x="878" y="294" width="24" height="12" rx="1.5" fill="#f8fafc" stroke="#94a3b8" stroke-width="0.9"/>
+      <use href="#via-2x2" xlink:href="#via-2x2" x="884.5" y="300"/>
+      <use href="#via-2x2" xlink:href="#via-2x2" x="895.5" y="300"/>
+      <text x="910" y="303.5" class="leg-name">Via Arrays</text>
+      <text x="980" y="303.5" class="leg-desc">V8, V7, V6 &amp; Contact Micro-Grids</text>
+    </g>
+  </g>
+
+  <!-- ==================== CARD 2: 4-BIT THERMOMETER CODE MATRIX ==================== -->
+  <g id="card-thermometer" filter="url(#card-shadow)">
+    <rect x="864" y="334" width="340" height="248" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="864" y="334" width="340" height="28" rx="8" fill="#f8fafc"/>
+    <line x1="864" y1="362" x2="1204" y2="362" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="878" y="352" class="font-sans card-hdr">4-BIT THERMOMETER MATRIX (15 UNIT CELLS)</text>
+
+    <text x="878" y="378" class="font-sans card-sub">Common-centroid center-out order · Example: D[3:0] = 0111₂ (7 ON)</text>
+
+    <!-- 3x5 Physical Mapping Grid (x = 884..1184, w=300 -> 5 cols × 56px + 5px gap) -->
+    <g id="therm-matrix" class="font-mono">
+      <!-- Column headers -->
+      <g font-size="8.5" font-weight="600" fill="#64748b" text-anchor="middle">
+        <text x="912"  y="394">Col 0</text>
+        <text x="973"  y="394">Col 1</text>
+        <text x="1034" y="394" fill="#dc2626">Col 2 (0)</text>
+        <text x="1095" y="394">Col 3</text>
+        <text x="1156" y="394">Col 4</text>
+      </g>
+
+      <!-- Row 0 (y = 400..432): T11, T5(ON), T3(ON), T6(ON), T12 -->
+      <rect x="884"  y="400" width="56" height="32" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="912"  y="414" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">T11</text>
+      <text x="912"  y="426" font-size="8" fill="#94a3b8" text-anchor="middle">OFF</text>
+
+      <rect x="945"  y="400" width="56" height="32" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.2"/>
+      <text x="973"  y="414" font-size="10" font-weight="700" fill="#0f766e" text-anchor="middle">T5</text>
+      <text x="973"  y="426" font-size="8" font-weight="700" fill="#0d9488" text-anchor="middle">ON</text>
+
+      <rect x="1006" y="400" width="56" height="32" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.2"/>
+      <text x="1034" y="414" font-size="10" font-weight="700" fill="#0f766e" text-anchor="middle">T3</text>
+      <text x="1034" y="426" font-size="8" font-weight="700" fill="#0d9488" text-anchor="middle">ON</text>
+
+      <rect x="1067" y="400" width="56" height="32" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.2"/>
+      <text x="1095" y="414" font-size="10" font-weight="700" fill="#0f766e" text-anchor="middle">T6</text>
+      <text x="1095" y="426" font-size="8" font-weight="700" fill="#0d9488" text-anchor="middle">ON</text>
+
+      <rect x="1128" y="400" width="56" height="32" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="1156" y="414" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">T12</text>
+      <text x="1156" y="426" font-size="8" fill="#94a3b8" text-anchor="middle">OFF</text>
+
+      <!-- Row 1 (y = 438..470): T9, T1(ON), T0(ON-CENTER), T2(ON), T10 -->
+      <rect x="884"  y="438" width="56" height="32" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="912"  y="452" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">T9</text>
+      <text x="912"  y="464" font-size="8" fill="#94a3b8" text-anchor="middle">OFF</text>
+
+      <rect x="945"  y="438" width="56" height="32" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.2"/>
+      <text x="973"  y="452" font-size="10" font-weight="700" fill="#0f766e" text-anchor="middle">T1</text>
+      <text x="973"  y="464" font-size="8" font-weight="700" fill="#0d9488" text-anchor="middle">ON</text>
+
+      <rect x="1006" y="438" width="56" height="32" rx="4" fill="#99f6e4" stroke="#0f766e" stroke-width="1.6"/>
+      <text x="1034" y="452" font-size="10.5" font-weight="800" fill="#134e4a" text-anchor="middle">T0 ★</text>
+      <text x="1034" y="464" font-size="8" font-weight="700" fill="#0f766e" text-anchor="middle">CENTER</text>
+
+      <rect x="1067" y="438" width="56" height="32" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.2"/>
+      <text x="1095" y="452" font-size="10" font-weight="700" fill="#0f766e" text-anchor="middle">T2</text>
+      <text x="1095" y="464" font-size="8" font-weight="700" fill="#0d9488" text-anchor="middle">ON</text>
+
+      <rect x="1128" y="438" width="56" height="32" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="1156" y="452" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">T10</text>
+      <text x="1156" y="464" font-size="8" fill="#94a3b8" text-anchor="middle">OFF</text>
+
+      <!-- Row 2 (y = 476..508): T13, T7, T4(ON), T8, T14 -->
+      <rect x="884"  y="476" width="56" height="32" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="912"  y="490" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">T13</text>
+      <text x="912"  y="502" font-size="8" fill="#94a3b8" text-anchor="middle">OFF</text>
+
+      <rect x="945"  y="476" width="56" height="32" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="973"  y="490" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">T7</text>
+      <text x="973"  y="502" font-size="8" fill="#94a3b8" text-anchor="middle">OFF</text>
+
+      <rect x="1006" y="476" width="56" height="32" rx="4" fill="#ccfbf1" stroke="#0d9488" stroke-width="1.2"/>
+      <text x="1034" y="490" font-size="10" font-weight="700" fill="#0f766e" text-anchor="middle">T4</text>
+      <text x="1034" y="502" font-size="8" font-weight="700" fill="#0d9488" text-anchor="middle">ON</text>
+
+      <rect x="1067" y="476" width="56" height="32" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="1095" y="490" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">T8</text>
+      <text x="1095" y="502" font-size="8" fill="#94a3b8" text-anchor="middle">OFF</text>
+
+      <rect x="1128" y="476" width="56" height="32" rx="4" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+      <text x="1156" y="490" font-size="10" font-weight="700" fill="#475569" text-anchor="middle">T14</text>
+      <text x="1156" y="502" font-size="8" fill="#94a3b8" text-anchor="middle">OFF</text>
+    </g>
+
+    <!-- Tuning Equation & Monotonicity Callout Strip -->
+    <rect x="878" y="520" width="312" height="50" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.9"/>
+    <text x="1034" y="537" class="font-mono" font-size="9.5" font-weight="700" fill="#0f172a" text-anchor="middle">f_osc(D) = 1 / [ 2π √( L_tank · (C₀ + D · ΔC_u) ) ]</text>
+    <text x="1034" y="553" class="font-sans" font-size="9.2" fill="#475569" text-anchor="middle">D ∈ {0..15} · N = 2⁴ − 1 = 15 identical ΔC_u cells</text>
+    <text x="1034" y="565" class="font-sans" font-size="8.8" font-weight="600" fill="#0f766e" text-anchor="middle">Inherent monotonicity · Low DNL · Symmetric Q profile</text>
+  </g>
+
+  <!-- ==================== CARD 3: EQUIVALENT DIFFERENTIAL LC DCO CIRCUIT ==================== -->
+  <g id="card-schematic" filter="url(#card-shadow)">
+    <rect x="864" y="596" width="340" height="302" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+    <rect x="864" y="596" width="340" height="28" rx="8" fill="#f8fafc"/>
+    <line x1="864" y1="624" x2="1204" y2="624" stroke="#e2e8f0" stroke-width="1"/>
+    <text x="878" y="614" class="font-sans card-hdr">EQUIVALENT DIFFERENTIAL LC DCO CIRCUIT</text>
+
+    <!-- Schematic Drawing (centered at sx = 1034) -->
+    <g id="mini-schematic" stroke="#1e293b" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <!-- Top VDD Supply Rail & Center Tap -->
+      <line x1="1014" y1="642" x2="1054" y2="642" stroke-width="2"/>
+      <text x="1034" y="637" class="font-mono schem-lbl" stroke="none" text-anchor="middle">VDD</text>
+      <line x1="1034" y1="642" x2="1034" y2="664"/>
+      <circle cx="1034" cy="664" r="2.2" fill="#0284c7" stroke="#0369a1"/>
+      <text x="1062" y="654" class="font-mono schem-sub" stroke="none" fill="#0369a1">VDD_CT</text>
+
+      <!-- 3-Turn Center-Tapped Differential Inductor (Left half + Right half) -->
+      <!-- Left coil: x = 954..1034 (3 arcs) -->
+      <path d="M 954 664 H 965 A 10 10 0 0 1 985 664 A 10 10 0 0 1 1005 664 A 10 10 0 0 1 1025 664 H 1034" stroke="#b45309" stroke-width="1.7"/>
+      <!-- Right coil: x = 1034..1114 (3 arcs) -->
+      <path d="M 1034 664 H 1043 A 10 10 0 0 1 1063 664 A 10 10 0 0 1 1083 664 A 10 10 0 0 1 1103 664 H 1114" stroke="#b45309" stroke-width="1.7"/>
+      <text x="1034" y="681" class="font-mono schem-sub" stroke="none" text-anchor="middle" fill="#92400e">L_tank (3-Turn Symmetric)</text>
+
+      <!-- Main Differential Tank Rails (TANK_P at x=954, TANK_N at x=1114) -->
+      <line x1="954"  y1="664" x2="954"  y2="824"/>
+      <line x1="1114" y1="664" x2="1114" y2="824"/>
+      <text x="946"  y="695" class="font-mono schem-sub" stroke="none" text-anchor="end" fill="#1d4ed8">TANK_P</text>
+      <text x="1122" y="695" class="font-mono schem-sub" stroke="none" text-anchor="start" fill="#b91c1c">TANK_N</text>
+
+      <!-- Switched-Capacitor Bank Branch (y = 716, dashed box for ×15 array) -->
+      <rect x="965" y="693" width="138" height="46" rx="4" fill="#f0fdfa" fill-opacity="0.65" stroke="#0d9488" stroke-width="0.9" stroke-dasharray="3,2"/>
+      <!-- Left wire + C_u -->
+      <circle cx="954" cy="712" r="2.2" fill="#1e293b"/>
+      <line x1="954" y1="712" x2="985" y2="712"/>
+      <line x1="985" y1="703" x2="985" y2="721" stroke="#0f766e" stroke-width="1.8"/>
+      <line x1="991" y1="703" x2="991" y2="721" stroke="#0f766e" stroke-width="1.8"/>
+      <line x1="991" y1="712" x2="1020" y2="712"/>
+      <text x="988" y="700" class="font-mono" font-size="8" font-weight="700" fill="#0f766e" stroke="none" text-anchor="middle">Cᵤ</text>
+
+      <!-- Center NMOS Switch M_SW -->
+      <path d="M 1020 712 V 720 H 1048 V 712"/>
+      <line x1="1022" y1="724" x2="1046" y2="724" stroke="#dc2626" stroke-width="1.6"/>
+      <line x1="1034" y1="724" x2="1034" y2="746" stroke="#7c3aed" stroke-width="1.3"/>
+      <text x="1034" y="707" class="font-mono" font-size="8" font-weight="700" fill="#1e293b" stroke="none" text-anchor="middle">M_SW</text>
+
+      <!-- Right C_u + wire -->
+      <line x1="1048" y1="712" x2="1077" y2="712"/>
+      <line x1="1077" y1="703" x2="1077" y2="721" stroke="#0f766e" stroke-width="1.8"/>
+      <line x1="1083" y1="703" x2="1083" y2="721" stroke="#0f766e" stroke-width="1.8"/>
+      <line x1="1083" y1="712" x2="1114" y2="712"/>
+      <circle cx="1114" cy="712" r="2.2" fill="#1e293b"/>
+      <text x="1080" y="700" class="font-mono" font-size="8" font-weight="700" fill="#0f766e" stroke="none" text-anchor="middle">Cᵤ</text>
+      <text x="1098" y="735" class="font-mono" font-size="8" font-weight="700" fill="#0f766e" stroke="none" text-anchor="end">×15</text>
+
+      <!-- Mini 4-to-15 Decoder Pill -->
+      <rect x="996" y="746" width="76" height="16" rx="3" fill="#faf5ff" stroke="#7c3aed" stroke-width="1"/>
+      <text x="1034" y="757" class="font-mono" font-size="8" font-weight="700" fill="#4c1d95" stroke="none" text-anchor="middle">4→15 Dec</text>
+      <text x="1048" y="743" class="font-mono" font-size="7.5" font-weight="700" fill="#7c3aed" stroke="none">T[14:0]</text>
+      <line x1="974" y1="754" x2="994" y2="754" stroke="#7c3aed" stroke-width="1.2" marker-end="url(#arr-purple)"/>
+      <text x="971" y="757" class="font-mono" font-size="8" font-weight="700" fill="#4c1d95" stroke="none" text-anchor="end">D[3:0]</text>
+
+      <!-- Differential Output Buffer Ports OUTP / OUTN -->
+      <circle cx="954" cy="775" r="2.2" fill="#1e293b"/>
+      <line x1="954" y1="775" x2="926" y2="775"/>
+      <circle cx="923" cy="775" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+      <text x="916" y="778" class="font-mono schem-lbl" stroke="none" text-anchor="end">OUTP</text>
+
+      <circle cx="1114" cy="775" r="2.2" fill="#1e293b"/>
+      <line x1="1114" y1="775" x2="1142" y2="775"/>
+      <circle cx="1145" cy="775" r="3" fill="#ffffff" stroke="#1e293b" stroke-width="1.3"/>
+      <text x="1152" y="778" class="font-mono schem-lbl" stroke="none" text-anchor="start">OUTN</text>
+
+      <!-- Cross-Coupled NMOS Pair M_N1 & M_N2 (y = 786..816) -->
+      <!-- M_N1 (Left, gate on right at x=972) -->
+      <path d="M 954 788 H 966 V 812 H 954"/>
+      <line x1="971" y1="790" x2="971" y2="810" stroke="#dc2626" stroke-width="1.6"/>
+      <text x="945" y="803" class="font-mono schem-sub" stroke="none" text-anchor="end">M_N1</text>
+
+      <!-- M_N2 (Right, gate on left at x=1096) -->
+      <path d="M 1114 788 H 1102 V 812 H 1114"/>
+      <line x1="1097" y1="790" x2="1097" y2="810" stroke="#dc2626" stroke-width="1.6"/>
+      <text x="1123" y="803" class="font-mono schem-sub" stroke="none" text-anchor="start">M_N2</text>
+
+      <!-- Cross-Coupling Gate Wires -->
+      <path d="M 954 775 L 998 775 L 1068 800 L 1097 800" stroke="#7c3aed" stroke-width="1.2"/>
+      <path d="M 1114 775 L 1070 775 L 1000 800 L 971 800" stroke="#475569" stroke-width="1.2"/>
+
+      <!-- Common Source Rail & Tail Current Source M_TAIL -->
+      <line x1="954" y1="824" x2="1114" y2="824"/>
+      <line x1="1034" y1="824" x2="1034" y2="831"/>
+      <circle cx="1034" cy="840" r="9" fill="#f8fafc" stroke="#1e293b" stroke-width="1.3"/>
+      <line x1="1034" y1="834" x2="1034" y2="844" stroke="#1e293b" stroke-width="1.2" marker-end="url(#arr-dark)"/>
+      <text x="1049" y="843" class="font-mono schem-sub" stroke="none">M_TAIL (I_bias)</text>
+      <!-- GND Symbol -->
+      <line x1="1034" y1="849" x2="1034" y2="856"/>
+      <line x1="1024" y1="856" x2="1044" y2="856" stroke-width="1.6"/>
+      <line x1="1028" y1="860" x2="1040" y2="860" stroke-width="1.3"/>
+      <line x1="1031.5" y1="864" x2="1036.5" y2="864" stroke-width="1.1"/>
+    </g>
+
+    <!-- Bottom Architecture Summary Badges inside Card 3 -->
+    <line x1="878" y1="872" x2="1190" y2="872" stroke="#e2e8f0" stroke-width="1"/>
+    <g class="font-mono" font-size="8.5" font-weight="700" text-anchor="middle">
+      <rect x="878" y="877" width="98" height="15" rx="3" fill="#fffbeb" stroke="#fcd34d" stroke-width="0.8"/>
+      <text x="927" y="887.5" fill="#92400e">3-Turn Octagonal</text>
+
+      <rect x="984" y="877" width="98" height="15" rx="3" fill="#f0fdfa" stroke="#5eead4" stroke-width="0.8"/>
+      <text x="1033" y="887.5" fill="#0f766e">15× Unit MOM</text>
+
+      <rect x="1090" y="877" width="100" height="15" rx="3" fill="#faf5ff" stroke="#c4b5fd" stroke-width="0.8"/>
+      <text x="1140" y="887.5" fill="#5b21b6">4-Bit Thermometer</text>
+    </g>
+  </g>
+</svg>

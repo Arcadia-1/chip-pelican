@@ -1,0 +1,586 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1400" viewBox="0 0 1100 1400" font-family="Menlo, Consolas, monospace">
+<defs>
+<pattern id="mom" width="6" height="6" patternUnits="userSpaceOnUse">
+  <rect width="6" height="6" fill="#eef2ff"/>
+  <rect x="0" width="2.4" height="6" fill="#3b82f6"/>
+  <rect x="3" width="2.4" height="6" fill="#ec4899"/>
+</pattern>
+<pattern id="stdcell" width="12" height="14" patternUnits="userSpaceOnUse">
+  <rect width="12" height="14" fill="#f1f5f9"/>
+  <rect y="2" width="12" height="4" fill="#86efac" opacity="0.6"/>
+  <rect y="8" width="12" height="4" fill="#86efac" opacity="0.6"/>
+  <rect x="3" width="2" height="14" fill="#ef4444" opacity="0.7"/>
+  <rect x="8" width="2" height="14" fill="#ef4444" opacity="0.7"/>
+</pattern>
+<marker id="arr" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse">
+  <path d="M0,0 L8,4 L0,8 z" fill="#475569"/>
+</marker>
+</defs>
+<rect x="0.0" y="0.0" width="1100.0" height="1400.0" fill="#ffffff" />
+<rect x="20.0" y="60.0" width="1060.0" height="1320.0" fill="none" stroke="#94a3b8" stroke-width="3" stroke-dasharray="10,6"/>
+<text x="550.0" y="36.0" font-size="18" text-anchor="middle" fill="#111827" font-weight="bold">4-bit thermometer-coded LC DCO — 3-turn symmetric octagonal inductor (layout view)</text>
+<text x="1070.0" y="1372.0" font-size="10" text-anchor="end" fill="#475569" >seal ring</text>
+<polyline points="530.0,90.2 438.3,90.2 280.2,248.3 280.2,471.7 438.3,629.8 455.0,629.8" fill="none" stroke="#86efac" stroke-width="8" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="530.0,90.2 438.3,90.2 280.2,248.3 280.2,471.7 438.3,629.8 455.0,629.8" fill="none" stroke="#3b82f6" stroke-width="3" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="570.0,90.2 661.7,90.2 819.8,248.3 819.8,471.7 661.7,629.8 645.0,629.8" fill="none" stroke="#86efac" stroke-width="8" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="570.0,90.2 661.7,90.2 819.8,248.3 819.8,471.7 661.7,629.8 645.0,629.8" fill="none" stroke="#3b82f6" stroke-width="3" stroke-linejoin="miter" stroke-linecap="butt" />
+<text x="335.0" y="145.0" font-size="11" text-anchor="end" fill="#475569" >P+ guard ring</text>
+<polyline points="522.0,129.0 454.3,129.0 319.0,264.3 319.0,455.7 454.3,591.0 480.0,591.0" fill="none" stroke="#f97316" stroke-width="22" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="578.0,129.0 645.7,129.0 781.0,264.3 781.0,455.7 645.7,591.0 620.0,591.0" fill="none" stroke="#f97316" stroke-width="22" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="522.0,158.6 466.6,158.6 348.6,276.6 348.6,443.4 466.6,561.4 522.0,561.4" fill="none" stroke="#f97316" stroke-width="22" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="578.0,158.6 633.4,158.6 751.4,276.6 751.4,443.4 633.4,561.4 578.0,561.4" fill="none" stroke="#f97316" stroke-width="22" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="522.0,531.8 478.8,531.8 378.2,431.2 378.2,288.8 478.8,188.2 621.2,188.2 721.8,288.8 721.8,431.2 621.2,531.8 578.0,531.8" fill="none" stroke="#f97316" stroke-width="22" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="522.0,129.0 578.0,158.6" fill="none" stroke="#f97316" stroke-width="22" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="522.0,158.6 578.0,129.0" fill="none" stroke="#a855f7" stroke-width="18" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="516.0" y="152.6" width="5.0" height="5.0" fill="#111827" />
+<rect x="516.0" y="159.6" width="5.0" height="5.0" fill="#111827" />
+<rect x="523.0" y="152.6" width="5.0" height="5.0" fill="#111827" />
+<rect x="523.0" y="159.6" width="5.0" height="5.0" fill="#111827" />
+<rect x="572.0" y="123.0" width="5.0" height="5.0" fill="#111827" />
+<rect x="572.0" y="130.0" width="5.0" height="5.0" fill="#111827" />
+<rect x="579.0" y="123.0" width="5.0" height="5.0" fill="#111827" />
+<rect x="579.0" y="130.0" width="5.0" height="5.0" fill="#111827" />
+<polyline points="578.0,561.4 522.0,531.8" fill="none" stroke="#f97316" stroke-width="22" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="578.0,531.8 522.0,561.4" fill="none" stroke="#a855f7" stroke-width="18" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="572.0" y="525.8" width="5.0" height="5.0" fill="#111827" />
+<rect x="572.0" y="532.8" width="5.0" height="5.0" fill="#111827" />
+<rect x="579.0" y="525.8" width="5.0" height="5.0" fill="#111827" />
+<rect x="579.0" y="532.8" width="5.0" height="5.0" fill="#111827" />
+<rect x="516.0" y="555.4" width="5.0" height="5.0" fill="#111827" />
+<rect x="516.0" y="562.4" width="5.0" height="5.0" fill="#111827" />
+<rect x="523.0" y="555.4" width="5.0" height="5.0" fill="#111827" />
+<rect x="523.0" y="562.4" width="5.0" height="5.0" fill="#111827" />
+<polyline points="550.0,188.2 550.0,92.0" fill="none" stroke="#64748b" stroke-width="16" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="544.0" y="182.2" width="5.0" height="5.0" fill="#111827" />
+<rect x="544.0" y="189.2" width="5.0" height="5.0" fill="#111827" />
+<rect x="551.0" y="182.2" width="5.0" height="5.0" fill="#111827" />
+<rect x="551.0" y="189.2" width="5.0" height="5.0" fill="#111827" />
+<polyline points="440.0,92.0 660.0,92.0" fill="none" stroke="#f97316" stroke-width="16" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="544.0" y="86.0" width="5.0" height="5.0" fill="#111827" />
+<rect x="544.0" y="93.0" width="5.0" height="5.0" fill="#111827" />
+<rect x="551.0" y="86.0" width="5.0" height="5.0" fill="#111827" />
+<rect x="551.0" y="93.0" width="5.0" height="5.0" fill="#111827" />
+<text x="550.0" y="78.0" font-size="12" text-anchor="middle" fill="#111827" >VDD (center tap)</text>
+<text x="590.0" y="150.0" font-size="10" text-anchor="start" fill="#475569" >CT</text>
+<polyline points="480.0,591.0 480.0,620.0 330.0,770.0 330.0,782.0" fill="none" stroke="#f97316" stroke-width="22" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="620.0,591.0 620.0,620.0 770.0,770.0 770.0,782.0" fill="none" stroke="#f97316" stroke-width="22" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="322.0" y="770.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="322.0" y="776.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="322.0" y="782.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="328.0" y="770.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="328.0" y="776.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="328.0" y="782.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="334.0" y="770.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="334.0" y="776.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="334.0" y="782.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="762.0" y="770.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="762.0" y="776.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="762.0" y="782.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="768.0" y="770.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="768.0" y="776.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="768.0" y="782.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="774.0" y="770.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="774.0" y="776.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="774.0" y="782.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="330.0,780.0 330.0,1215.0" fill="none" stroke="#0d9488" stroke-width="16" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="770.0,780.0 770.0,1215.0" fill="none" stroke="#0d9488" stroke-width="16" stroke-linejoin="miter" stroke-linecap="butt" />
+<text x="300.0" y="1000.0" font-size="13" text-anchor="middle" fill="#0d9488" transform="rotate(-90 300 1000)" font-weight="bold">OUTP</text>
+<text x="800.0" y="1000.0" font-size="13" text-anchor="middle" fill="#0d9488" transform="rotate(-90 800 1000)" font-weight="bold">OUTN</text>
+<text x="550.0" y="350.0" font-size="22" text-anchor="middle" fill="#9a3412" font-weight="bold">L</text>
+<text x="550.0" y="372.0" font-size="11" text-anchor="middle" fill="#9a3412" >3-turn, octagonal</text>
+<text x="550.0" y="388.0" font-size="11" text-anchor="middle" fill="#9a3412" >W=12µm S=3µm</text>
+<line x1="265" y1="129.0" x2="265" y2="591.0" stroke="#475569" stroke-width="1.2" marker-start="url(#arr)" marker-end="url(#arr)"/>
+<line x1="258" y1="129.0" x2="446.3" y2="129.0" stroke="#475569" stroke-width="0.8" stroke-dasharray="3,3"/>
+<line x1="258" y1="591.0" x2="446.3" y2="591.0" stroke="#475569" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="252.0" y="360.0" font-size="11" text-anchor="middle" fill="#475569" transform="rotate(-90 252 360)">D_out ≈ 240 µm</text>
+<text x="440.0" y="123.0" font-size="10" text-anchor="end" fill="#475569" >M9 bridge / M8 underpass</text>
+<text x="550.0" y="507.8" font-size="10" text-anchor="middle" fill="#475569" >M9 / M8 crossover</text>
+<text x="550.0" y="768.0" font-size="12" text-anchor="middle" fill="#111827" font-weight="bold">Thermometer-coded switched-MOM cap bank: 15 × Cu  (T‹14:0›)</text>
+<rect x="346.0" y="793.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="793.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,801.0 346.0,801.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="799.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,801.0 770.0,801.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="799.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="795.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="790.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="790.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="799.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="799.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="799.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="799.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="799.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,801.0 528.0,801.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,801.0 622.0,801.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,801.0 528.0,801.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="810.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="809.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,811.5 830.0,811.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<text x="812.0" y="808.0" font-size="9" text-anchor="end" fill="#166534" >T‹0›</text>
+<rect x="346.0" y="815.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="815.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,823.0 346.0,823.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="821.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,823.0 770.0,823.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="821.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="817.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="812.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="812.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="821.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="821.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="821.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="821.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="821.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,823.0 528.0,823.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,823.0 622.0,823.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,823.0 528.0,823.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="832.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="831.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,833.5 830.0,833.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="346.0" y="837.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="837.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,845.0 346.0,845.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="843.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,845.0 770.0,845.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="843.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="839.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="834.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="834.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="843.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="843.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="843.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="843.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="843.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,845.0 528.0,845.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,845.0 622.0,845.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,845.0 528.0,845.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="854.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="853.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,855.5 830.0,855.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="346.0" y="859.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="859.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,867.0 346.0,867.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="865.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,867.0 770.0,867.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="865.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="861.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="856.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="856.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="865.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="865.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="865.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="865.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="865.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,867.0 528.0,867.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,867.0 622.0,867.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,867.0 528.0,867.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="876.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="875.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,877.5 830.0,877.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="346.0" y="881.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="881.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,889.0 346.0,889.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="887.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,889.0 770.0,889.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="887.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="883.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="878.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="878.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="887.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="887.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="887.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="887.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="887.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,889.0 528.0,889.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,889.0 622.0,889.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,889.0 528.0,889.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="898.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="897.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,899.5 830.0,899.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="346.0" y="903.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="903.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,911.0 346.0,911.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="909.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,911.0 770.0,911.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="909.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="905.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="900.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="900.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="909.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="909.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="909.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="909.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="909.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,911.0 528.0,911.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,911.0 622.0,911.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,911.0 528.0,911.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="920.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="919.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,921.5 830.0,921.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="346.0" y="925.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="925.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,933.0 346.0,933.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="931.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,933.0 770.0,933.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="931.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="927.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="922.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="922.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="931.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="931.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="931.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="931.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="931.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,933.0 528.0,933.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,933.0 622.0,933.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,933.0 528.0,933.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="942.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="941.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,943.5 830.0,943.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="346.0" y="947.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="947.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,955.0 346.0,955.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="953.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,955.0 770.0,955.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="953.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="949.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="944.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="944.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="953.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="953.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="953.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="953.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="953.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,955.0 528.0,955.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,955.0 622.0,955.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,955.0 528.0,955.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="964.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="963.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,965.5 830.0,965.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<text x="812.0" y="962.0" font-size="9" text-anchor="end" fill="#166534" >T‹7›</text>
+<rect x="346.0" y="969.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="969.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,977.0 346.0,977.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="975.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,977.0 770.0,977.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="975.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="971.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="966.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="966.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="975.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="975.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="975.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="975.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="975.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,977.0 528.0,977.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,977.0 622.0,977.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,977.0 528.0,977.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="986.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="985.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,987.5 830.0,987.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="346.0" y="991.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="991.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,999.0 346.0,999.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="997.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,999.0 770.0,999.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="997.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="993.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="988.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="988.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="997.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="997.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="997.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="997.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="997.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,999.0 528.0,999.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,999.0 622.0,999.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,999.0 528.0,999.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="1008.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="1007.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,1009.5 830.0,1009.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="346.0" y="1013.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="1013.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,1021.0 346.0,1021.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="1019.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,1021.0 770.0,1021.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="1019.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="1015.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="1010.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="1010.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="1019.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="1019.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="1019.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="1019.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="1019.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,1021.0 528.0,1021.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,1021.0 622.0,1021.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,1021.0 528.0,1021.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="1030.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="1029.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,1031.5 830.0,1031.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="346.0" y="1035.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="1035.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,1043.0 346.0,1043.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="1041.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,1043.0 770.0,1043.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="1041.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="1037.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="1032.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="1032.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="1041.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="1041.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="1041.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="1041.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="1041.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,1043.0 528.0,1043.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,1043.0 622.0,1043.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,1043.0 528.0,1043.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="1052.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="1051.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,1053.5 830.0,1053.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="346.0" y="1057.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="1057.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,1065.0 346.0,1065.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="1063.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,1065.0 770.0,1065.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="1063.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="1059.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="1054.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="1054.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="1063.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="1063.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="1063.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="1063.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="1063.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,1065.0 528.0,1065.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,1065.0 622.0,1065.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,1065.0 528.0,1065.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="1074.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="1073.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,1075.5 830.0,1075.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="346.0" y="1079.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="1079.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,1087.0 346.0,1087.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="1085.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,1087.0 770.0,1087.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="1085.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="1081.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="1076.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="1076.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="1085.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="1085.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="1085.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="1085.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="1085.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,1087.0 528.0,1087.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,1087.0 622.0,1087.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,1087.0 528.0,1087.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="1096.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="1095.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,1097.5 830.0,1097.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="346.0" y="1101.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<rect x="622.0" y="1101.0" width="132.0" height="16.0" fill="url(#mom)" stroke="#3b82f6" stroke-width="0.8"/>
+<polyline points="330.0,1109.0 346.0,1109.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="338.0" y="1107.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="754.0,1109.0 770.0,1109.0" fill="none" stroke="#0d9488" stroke-width="6" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="758.0" y="1107.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="505.0" y="1103.0" width="90.0" height="12.0" fill="#86efac" />
+<rect x="537.5" y="1098.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="557.5" y="1098.0" width="5.0" height="22.0" fill="#ef4444" />
+<rect x="513.0" y="1107.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="526.0" y="1107.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="548.0" y="1107.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="570.0" y="1107.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="583.0" y="1107.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="478.0,1109.0 528.0,1109.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="572.0,1109.0 622.0,1109.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="515.0,1109.0 528.0,1109.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="537.5" y="1118.0" width="25.0" height="3.0" fill="#ef4444" />
+<rect x="560.2" y="1117.8" width="3.5" height="3.5" fill="#111827" />
+<polyline points="562.0,1119.5 830.0,1119.5" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linejoin="miter" stroke-linecap="butt" />
+<text x="812.0" y="1116.0" font-size="9" text-anchor="end" fill="#166534" >T‹14›</text>
+<rect x="340.0" y="786.0" width="420.0" height="338.0" fill="none" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4,3"/>
+<text x="345.0" y="1136.0" font-size="10" text-anchor="start" fill="#475569" >unit cell: Cu – M_sw – Cu (differential), gate = T‹i›</text>
+<rect x="830.0" y="790.0" width="170.0" height="330.0" fill="url(#stdcell)" stroke="#64748b" stroke-width="1.5"/>
+<rect x="830.0" y="790.0" width="170.0" height="330.0" fill="#ffffff" opacity="0.55"/>
+<text x="915.0" y="930.0" font-size="14" text-anchor="middle" fill="#111827" font-weight="bold">4b → 15b</text>
+<text x="915.0" y="950.0" font-size="13" text-anchor="middle" fill="#111827" font-weight="bold">thermometer</text>
+<text x="915.0" y="968.0" font-size="11" text-anchor="middle" fill="#111827" >decoder + retimer</text>
+<text x="915.0" y="986.0" font-size="10" text-anchor="middle" fill="#475569" >(std-cell rows)</text>
+<polyline points="1000.0,850.0 1050.0,850.0" fill="none" stroke="#22c55e" stroke-width="3" stroke-linejoin="miter" stroke-linecap="butt" />
+<text x="1056.0" y="854.0" font-size="11" text-anchor="start" fill="#111827" >D‹0›</text>
+<polyline points="1000.0,920.0 1050.0,920.0" fill="none" stroke="#22c55e" stroke-width="3" stroke-linejoin="miter" stroke-linecap="butt" />
+<text x="1056.0" y="924.0" font-size="11" text-anchor="start" fill="#111827" >D‹1›</text>
+<polyline points="1000.0,990.0 1050.0,990.0" fill="none" stroke="#22c55e" stroke-width="3" stroke-linejoin="miter" stroke-linecap="butt" />
+<text x="1056.0" y="994.0" font-size="11" text-anchor="start" fill="#111827" >D‹2›</text>
+<polyline points="1000.0,1060.0 1050.0,1060.0" fill="none" stroke="#22c55e" stroke-width="3" stroke-linejoin="miter" stroke-linecap="butt" />
+<text x="1056.0" y="1064.0" font-size="11" text-anchor="start" fill="#111827" >D‹3›</text>
+<text x="915.0" y="1136.0" font-size="10" text-anchor="middle" fill="#475569" >binary tuning word D‹3:0›</text>
+<rect x="360.0" y="1185.0" width="160.0" height="40.0" fill="#86efac" />
+<rect x="369.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="387.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="405.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="423.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="441.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="459.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="477.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="495.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="361.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="364.0,1205.0 364.0,1191.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="378.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="381.0,1205.0 381.0,1219.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="396.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="399.0,1205.0 399.0,1191.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="414.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="417.0,1205.0 417.0,1219.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="432.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="435.0,1205.0 435.0,1191.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="450.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="453.0,1205.0 453.0,1219.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="468.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="471.0,1205.0 471.0,1191.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="486.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="489.0,1205.0 489.0,1219.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="513.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="516.0,1205.0 516.0,1191.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="360.0,1191.0 520.0,1191.0" fill="none" stroke="#3b82f6" stroke-width="5" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="360.0,1219.0 520.0,1219.0" fill="none" stroke="#3b82f6" stroke-width="5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="369.0" y="1236.0" width="132.0" height="4.0" fill="#ef4444" />
+<text x="440.0" y="1209.0" font-size="11" text-anchor="middle" fill="#7f1d1d" font-weight="bold">M1</text>
+<rect x="580.0" y="1185.0" width="160.0" height="40.0" fill="#86efac" />
+<rect x="589.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="607.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="625.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="643.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="661.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="679.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="697.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="715.0" y="1175.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="581.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="584.0,1205.0 584.0,1191.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="598.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="601.0,1205.0 601.0,1219.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="616.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="619.0,1205.0 619.0,1191.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="634.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="637.0,1205.0 637.0,1219.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="652.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="655.0,1205.0 655.0,1191.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="670.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="673.0,1205.0 673.0,1219.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="688.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="691.0,1205.0 691.0,1191.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="706.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="709.0,1205.0 709.0,1219.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="733.5" y="1202.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="736.0,1205.0 736.0,1191.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="580.0,1191.0 740.0,1191.0" fill="none" stroke="#3b82f6" stroke-width="5" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="580.0,1219.0 740.0,1219.0" fill="none" stroke="#3b82f6" stroke-width="5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="589.0" y="1170.0" width="132.0" height="4.0" fill="#ef4444" />
+<text x="660.0" y="1209.0" font-size="11" text-anchor="middle" fill="#7f1d1d" font-weight="bold">M2</text>
+<polyline points="330.0,1191.0 360.0,1191.0" fill="none" stroke="#0d9488" stroke-width="8" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="355.0" y="1186.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="355.0" y="1192.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="361.0" y="1186.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="361.0" y="1192.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="740.0,1191.0 770.0,1191.0" fill="none" stroke="#0d9488" stroke-width="8" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="735.0" y="1186.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="735.0" y="1192.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="741.0" y="1186.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="741.0" y="1192.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="370.0" y="1236.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="372.0,1238.0 372.0,1252.0 770.0,1252.0" fill="none" stroke="#22c55e" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="765.0" y="1247.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="765.0" y="1253.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="771.0" y="1247.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="771.0" y="1253.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="716.0" y="1170.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="718.0,1172.0 718.0,1158.0 330.0,1158.0" fill="none" stroke="#22c55e" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="325.0" y="1153.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="325.0" y="1159.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="331.0" y="1153.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="331.0" y="1159.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="500.0,1219.0 500.0,1278.0 600.0,1278.0 600.0,1219.0" fill="none" stroke="#3b82f6" stroke-width="5" stroke-linejoin="miter" stroke-linecap="butt" />
+<text x="550.0" y="1272.0" font-size="10" text-anchor="middle" fill="#475569" >tail</text>
+<rect x="480.0" y="1288.0" width="140.0" height="40.0" fill="#86efac" />
+<rect x="489.0" y="1278.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="507.0" y="1278.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="525.0" y="1278.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="543.0" y="1278.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="561.0" y="1278.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="579.0" y="1278.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="597.0" y="1278.0" width="6.0" height="60.0" fill="#ef4444" />
+<rect x="481.5" y="1305.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="484.0,1308.0 484.0,1294.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="498.5" y="1305.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="501.0,1308.0 501.0,1322.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="516.5" y="1305.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="519.0,1308.0 519.0,1294.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="534.5" y="1305.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="537.0,1308.0 537.0,1322.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="552.5" y="1305.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="555.0,1308.0 555.0,1294.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="570.5" y="1305.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="573.0,1308.0 573.0,1322.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="588.5" y="1305.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="591.0,1308.0 591.0,1294.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="613.5" y="1305.5" width="5.0" height="5.0" fill="#111827" />
+<polyline points="616.0,1308.0 616.0,1322.0" fill="none" stroke="#3b82f6" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="480.0,1294.0 620.0,1294.0" fill="none" stroke="#3b82f6" stroke-width="5" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="480.0,1322.0 620.0,1322.0" fill="none" stroke="#3b82f6" stroke-width="5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="489.0" y="1339.0" width="114.0" height="4.0" fill="#ef4444" />
+<text x="550.0" y="1312.0" font-size="11" text-anchor="middle" fill="#7f1d1d" font-weight="bold">M3</text>
+<polyline points="550.0,1278.0 550.0,1294.0" fill="none" stroke="#3b82f6" stroke-width="5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="490.0" y="1339.0" width="4.0" height="4.0" fill="#111827" />
+<polyline points="492.0,1341.0 300.0,1341.0" fill="none" stroke="#22c55e" stroke-width="3" stroke-linejoin="miter" stroke-linecap="butt" />
+<text x="292.0" y="1345.0" font-size="11" text-anchor="end" fill="#111827" font-weight="bold">VB</text>
+<polyline points="300.0,1360.0 800.0,1360.0" fill="none" stroke="#0d9488" stroke-width="14" stroke-linejoin="miter" stroke-linecap="butt" />
+<polyline points="560.0,1322.0 560.0,1360.0" fill="none" stroke="#3b82f6" stroke-width="5" stroke-linejoin="miter" stroke-linecap="butt" />
+<rect x="555.0" y="1355.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="555.0" y="1361.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="561.0" y="1355.0" width="4.0" height="4.0" fill="#111827" />
+<rect x="561.0" y="1361.0" width="4.0" height="4.0" fill="#111827" />
+<text x="812.0" y="1364.0" font-size="12" text-anchor="start" fill="#0d9488" font-weight="bold">GND</text>
+<text x="550.0" y="1150.0" font-size="11" text-anchor="middle" fill="#475569" >cross-coupled NMOS gm cell (M1/M2, 8 fingers) + tail source M3</text>
+<text x="550.0" y="1126.0" font-size="1" text-anchor="middle" fill="#111827" ></text>
+<text x="330.0" y="1230.0" font-size="11" text-anchor="middle" fill="#0d9488" font-weight="bold">OUTP</text>
+<text x="770.0" y="1230.0" font-size="11" text-anchor="middle" fill="#0d9488" font-weight="bold">OUTN</text>
+<rect x="830.0" y="88.0" width="230.0" height="322.0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+<text x="945.0" y="104.0" font-size="12" text-anchor="middle" fill="#111827" font-weight="bold">Layer legend</text>
+<rect x="840.0" y="120.0" width="26.0" height="14.0" fill="#f97316" stroke="#64748b" stroke-width="0.6"/>
+<text x="874.0" y="131.0" font-size="11" text-anchor="start" fill="#111827" font-weight="bold">M9 (UTM)</text>
+<text x="874.0" y="142.0" font-size="9" text-anchor="start" fill="#475569" >inductor, VDD rail</text>
+<rect x="840.0" y="148.0" width="26.0" height="14.0" fill="#a855f7" stroke="#64748b" stroke-width="0.6"/>
+<text x="874.0" y="159.0" font-size="11" text-anchor="start" fill="#111827" font-weight="bold">M8</text>
+<text x="874.0" y="170.0" font-size="9" text-anchor="start" fill="#475569" >crossover underpass</text>
+<rect x="840.0" y="176.0" width="26.0" height="14.0" fill="#64748b" stroke="#64748b" stroke-width="0.6"/>
+<text x="874.0" y="187.0" font-size="11" text-anchor="start" fill="#111827" font-weight="bold">M7</text>
+<text x="874.0" y="198.0" font-size="9" text-anchor="start" fill="#475569" >center tap</text>
+<rect x="840.0" y="204.0" width="26.0" height="14.0" fill="#0d9488" stroke="#64748b" stroke-width="0.6"/>
+<text x="874.0" y="215.0" font-size="11" text-anchor="start" fill="#111827" font-weight="bold">M6</text>
+<text x="874.0" y="226.0" font-size="9" text-anchor="start" fill="#475569" >OUTP/OUTN, GND</text>
+<rect x="840.0" y="232.0" width="26.0" height="14.0" fill="url(#mom)" stroke="#64748b" stroke-width="0.6"/>
+<text x="874.0" y="243.0" font-size="11" text-anchor="start" fill="#111827" font-weight="bold">M3–M5</text>
+<text x="874.0" y="254.0" font-size="9" text-anchor="start" fill="#475569" >MOM cap fingers</text>
+<rect x="840.0" y="260.0" width="26.0" height="14.0" fill="#22c55e" stroke="#64748b" stroke-width="0.6"/>
+<text x="874.0" y="271.0" font-size="11" text-anchor="start" fill="#111827" font-weight="bold">M2</text>
+<text x="874.0" y="282.0" font-size="9" text-anchor="start" fill="#475569" >control / gate wiring</text>
+<rect x="840.0" y="288.0" width="26.0" height="14.0" fill="#3b82f6" stroke="#64748b" stroke-width="0.6"/>
+<text x="874.0" y="299.0" font-size="11" text-anchor="start" fill="#111827" font-weight="bold">M1</text>
+<text x="874.0" y="310.0" font-size="9" text-anchor="start" fill="#475569" >D/S rails</text>
+<rect x="840.0" y="316.0" width="26.0" height="14.0" fill="#ef4444" stroke="#64748b" stroke-width="0.6"/>
+<text x="874.0" y="327.0" font-size="11" text-anchor="start" fill="#111827" font-weight="bold">Poly</text>
+<text x="874.0" y="338.0" font-size="9" text-anchor="start" fill="#475569" >gates</text>
+<rect x="840.0" y="344.0" width="26.0" height="14.0" fill="#86efac" stroke="#64748b" stroke-width="0.6"/>
+<text x="874.0" y="355.0" font-size="11" text-anchor="start" fill="#111827" font-weight="bold">OD</text>
+<text x="874.0" y="366.0" font-size="9" text-anchor="start" fill="#475569" >diffusion / P+ ring</text>
+<rect x="840.0" y="372.0" width="26.0" height="14.0" fill="#111827" stroke="#64748b" stroke-width="0.6"/>
+<text x="874.0" y="383.0" font-size="11" text-anchor="start" fill="#111827" font-weight="bold">CO/VIA</text>
+<text x="874.0" y="394.0" font-size="9" text-anchor="start" fill="#475569" >contacts, via stacks</text>
+<text x="945.0" y="430.0" font-size="10" text-anchor="middle" fill="#111827" >Inductor: N=3, D_out≈240µm, W=12µm, S=3µm</text>
+<text x="945.0" y="445.0" font-size="10" text-anchor="middle" fill="#475569" >symmetric, center-tapped, M9+M8</text>
+<text x="945.0" y="475.0" font-size="10" text-anchor="middle" fill="#111827" >Cap bank: 4-bit binary → 15 thermometer</text>
+<text x="945.0" y="490.0" font-size="10" text-anchor="middle" fill="#475569" >unit cells, Cu switched-MOM, NMOS switch</text>
+<polyline points="60.0,1340.0 156.0,1340.0" fill="none" stroke="#111827" stroke-width="4" stroke-linejoin="miter" stroke-linecap="butt" />
+<text x="108.0" y="1332.0" font-size="11" text-anchor="middle" fill="#111827" >50 µm</text>
+</svg>

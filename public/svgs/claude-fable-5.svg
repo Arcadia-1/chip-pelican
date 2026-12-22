@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 775" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
+  <defs>
+    <marker id="mgrey" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8892a6"/>
+    </marker>
+    <marker id="mpink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ee6fc8"/>
+    </marker>
+    <clipPath id="pgsclip">
+      <polygon points="411.7,322.4 357.6,268.3 357.6,191.7 411.7,137.6 488.3,137.6 542.4,191.7 542.4,268.3 488.3,322.4"/>
+    </clipPath>
+
+    <!-- switched unit MOM cap cell (thermometer element) -->
+    <g id="ucap">
+      <!-- stubs to tank rails -->
+      <line x1="10" y1="-25" x2="10" y2="4" stroke="#ee6fc8" stroke-width="3"/>
+      <line x1="22" y1="-13" x2="22" y2="4" stroke="#ee6fc8" stroke-width="3"/>
+      <!-- MOM finger cap: split top buses, common bottom comb -->
+      <rect x="4"  y="2" width="11" height="4" fill="#35d0b8"/>
+      <rect x="17" y="2" width="11" height="4" fill="#35d0b8"/>
+      <rect x="5"  y="6" width="2.5" height="24" fill="#35d0b8"/>
+      <rect x="11" y="6" width="2.5" height="24" fill="#35d0b8"/>
+      <rect x="18" y="6" width="2.5" height="24" fill="#35d0b8"/>
+      <rect x="24" y="6" width="2.5" height="24" fill="#35d0b8"/>
+      <rect x="8"  y="12" width="2.5" height="22" fill="#2aa38f"/>
+      <rect x="14" y="12" width="2.5" height="22" fill="#2aa38f"/>
+      <rect x="21" y="12" width="2.5" height="22" fill="#2aa38f"/>
+      <rect x="4"  y="34" width="24" height="4" fill="#2aa38f"/>
+      <!-- switch -->
+      <rect x="14.5" y="38" width="3" height="6" fill="#2aa38f"/>
+      <rect x="8" y="44" width="16" height="13" fill="#46c766"/>
+      <rect x="14" y="41" width="4" height="19" fill="#ff5e57"/>
+    </g>
+
+    <!-- dummy cell -->
+    <g id="dcap" opacity="0.5">
+      <rect x="4" y="2" width="24" height="4" fill="#5a6472"/>
+      <rect x="5"  y="6" width="2.5" height="24" fill="#5a6472"/>
+      <rect x="11" y="6" width="2.5" height="24" fill="#5a6472"/>
+      <rect x="18" y="6" width="2.5" height="24" fill="#5a6472"/>
+      <rect x="24" y="6" width="2.5" height="24" fill="#5a6472"/>
+      <rect x="8"  y="12" width="2.5" height="22" fill="#5a6472"/>
+      <rect x="14" y="12" width="2.5" height="22" fill="#5a6472"/>
+      <rect x="21" y="12" width="2.5" height="22" fill="#5a6472"/>
+      <rect x="4"  y="34" width="24" height="4" fill="#5a6472"/>
+    </g>
+  </defs>
+
+  <!-- die background -->
+  <rect x="0" y="0" width="810" height="775" fill="#0b0e14"/>
+
+  <!-- title -->
+  <text x="25" y="24" font-size="15" font-weight="bold" fill="#e8ecf4">4-bit Thermometer-Coded · 3-Turn Octagonal LC DCO</text>
+  <text x="25" y="42" font-size="9.5" fill="#8892a6">macro layout — top view</text>
+
+  <!-- P+ guard ring -->
+  <rect x="165" y="30" width="570" height="690" fill="none" stroke="#2e7d32" stroke-width="3"/>
+  <rect x="172" y="37" width="556" height="676" fill="none" stroke="#2e7d32" stroke-width="1.5" opacity="0.7"/>
+  <text x="182" y="56" font-size="8" fill="#4caf50">P+ GUARD RING</text>
+
+  <!-- patterned poly ground shield under coil -->
+  <g clip-path="url(#pgsclip)" stroke="#ff5e57" stroke-width="1.3" opacity="0.38">
+    <line x1="360" y1="136" x2="360" y2="324"/><line x1="369" y1="136" x2="369" y2="324"/>
+    <line x1="378" y1="136" x2="378" y2="324"/><line x1="387" y1="136" x2="387" y2="324"/>
+    <line x1="396" y1="136" x2="396" y2="324"/><line x1="405" y1="136" x2="405" y2="324"/>
+    <line x1="414" y1="136" x2="414" y2="324"/><line x1="423" y1="136" x2="423" y2="324"/>
+    <line x1="432" y1="136" x2="432" y2="324"/><line x1="441" y1="136" x2="441" y2="324"/>
+    <line x1="450" y1="136" x2="450" y2="324"/><line x1="459" y1="136" x2="459" y2="324"/>
+    <line x1="468" y1="136" x2="468" y2="324"/><line x1="477" y1="136" x2="477" y2="324"/>
+    <line x1="486" y1="136" x2="486" y2="324"/><line x1="495" y1="136" x2="495" y2="324"/>
+    <line x1="504" y1="136" x2="504" y2="324"/><line x1="513" y1="136" x2="513" y2="324"/>
+    <line x1="522" y1="136" x2="522" y2="324"/><line x1="531" y1="136" x2="531" y2="324"/>
+    <line x1="540" y1="136" x2="540" y2="324"/>
+  </g>
+  <polygon points="411.7,322.4 357.6,268.3 357.6,191.7 411.7,137.6 488.3,137.6 542.4,191.7 542.4,268.3 488.3,322.4"
+           fill="none" stroke="#ff5e57" stroke-width="1" opacity="0.35"/>
+
+  <!-- M8 underpasses (drawn first = underneath) -->
+  <g stroke="#55b7ff" stroke-width="9" fill="none" stroke-linejoin="round">
+    <path d="M472,345.5 L496,364 L496,466"/>
+    <line x1="450" y1="91.4" x2="450" y2="52"/>
+  </g>
+
+  <!-- M9 ultra-thick coil: 3 concentric octagonal turns, series-connected -->
+  <g stroke="#f2a93b" stroke-width="13" fill="none" stroke-linejoin="miter">
+    <path d="M428,391.7 L383,391.7 L288.3,297 L288.3,163 L383,68.3 L517,68.3 L611.7,163 L611.7,297 L517,391.7 L472,391.7"/>
+    <path d="M428,368.6 L392.6,368.6 L311.4,287.4 L311.4,172.6 L392.6,91.4 L507.4,91.4 L588.6,172.6 L588.6,287.4 L507.4,368.6 L472,368.6"/>
+    <path d="M428,345.5 L402.2,345.5 L334.5,277.8 L334.5,182.2 L402.2,114.5 L497.8,114.5 L565.5,182.2 L565.5,277.8 L497.8,345.5 L472,345.5"/>
+    <line x1="472" y1="391.7" x2="472" y2="368.6" stroke-linecap="square"/>
+    <line x1="428" y1="368.6" x2="428" y2="345.5" stroke-linecap="square"/>
+  </g>
+  <!-- differential leads to tank -->
+  <line x1="428" y1="391.7" x2="428" y2="466" stroke="#f2a93b" stroke-width="11"/>
+
+  <!-- coil center annotation -->
+  <rect x="402" y="206" width="96" height="52" rx="4" fill="#0b0e14" opacity="0.78"/>
+  <text x="450" y="224" font-size="11" fill="#e8ecf4" text-anchor="middle">L ≈ 1.1 nH</text>
+  <text x="450" y="238" font-size="7.5" fill="#8892a6" text-anchor="middle">patterned poly shield</text>
+  <text x="450" y="250" font-size="7.5" fill="#8892a6" text-anchor="middle">w=6µm · s=3µm · 3T</text>
+
+  <!-- center tap + terminal labels -->
+  <text x="458" y="56" font-size="8" fill="#55b7ff">CT (VDD)</text>
+  <text x="416" y="436" font-size="10" fill="#f2a93b" text-anchor="end">OUTP</text>
+  <text x="508" y="436" font-size="10" fill="#55b7ff">OUTN</text>
+  <text x="726" y="58" font-size="9" fill="#8892a6" text-anchor="end">f₀ ≈ 2.4 GHz</text>
+  <text x="726" y="72" font-size="9" fill="#8892a6" text-anchor="end">K_DCO ≈ 3 MHz/LSB</text>
+
+  <!-- bias block -->
+  <text x="354" y="481" font-size="7" fill="#d7dce6" text-anchor="middle">BIAS</text>
+  <rect x="326" y="486" width="56" height="44" fill="#151c29" stroke="#3b465c"/>
+  <rect x="334" y="496" width="28" height="24" fill="#46c766"/>
+  <rect x="340" y="492" width="3" height="32" fill="#ff5e57"/>
+  <rect x="348" y="492" width="3" height="32" fill="#ff5e57"/>
+  <rect x="356" y="492" width="3" height="32" fill="#ff5e57"/>
+  <line x1="382" y1="508" x2="398" y2="508" stroke="#ee6fc8" stroke-width="3"/>
+
+  <!-- cross-coupled gm core -->
+  <rect x="398" y="462" width="104" height="76" fill="#1a2130" stroke="#3a4760"/>
+  <text x="450" y="474" font-size="7" fill="#d7dce6" text-anchor="middle">CROSS-COUPLED PAIR</text>
+  <rect x="406" y="484" width="40" height="34" fill="#46c766"/>
+  <rect x="454" y="484" width="40" height="34" fill="#46c766"/>
+  <g fill="#ff5e57">
+    <rect x="410" y="478" width="3" height="46"/><rect x="418" y="478" width="3" height="46"/>
+    <rect x="426" y="478" width="3" height="46"/><rect x="434" y="478" width="3" height="46"/>
+    <rect x="442" y="478" width="3" height="46"/>
+    <rect x="458" y="478" width="3" height="46"/><rect x="466" y="478" width="3" height="46"/>
+    <rect x="474" y="478" width="3" height="46"/><rect x="482" y="478" width="3" height="46"/>
+    <rect x="490" y="478" width="3" height="46"/>
+  </g>
+  <line x1="446" y1="492" x2="454" y2="514" stroke="#ee6fc8" stroke-width="2"/>
+  <line x1="446" y1="514" x2="454" y2="492" stroke="#ee6fc8" stroke-width="2"/>
+  <text x="426" y="533" font-size="7" fill="#d7dce6" text-anchor="middle">M1</text>
+  <text x="474" y="533" font-size="7" fill="#d7dce6" text-anchor="middle">M2</text>
+
+  <!-- output buffer -->
+  <rect x="540" y="462" width="70" height="74" fill="#151c29" stroke="#3b465c"/>
+  <rect x="550" y="480" width="20" height="14" fill="#46c766"/>
+  <rect x="550" y="504" width="20" height="14" fill="#46c766"/>
+  <rect x="578" y="480" width="20" height="14" fill="#46c766"/>
+  <rect x="578" y="504" width="20" height="14" fill="#46c766"/>
+  <rect x="558" y="476" width="3" height="46" fill="#ff5e57"/>
+  <rect x="586" y="476" width="3" height="46" fill="#ff5e57"/>
+  <text x="575" y="531" font-size="8" fill="#d7dce6" text-anchor="middle">BUF</text>
+  <line x1="610" y1="500" x2="672" y2="500" stroke="#ee6fc8" stroke-width="3" marker-end="url(#mpink)"/>
+  <text x="678" y="503" font-size="9" fill="#ee6fc8">CKV</text>
+
+  <!-- M7 differential tank rails -->
+  <line x1="178" y1="545" x2="722" y2="545" stroke="#ee6fc8" stroke-width="5"/>
+  <line x1="178" y1="557" x2="722" y2="557" stroke="#ee6fc8" stroke-width="5"/>
+  <line x1="420" y1="538" x2="420" y2="545" stroke="#ee6fc8" stroke-width="3"/>
+  <line x1="480" y1="538" x2="480" y2="557" stroke="#ee6fc8" stroke-width="3"/>
+  <line x1="556" y1="536" x2="556" y2="545" stroke="#ee6fc8" stroke-width="3"/>
+  <line x1="594" y1="536" x2="594" y2="557" stroke="#ee6fc8" stroke-width="3"/>
+
+  <!-- coarse cap bank: 15 thermometer unit cells + edge dummies -->
+  <use href="#dcap" x="178" y="570"/>
+  <use href="#ucap" x="210" y="570"/><use href="#ucap" x="242" y="570"/>
+  <use href="#ucap" x="274" y="570"/><use href="#ucap" x="306" y="570"/>
+  <use href="#ucap" x="338" y="570"/><use href="#ucap" x="370" y="570"/>
+  <use href="#ucap" x="402" y="570"/><use href="#ucap" x="434" y="570"/>
+  <use href="#ucap" x="466" y="570"/><use href="#ucap" x="498" y="570"/>
+  <use href="#ucap" x="530" y="570"/><use href="#ucap" x="562" y="570"/>
+  <use href="#ucap" x="594" y="570"/><use href="#ucap" x="626" y="570"/>
+  <use href="#ucap" x="658" y="570"/>
+  <use href="#dcap" x="690" y="570"/>
+
+  <!-- thermometer control lines T<14:0> -->
+  <g stroke="#aab4c8" stroke-width="1" opacity="0.85">
+    <line x1="226" y1="630" x2="226" y2="660"/><line x1="258" y1="630" x2="258" y2="660"/>
+    <line x1="290" y1="630" x2="290" y2="660"/><line x1="322" y1="630" x2="322" y2="660"/>
+    <line x1="354" y1="630" x2="354" y2="660"/><line x1="386" y1="630" x2="386" y2="660"/>
+    <line x1="418" y1="630" x2="418" y2="660"/><line x1="450" y1="630" x2="450" y2="660"/>
+    <line x1="482" y1="630" x2="482" y2="660"/><line x1="514" y1="630" x2="514" y2="660"/>
+    <line x1="546" y1="630" x2="546" y2="660"/><line x1="578" y1="630" x2="578" y2="660"/>
+    <line x1="610" y1="630" x2="610" y2="660"/><line x1="642" y1="630" x2="642" y2="660"/>
+    <line x1="674" y1="630" x2="674" y2="660"/>
+  </g>
+  <text x="196" y="652" font-size="7.5" fill="#aab4c8" text-anchor="middle">T&lt;14:0&gt;</text>
+
+  <!-- decoder -->
+  <rect x="178" y="660" width="544" height="40" rx="2" fill="#151c29" stroke="#3b465c"/>
+  <text x="450" y="680" font-size="11" fill="#d7dce6" text-anchor="middle">4-BIT BINARY → 15-LINE THERMOMETER DECODER</text>
+  <text x="450" y="694" font-size="7" fill="#8892a6" text-anchor="middle">D&lt;3:0&gt; ⇒ T&lt;14:0&gt; · monotonic by construction</text>
+  <rect x="414" y="700" width="10" height="12" fill="#8892a6"/>
+  <rect x="438" y="700" width="10" height="12" fill="#8892a6"/>
+  <rect x="462" y="700" width="10" height="12" fill="#8892a6"/>
+  <rect x="486" y="700" width="10" height="12" fill="#8892a6"/>
+  <text x="505" y="711" font-size="8" fill="#8892a6">D&lt;3:0&gt; (FCW)</text>
+
+  <!-- vias (layer transitions) -->
+  <g fill="#e8ecf4" stroke="#0b0e14" stroke-width="1.2">
+    <rect x="467.5" y="341" width="9" height="9"/>
+    <rect x="445.5" y="86.9" width="9" height="9"/>
+    <rect x="423.5" y="457.5" width="9" height="9"/>
+    <rect x="491.5" y="457.5" width="9" height="9"/>
+    <rect x="417" y="542" width="6" height="6"/>
+    <rect x="477" y="554" width="6" height="6"/>
+    <rect x="553" y="542" width="6" height="6"/>
+    <rect x="591" y="554" width="6" height="6"/>
+  </g>
+
+  <!-- layer legend -->
+  <text x="25" y="432" font-size="10" font-weight="bold" fill="#8892a6">LAYERS</text>
+  <g font-size="9.5" fill="#d7dce6">
+    <rect x="25" y="441" width="16" height="11" fill="#f2a93b"/><text x="47" y="450">M9 ultra-thick — coil</text>
+    <rect x="25" y="463" width="16" height="11" fill="#55b7ff"/><text x="47" y="472">M8 — underpass / CT</text>
+    <rect x="25" y="485" width="16" height="11" fill="#ee6fc8"/><text x="47" y="494">M7 — tank / routing</text>
+    <rect x="25" y="507" width="16" height="11" fill="#35d0b8"/><text x="47" y="516">MOM cap (M4–M6)</text>
+    <rect x="25" y="529" width="16" height="11" fill="#ff5e57"/><text x="47" y="538">poly / gate</text>
+    <rect x="25" y="551" width="16" height="11" fill="#46c766"/><text x="47" y="560">active (OD)</text>
+    <rect x="25" y="573" width="16" height="11" fill="none" stroke="#2e7d32" stroke-width="2.5"/><text x="47" y="582">P+ guard ring</text>
+    <rect x="25" y="595" width="16" height="11" fill="#e8ecf4"/><text x="47" y="604">via stack</text>
+  </g>
+
+  <!-- dimensions -->
+  <g stroke="#8892a6" stroke-width="1.2">
+    <line x1="168" y1="745" x2="732" y2="745" marker-start="url(#mgrey)" marker-end="url(#mgrey)"/>
+    <line x1="165" y1="738" x2="165" y2="752"/><line x1="735" y1="738" x2="735" y2="752"/>
+    <line x1="758" y1="33" x2="758" y2="717" marker-start="url(#mgrey)" marker-end="url(#mgrey)"/>
+    <line x1="751" y1="30" x2="765" y2="30"/><line x1="751" y1="720" x2="765" y2="720"/>
+  </g>
+  <text x="450" y="762" font-size="10.5" fill="#8892a6" text-anchor="middle">480 µm</text>
+  <text x="776" y="375" font-size="10.5" fill="#8892a6" text-anchor="middle" transform="rotate(90 776 375)">580 µm</text>
+</svg>

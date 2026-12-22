@@ -1,0 +1,530 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1480" height="1112" viewBox="0 0 1480 1112"
+     role="img" aria-labelledby="svg-title svg-description">
+  <title id="svg-title">4-bit thermometer-coded LC DCO chip layout</title>
+  <desc id="svg-description">Conceptual top view of a differential digitally controlled LC oscillator.
+    A continuous three-turn octagonal top-metal spiral connects VOSC+ to VOSC− through a lower-metal
+    underpass. A complementary cross-coupled CMOS core sustains oscillation. A four-bit unsigned
+    input is decoded into fifteen cumulative outputs that enable identical switched MIM capacitor
+    branches across the tank. Geometry is process-agnostic and illustrative.</desc>
+
+  <defs>
+    <style>
+      text { font-family: "Avenir Next", "Inter", Arial, sans-serif; fill: #e5eef3; }
+      .mono { font-family: "SFMono-Regular", Menlo, Consolas, monospace; }
+      .subtle { fill: #9aaebd; }
+      .section-label { font-weight: 650; font-size: 15px; letter-spacing: 1.15px; }
+      .port-label { font-size: 12px; font-weight: 650; letter-spacing: .45px; fill: #9af0e5; }
+      .pad-label { font-size: 11px; font-weight: 650; fill: #eaddfb; }
+      .cell-label { font-size: 11px; fill: #cbb3ef; }
+      .panel-title { font-size: 22px; font-weight: 650; }
+      .panel-description { font-size: 14px; fill: #a8bbc8; }
+      .table-heading { font-size: 11px; fill: #a4b8c7; }
+      .code-value { font-size: 13px; fill: #dbe8f0; }
+      .bit-on { fill: #c5a7f1; }
+      .bit-off { fill: #222a3d; stroke: #5b506b; stroke-width: .8; }
+      .tank-metal { fill: none; stroke: #68ccc6; stroke-width: 6.5; stroke-linejoin: round; }
+      .tank-branch { fill: none; stroke: #75cbc1; stroke-width: 3.2; stroke-linejoin: round; }
+      .lower-metal { fill: none; stroke: #2e4d71; stroke-width: 9; stroke-linecap: round; stroke-linejoin: round; }
+      .lower-highlight { fill: none; stroke: #84b7e5; stroke-width: 2; stroke-dasharray: 5 5; stroke-linecap: round; stroke-linejoin: round; }
+      .device-body { fill: #654047; stroke: #df8b80; stroke-width: 1; }
+      .poly { fill: none; stroke: #ec9a8a; stroke-width: 2.6; }
+      .device-metal { fill: none; stroke: #66b7af; stroke-width: 2.7; stroke-linejoin: round; }
+      .digital-metal { fill: none; stroke: #b292db; stroke-width: 1.8; stroke-linejoin: round; }
+      .decoder-pin { fill: none; stroke: #b292db; stroke-width: 1.5; }
+      .logic-cell { fill: #28223d; stroke: #6c568d; }
+      .logic-detail { fill: none; stroke: #a68bc5; stroke-width: .8; }
+      .panel { fill: #14202b; stroke: #2d404c; }
+      .legend-label { font-size: 14px; fill: #d4e0e8; }
+    </style>
+
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#111d28"/>
+      <stop offset=".48" stop-color="#0c151e"/>
+      <stop offset="1" stop-color="#101923"/>
+    </linearGradient>
+    <linearGradient id="die" x1="0" y1="0" x2=".9" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#152730"/>
+      <stop offset=".6" stop-color="#12202a"/>
+      <stop offset="1" stop-color="#14252c"/>
+    </linearGradient>
+    <linearGradient id="top-metal" x1="215" y1="199" x2="632" y2="660" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#bd753c"/>
+      <stop offset=".38" stop-color="#f4c781"/>
+      <stop offset=".72" stop-color="#d49b54"/>
+      <stop offset="1" stop-color="#b57843"/>
+    </linearGradient>
+    <radialGradient id="inductor-field" cx=".5" cy=".47" r=".59">
+      <stop stop-color="#1b3439" stop-opacity=".93"/>
+      <stop offset="1" stop-color="#17272c" stop-opacity=".38"/>
+    </radialGradient>
+
+    <pattern id="layout-grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0V16" fill="none" stroke="#355360" stroke-width=".68" opacity=".53"/>
+    </pattern>
+    <pattern id="metal-hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <path d="M0 0V7" stroke="#e8f6bd" stroke-width="1.2" opacity=".35"/>
+    </pattern>
+    <pattern id="via-rail" width="11" height="7" patternUnits="userSpaceOnUse">
+      <rect x="3.5" y="2.5" width="1.9" height="1.9" fill="#76aba9" opacity=".66"/>
+    </pattern>
+    <path id="die-outline" d="M64 164H1032L1048 180V1038L1032 1054H64L48 1038V180Z"/>
+    <clipPath id="die-clip"><use xlink:href="#die-outline"/></clipPath>
+    <path id="spiral-path" d="M475.00 654.00 L459.00 638.00 L459.00 620.00 L508.50 620.00 L628.00 500.50 L628.00 331.50 L508.50 212.00 L339.50 212.00 L220.00 331.50 L220.00 500.50 L339.50 620.00 L389.00 620.00 L425.00 584.00 L493.59 584.00 L592.00 485.59 L592.00 346.41 L493.59 248.00 L354.41 248.00 L256.00 346.41 L256.00 485.59 L354.41 584.00 L389.00 584.00 L425.00 548.00 L478.68 548.00 L556.00 470.68 L556.00 361.32 L478.68 284.00 L369.32 284.00 L292.00 361.32 L292.00 470.68 L369.32 548.00 L389.00 548.00 L425.00 512.00 L440.47 512.00"/>
+    <path id="inner-underpass-path" d="M440.47 512 V627L450.5 637.03V861
+      M450.5 672H972L1011 633V488L982 459H955"/>
+
+    <g id="via-stack">
+      <rect x="-6.5" y="-6.5" width="13" height="13" rx="1.2" fill="#203943" stroke="#b2e4d8"/>
+      <path d="M-3.8-3.8h2.7v2.7h-2.7zM1.1-3.8h2.7v2.7H1.1zM-3.8 1.1h2.7v2.7h-2.7zM1.1 1.1h2.7v2.7H1.1z" fill="#e0fff3"/>
+    </g>
+    <g id="contact">
+      <rect x="-2.2" y="-2.2" width="4.4" height="4.4" rx=".45" fill="#12282e" stroke="#b1dcd1" stroke-width=".7"/>
+      <rect x="-.85" y="-.85" width="1.7" height="1.7" fill="#e3f7ed"/>
+    </g>
+    <g id="tank-pin">
+      <rect x="-9" y="-7" width="18" height="14" rx="2" fill="#286461" stroke="#8eece1"/>
+      <path d="M-5 0H5M0-4V4" stroke="#b5f5ec" stroke-width="1"/>
+    </g>
+    <g id="alignment-mark">
+      <path d="M-6 0H6M0-6V6" stroke="#7d9a9d" stroke-width="1"/>
+      <rect x="-3.5" y="-3.5" width="7" height="7" fill="none" stroke="#57767b" stroke-width=".7"/>
+    </g>
+
+    <g id="mim-capacitor">
+      <path d="M-17-11L-13-15H13L17-11V10L13 14H6V20H-6V14H-13L-17 10Z"
+            fill="#395647" stroke="#79a084" stroke-width="1"/>
+      <path d="M-12-8L-9-11H-5V-20H5V-11H9L12-8V7L9 10H-9L-12 7Z"
+            fill="#91bd83" stroke="#badd9d" stroke-width="1"/>
+      <rect x="-9" y="-7" width="18" height="14" fill="url(#metal-hatch)"/>
+      <use xlink:href="#contact" y="-17"/>
+      <use xlink:href="#contact" y="17"/>
+    </g>
+
+    <g id="unit-layout">
+      <rect x="-23" y="702" width="46" height="148" rx="4" fill="#1a3035" fill-opacity=".83" stroke="#33535a"/>
+      <path class="digital-metal" d="M13 776H19V912"/>
+      <path class="tank-branch" d="M0 691V712M0 746V767M0 785V806M0 840V861"/>
+      <use xlink:href="#mim-capacitor" transform="translate(0 729)"/>
+      <use xlink:href="#mim-capacitor" transform="translate(0 823) scale(1 -1)"/>
+      <rect class="device-body" x="-8" y="761" width="16" height="30" rx="2"/>
+      <path class="poly" d="M-12 776H13"/>
+      <use xlink:href="#contact" y="767"/>
+      <use xlink:href="#contact" y="785"/>
+      <rect x="11.4" y="774.4" width="3.2" height="3.2" fill="#e5bded"/>
+    </g>
+
+    <g id="mos-fingers">
+      <rect class="device-body" x="-28" y="-12" width="56" height="24" rx="1.5"/>
+      <path class="poly" d="M-18-17V19M-6-17V19M6-17V19M18-17V19M-20 19H29"/>
+      <path class="device-metal" d="M-27-27H27M-24-27V-5M0-27V-5M24-27V-5
+        M-22 27H22M-12 27V5M12 27V5"/>
+      <use xlink:href="#contact" x="-24" y="-5"/>
+      <use xlink:href="#contact" y="-5"/>
+      <use xlink:href="#contact" x="24" y="-5"/>
+      <use xlink:href="#contact" x="-12" y="5"/>
+      <use xlink:href="#contact" x="12" y="5"/>
+      <use xlink:href="#contact" x="29" y="19"/>
+    </g>
+  </defs>
+
+  <rect width="1480" height="1112" fill="url(#page)"/>
+  <g id="heading">
+    <text x="48" y="82" font-size="64" font-weight="700" letter-spacing="-3">LC DCO</text>
+    <text x="50" y="119" font-size="19" class="subtle">4-bit thermometer-coded tuning · 3-turn octagonal inductor</text>
+    <text x="1432" y="116" text-anchor="end" class="mono subtle" font-size="12" letter-spacing="1.5">CONCEPTUAL TOP VIEW</text>
+    <path d="M48 140H1432" stroke="#2e404a"/>
+  </g>
+
+  <g id="macro-layout" aria-label="LC oscillator macro top view">
+    <use xlink:href="#die-outline" fill="url(#die)" stroke="#58717b" stroke-width="1.5"/>
+    <g clip-path="url(#die-clip)" aria-hidden="true">
+      <rect x="61" y="177" width="974" height="864" fill="url(#layout-grid)"/>
+      <path d="M70 178H1026L1034 186V1032L1026 1040H70L62 1032V186Z"
+            fill="none" stroke="#354e57" stroke-width="1.3"/>
+      <path d="M83 178H191M716 178H1013M83 1040H191M716 1040H1013" stroke="url(#via-rail)" stroke-width="7"/>
+      <use xlink:href="#alignment-mark" x="79" y="196"/>
+      <use xlink:href="#alignment-mark" x="1017" y="196"/>
+      <use xlink:href="#alignment-mark" x="79" y="1023"/>
+      <use xlink:href="#alignment-mark" x="1017" y="1023"/>
+    </g>
+
+    <g id="macro-footprints">
+      <path d="M519.27 646.00 L654.00 511.27 L654.00 320.73 L519.27 186.00 L328.73 186.00 L194.00 320.73 L194.00 511.27 L328.73 646.00Z" fill="url(#inductor-field)" stroke="#5b8785" stroke-width="1.25" stroke-dasharray="6 5"/>
+      <path d="M711 280H982L995 293V575L982 588H711L698 575V293Z"
+            fill="#162931" stroke="#47636a" stroke-width="1.3"/>
+      <rect x="735" y="359" width="218" height="69" rx="3" fill="#352b35" fill-opacity=".53"
+            stroke="#a36468" stroke-width=".85" stroke-dasharray="5 4"/>
+      <rect x="735" y="475" width="218" height="70" rx="3" fill="#233936" fill-opacity=".7"
+            stroke="#5e8d7f" stroke-width=".85" stroke-dasharray="5 4"/>
+      <rect x="98" y="911" width="900" height="82" rx="5" fill="#1b2134" stroke="#725a96" stroke-width="1.2"/>
+      <path d="M107 961H988" stroke="#524267"/>
+    </g>
+
+    <g id="lower-metal-routing">
+      <title>Inductor underpass and VOSC− redistribution</title>
+      <use xlink:href="#inner-underpass-path" class="lower-metal"/>
+      <use xlink:href="#inner-underpass-path" class="lower-highlight"/>
+    </g>
+
+    <g id="cap-bank">
+      <title>Fifteen identical thermometer-controlled switched capacitor cells</title>
+      <g id="capacitor-cell-01" data-control="T1" transform="translate(126 0)">
+        <title>Cell 1: two equal MIM capacitors and an NMOS series switch controlled by T1</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T1</text>
+      </g>
+      <g id="capacitor-cell-02" data-control="T2" transform="translate(185 0)">
+        <title>Cell 2: two equal MIM capacitors and an NMOS series switch controlled by T2</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T2</text>
+      </g>
+      <g id="capacitor-cell-03" data-control="T3" transform="translate(244 0)">
+        <title>Cell 3: two equal MIM capacitors and an NMOS series switch controlled by T3</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T3</text>
+      </g>
+      <g id="capacitor-cell-04" data-control="T4" transform="translate(303 0)">
+        <title>Cell 4: two equal MIM capacitors and an NMOS series switch controlled by T4</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T4</text>
+      </g>
+      <g id="capacitor-cell-05" data-control="T5" transform="translate(362 0)">
+        <title>Cell 5: two equal MIM capacitors and an NMOS series switch controlled by T5</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T5</text>
+      </g>
+      <g id="capacitor-cell-06" data-control="T6" transform="translate(421 0)">
+        <title>Cell 6: two equal MIM capacitors and an NMOS series switch controlled by T6</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T6</text>
+      </g>
+      <g id="capacitor-cell-07" data-control="T7" transform="translate(480 0)">
+        <title>Cell 7: two equal MIM capacitors and an NMOS series switch controlled by T7</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T7</text>
+      </g>
+      <g id="capacitor-cell-08" data-control="T8" transform="translate(539 0)">
+        <title>Cell 8: two equal MIM capacitors and an NMOS series switch controlled by T8</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T8</text>
+      </g>
+      <g id="capacitor-cell-09" data-control="T9" transform="translate(598 0)">
+        <title>Cell 9: two equal MIM capacitors and an NMOS series switch controlled by T9</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T9</text>
+      </g>
+      <g id="capacitor-cell-10" data-control="T10" transform="translate(657 0)">
+        <title>Cell 10: two equal MIM capacitors and an NMOS series switch controlled by T10</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T10</text>
+      </g>
+      <g id="capacitor-cell-11" data-control="T11" transform="translate(716 0)">
+        <title>Cell 11: two equal MIM capacitors and an NMOS series switch controlled by T11</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T11</text>
+      </g>
+      <g id="capacitor-cell-12" data-control="T12" transform="translate(775 0)">
+        <title>Cell 12: two equal MIM capacitors and an NMOS series switch controlled by T12</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T12</text>
+      </g>
+      <g id="capacitor-cell-13" data-control="T13" transform="translate(834 0)">
+        <title>Cell 13: two equal MIM capacitors and an NMOS series switch controlled by T13</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T13</text>
+      </g>
+      <g id="capacitor-cell-14" data-control="T14" transform="translate(893 0)">
+        <title>Cell 14: two equal MIM capacitors and an NMOS series switch controlled by T14</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T14</text>
+      </g>
+      <g id="capacitor-cell-15" data-control="T15" transform="translate(952 0)">
+        <title>Cell 15: two equal MIM capacitors and an NMOS series switch controlled by T15</title>
+        <use xlink:href="#unit-layout"/>
+        <text class="mono cell-label" x="0" y="899" text-anchor="middle">T15</text>
+      </g>
+    </g>
+
+    <g id="thermometer-decoder">
+      <title>Four binary inputs D3 through D0, decoded into T1 through T15</title>
+      <g transform="translate(145 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(204 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(263 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(322 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(381 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(440 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(499 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(558 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(617 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(676 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(735 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(794 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(853 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(912 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <g transform="translate(971 0)">
+        <path class="decoder-pin" d="M0 911V934"/>
+        <rect class="logic-cell" x="-16" y="930" width="32" height="23" rx="2"/>
+        <path class="logic-detail" d="M-11 936H11M-11 941H4V947H11M-11 947H-2"/>
+        <rect x="-2.5" y="909.5" width="5" height="5" fill="#d0b8f1"/>
+      </g>
+      <text x="548" y="982" text-anchor="middle" class="section-label" fill="#e9ddf6">4 → 15 THERMOMETER DECODER</text>
+      <g transform="translate(416 0)">
+        <path class="decoder-pin" d="M0 993V1007"/>
+        <rect x="-26" y="1006" width="52" height="20" rx="2" fill="#251e39" stroke="#8566b1"/>
+        <text class="mono pad-label" x="0" y="1020" text-anchor="middle">D3</text>
+      </g>
+      <g transform="translate(504 0)">
+        <path class="decoder-pin" d="M0 993V1007"/>
+        <rect x="-26" y="1006" width="52" height="20" rx="2" fill="#251e39" stroke="#8566b1"/>
+        <text class="mono pad-label" x="0" y="1020" text-anchor="middle">D2</text>
+      </g>
+      <g transform="translate(592 0)">
+        <path class="decoder-pin" d="M0 993V1007"/>
+        <rect x="-26" y="1006" width="52" height="20" rx="2" fill="#251e39" stroke="#8566b1"/>
+        <text class="mono pad-label" x="0" y="1020" text-anchor="middle">D1</text>
+      </g>
+      <g transform="translate(680 0)">
+        <path class="decoder-pin" d="M0 993V1007"/>
+        <rect x="-26" y="1006" width="52" height="20" rx="2" fill="#251e39" stroke="#8566b1"/>
+        <text class="mono pad-label" x="0" y="1020" text-anchor="middle">D0</text>
+      </g>
+    </g>
+
+    <g id="tank-rails">
+      <title>VOSC+ and VOSC− rails across the capacitor bank, regenerative core, and spiral</title>
+      <path id="positive-tank-net" class="tank-metal" d="M95 691H976M475 691V654H665L684 635V478L703 459H782"/>
+      <path id="negative-tank-net" class="tank-metal" d="M95 861H976M906 459H955"/>
+      <path d="M104 691H976M104 861H976" fill="none" stroke="#b5f1e5" stroke-width=".8" opacity=".72"/>
+      <use xlink:href="#tank-pin" x="95" y="691"/>
+      <use xlink:href="#tank-pin" x="95" y="861"/>
+    </g>
+
+    <g id="inductor" data-turns="3">
+      <title>Three-turn octagonal spiral with a lower-metal inner-terminal underpass</title>
+      <use xlink:href="#spiral-path" fill="none" stroke="#0a141a" stroke-width="27" stroke-linejoin="round" opacity=".68"/>
+      <use xlink:href="#spiral-path" fill="none" stroke="#8c552f" stroke-width="22" stroke-linejoin="round"/>
+      <use xlink:href="#spiral-path" fill="none" stroke="url(#top-metal)" stroke-width="19.5" stroke-linejoin="round"/>
+      <use xlink:href="#spiral-path" fill="none" stroke="#ffe1ad" stroke-width="1" stroke-linejoin="round" opacity=".45"/>
+    </g>
+
+    <g id="oscillator-core">
+      <title>Complementary CMOS core. Each tank node drives the opposite PMOS and NMOS gates.</title>
+      <path class="tank-branch" d="M782 421V483M906 421V483M782 367H906M844 353V367M782 537H906M844 537V560"/>
+      <path class="digital-metal" d="M811 413H817V491H811M877 413H871V491H877"/>
+      <path class="lower-metal" d="M817 437H906M782 474H871" style="stroke-width:5"/>
+      <path class="lower-highlight" d="M817 437H906M782 474H871" style="stroke-width:1.5"/>
+      <use xlink:href="#mos-fingers" transform="translate(782 394)"/>
+      <use xlink:href="#mos-fingers" transform="translate(906 394) scale(-1 1)"/>
+      <use xlink:href="#mos-fingers" transform="translate(782 510) scale(1 -1)"/>
+      <use xlink:href="#mos-fingers" transform="translate(906 510) scale(-1 -1)"/>
+      <use xlink:href="#contact" x="817" y="437"/>
+      <use xlink:href="#contact" x="906" y="437"/>
+      <use xlink:href="#contact" x="782" y="474"/>
+      <use xlink:href="#contact" x="871" y="474"/>
+      <use xlink:href="#contact" x="782" y="459"/>
+      <use xlink:href="#contact" x="906" y="459"/>
+      <rect x="819" y="339" width="50" height="19" rx="2" fill="#204743" stroke="#689f9a"/>
+      <rect x="819" y="553" width="50" height="19" rx="2" fill="#204743" stroke="#689f9a"/>
+      <text x="844" y="352" text-anchor="middle" class="mono port-label">VDD</text>
+      <text x="844" y="566" text-anchor="middle" class="mono port-label">VSS</text>
+      <text x="719" y="309" class="section-label">CROSS-COUPLED CORE</text>
+      <text x="719" y="329" font-size="13" class="subtle">Complementary CMOS</text>
+      <text x="954" y="402" font-size="10" class="mono subtle">PMOS</text>
+      <text x="954" y="518" font-size="10" class="mono subtle">NMOS</text>
+    </g>
+
+    <g id="layer-transitions">
+      <use xlink:href="#via-stack" x="440.47" y="512.00"/>
+      <use xlink:href="#via-stack" x="475.00" y="654.00"/>
+      <use xlink:href="#via-stack" x="450.50" y="861.00"/>
+      <use xlink:href="#via-stack" x="955.00" y="459.00"/>
+    </g>
+
+    <g id="layout-labels">
+      <text x="424" y="395" text-anchor="middle" class="mono" font-size="27" font-weight="650" style="fill:#f0cd94">L_TANK</text>
+      <text x="424" y="420" text-anchor="middle" font-size="14" class="subtle">3-turn octagonal spiral</text>
+      <text x="89" y="325" font-size="11" class="mono subtle" letter-spacing=".7">KEEP-OUT</text>
+      <path d="M89 335H188L194 341" fill="none" stroke="#68898d" stroke-width="1"/>
+      <path d="M89 603H187L221 637H408L430 625H440" fill="none" stroke="#6c96aa" stroke-width="1"/>
+      <circle cx="440" cy="625" r="2.5" fill="#a5cbe7"/>
+      <text x="89" y="592" font-size="11" class="mono subtle" letter-spacing=".65">INNER UNDERPASS</text>
+      <text x="89" y="664" class="section-label">SWITCHED MIM CAPACITOR BANK</text>
+      <text x="89" y="682" class="mono port-label">VOSC+</text>
+      <text x="89" y="884" class="mono port-label">VOSC−</text>
+    </g>
+  </g>
+
+  <g id="thermometer-key">
+    <rect x="1080" y="164" width="352" height="301" rx="7" class="panel"/>
+    <text x="1104" y="202" class="panel-title">Thermometer tuning</text>
+    <text x="1104" y="226" class="panel-description">The input word selects 0–15 equal branches.</text>
+    <rect x="1103.5" y="244.5" width="305" height="38" rx="4" fill="#252339" stroke="#58476d"/>
+    <text x="1117" y="269" class="mono" font-size="14" fill="#ecddfa">T[k] = 1 if D ≥ k</text>
+    <text x="1394" y="269" class="mono subtle" font-size="12" text-anchor="end">k = 1…15</text>
+    <text x="1104" y="307" class="mono table-heading">D[3:0]</text>
+    <text x="1177" y="307" class="mono table-heading">T1</text>
+    <path d="M1197 303H1341" stroke="#55616e" stroke-width=".8"/>
+    <text x="1368" y="307" class="mono table-heading" text-anchor="end">T15</text>
+    <text x="1408" y="307" class="mono table-heading" text-anchor="end">ON</text>
+        <g data-input="0000">
+          <title>Binary 0000, 0 enabled branches</title>
+          <path d="M1104 344H1408" stroke="#253544"/>
+          <text class="mono code-value" x="1104" y="334">0000</text>
+          <rect class="bit-off" x="1177" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1190" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1203" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1216" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1229" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1242" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1255" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1268" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1281" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1294" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1307" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1320" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1333" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1346" y="324" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1359" y="324" width="9" height="11" rx="1.4"/>
+          <text class="mono code-value" x="1408" y="334" text-anchor="end">0</text>
+        </g>
+        <g data-input="0101">
+          <title>Binary 0101, 5 enabled branches</title>
+          <path d="M1104 378H1408" stroke="#253544"/>
+          <text class="mono code-value" x="1104" y="368">0101</text>
+          <rect class="bit-on" x="1177" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1190" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1203" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1216" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1229" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1242" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1255" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1268" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1281" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1294" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1307" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1320" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1333" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1346" y="358" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1359" y="358" width="9" height="11" rx="1.4"/>
+          <text class="mono code-value" x="1408" y="368" text-anchor="end">5</text>
+        </g>
+        <g data-input="1010">
+          <title>Binary 1010, 10 enabled branches</title>
+          <path d="M1104 412H1408" stroke="#253544"/>
+          <text class="mono code-value" x="1104" y="402">1010</text>
+          <rect class="bit-on" x="1177" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1190" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1203" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1216" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1229" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1242" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1255" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1268" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1281" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1294" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1307" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1320" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1333" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1346" y="392" width="9" height="11" rx="1.4"/> <rect class="bit-off" x="1359" y="392" width="9" height="11" rx="1.4"/>
+          <text class="mono code-value" x="1408" y="402" text-anchor="end">10</text>
+        </g>
+        <g data-input="1111">
+          <title>Binary 1111, 15 enabled branches</title>
+          <path d="M1104 446H1408" stroke="#253544"/>
+          <text class="mono code-value" x="1104" y="436">1111</text>
+          <rect class="bit-on" x="1177" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1190" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1203" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1216" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1229" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1242" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1255" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1268" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1281" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1294" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1307" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1320" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1333" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1346" y="426" width="9" height="11" rx="1.4"/> <rect class="bit-on" x="1359" y="426" width="9" height="11" rx="1.4"/>
+          <text class="mono code-value" x="1408" y="436" text-anchor="end">15</text>
+        </g>
+  </g>
+
+  <g id="switched-branch-key">
+    <rect x="1080" y="484" width="352" height="240" rx="7" class="panel"/>
+    <text x="1104" y="522" class="panel-title">Switched unit cell</text>
+    <text x="1104" y="546" class="panel-description">Two equal MIM capacitors and an NMOS switch.</text>
+    <g aria-label="VOSC positive, capacitor, NMOS switch, capacitor, VOSC negative">
+      <path d="M1111 605H1167M1177 605H1236V618H1246M1266 618H1276V605H1335M1345 605H1401"
+            fill="none" stroke="#78d3c9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M1167 594V616M1177 594V616M1335 594V616M1345 594V616"
+            fill="none" stroke="#b3d59d" stroke-width="3"/>
+      <path d="M1236 618H1246M1251 618H1261M1266 618H1276M1241 628H1271M1256 628V652"
+            fill="none" stroke="#dd9d8d" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="1111" cy="605" r="3.1" fill="#8be5d7"/>
+      <circle cx="1401" cy="605" r="3.1" fill="#8be5d7"/>
+      <circle cx="1256" cy="652" r="2.6" fill="#c7a6ee"/>
+      <text x="1104" y="586" class="mono port-label">VOSC+</text>
+      <text x="1408" y="586" text-anchor="end" class="mono port-label">VOSC−</text>
+      <text x="1172" y="638" text-anchor="middle" class="mono" font-size="13" style="fill:#bddca9">C<tspan baseline-shift="sub" font-size="9">u</tspan></text>
+      <text x="1340" y="638" text-anchor="middle" class="mono" font-size="13" style="fill:#bddca9">C<tspan baseline-shift="sub" font-size="9">u</tspan></text>
+      <text x="1256" y="674" text-anchor="middle" class="mono" font-size="13" style="fill:#d6baf8">T[k]</text>
+    </g>
+    <text x="1104" y="701" class="panel-description">Ideal on-state capacitance per branch is C<tspan baseline-shift="sub" font-size="10">u</tspan> / 2.</text>
+  </g>
+
+  <g id="layout-legend">
+    <rect x="1080" y="743" width="352" height="311" rx="7" class="panel"/>
+    <text x="1104" y="781" class="panel-title">Layout layers</text>
+    <g transform="translate(0 813)">
+      <path d="M1105 0H1134" stroke="#e8b475" stroke-width="8"/>
+      <text x="1151" y="5" class="legend-label">Top metal inductor</text>
+    </g>
+    <g transform="translate(0 846)">
+      <path d="M1105 0H1134" class="tank-metal"/>
+      <text x="1151" y="5" class="legend-label">Tank and supply metal</text>
+    </g>
+    <g transform="translate(0 879)">
+      <path d="M1105 0H1134" class="lower-metal"/>
+      <path d="M1105 0H1134" class="lower-highlight"/>
+      <text x="1151" y="5" class="legend-label">Lower-metal underpass</text>
+    </g>
+    <g transform="translate(0 912)">
+      <rect x="1105" y="-7" width="29" height="14" rx="1.5" fill="#91bd83" stroke="#badd9d"/>
+      <rect x="1105" y="-7" width="29" height="14" rx="1.5" fill="url(#metal-hatch)"/>
+      <text x="1151" y="5" class="legend-label">MIM capacitor plates</text>
+    </g>
+    <g transform="translate(0 945)">
+      <rect x="1105" y="-6" width="29" height="12" rx="1.5" class="device-body"/>
+      <path class="poly" d="M1114-9V9M1125-9V9"/>
+      <text x="1151" y="5" class="legend-label">Active and polysilicon</text>
+    </g>
+    <g transform="translate(0 978)">
+      <path d="M1105 0H1134" class="digital-metal" style="stroke-width:3"/>
+      <text x="1151" y="5" class="legend-label">Decoder and gate routes</text>
+    </g>
+    <g transform="translate(0 1011)">
+      <use xlink:href="#via-stack" x="1120"/>
+      <text x="1151" y="5" class="legend-label">Via stack</text>
+    </g>
+  </g>
+  <text x="48" y="1084" class="subtle" font-size="13">Process-agnostic layout · Geometry is illustrative</text>
+</svg>

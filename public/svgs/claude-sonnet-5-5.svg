@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000" width="900" height="1000" font-family="Helvetica,Arial,sans-serif">
+<rect width="900" height="1000" fill="#1b1f27"/>
+<rect x="15" y="15" width="870" height="970" fill="#232833" stroke="#6b7280" stroke-width="3"/>
+<rect x="30" y="30" width="840" height="940" fill="none" stroke="#8a93a3" stroke-width="2" stroke-dasharray="10 5"/>
+<text x="450" y="58" text-anchor="middle" font-size="20" font-weight="bold" fill="#e5e7eb">4-bit Thermometer-Coded 3-Turn Octagonal LC DCO — Layout</text>
+<rect x="65" y="55" width="50" height="50" fill="#d4a017" stroke="#fff3b0" stroke-width="2"/><text x="90" y="85" text-anchor="middle" font-size="13" font-weight="bold" fill="#111">VDD</text>
+<rect x="785" y="55" width="50" height="50" fill="#d4a017" stroke="#fff3b0" stroke-width="2"/><text x="810" y="85" text-anchor="middle" font-size="13" font-weight="bold" fill="#111">GND</text>
+<rect x="50" y="927" width="40" height="36" fill="#d4a017" stroke="#fff3b0" stroke-width="2"/><text x="70" y="950" text-anchor="middle" font-size="12" font-weight="bold" fill="#111">B3</text>
+<line x1="70" y1="927" x2="70" y2="720" stroke="#7dd3fc" stroke-width="3" opacity="0"/>
+<rect x="110" y="927" width="40" height="36" fill="#d4a017" stroke="#fff3b0" stroke-width="2"/><text x="130" y="950" text-anchor="middle" font-size="12" font-weight="bold" fill="#111">B2</text>
+<line x1="130" y1="927" x2="130" y2="720" stroke="#7dd3fc" stroke-width="3" opacity="0"/>
+<rect x="170" y="927" width="40" height="36" fill="#d4a017" stroke="#fff3b0" stroke-width="2"/><text x="190" y="950" text-anchor="middle" font-size="12" font-weight="bold" fill="#111">B1</text>
+<line x1="190" y1="927" x2="190" y2="720" stroke="#7dd3fc" stroke-width="3" opacity="0"/>
+<rect x="230" y="927" width="40" height="36" fill="#d4a017" stroke="#fff3b0" stroke-width="2"/><text x="250" y="950" text-anchor="middle" font-size="12" font-weight="bold" fill="#111">B0</text>
+<line x1="250" y1="927" x2="250" y2="720" stroke="#7dd3fc" stroke-width="3" opacity="0"/>
+<rect x="715" y="920" width="50" height="40" fill="#d4a017" stroke="#fff3b0" stroke-width="2"/><text x="740" y="945" text-anchor="middle" font-size="12" font-weight="bold" fill="#111">OUT+</text>
+<rect x="785" y="920" width="50" height="40" fill="#d4a017" stroke="#fff3b0" stroke-width="2"/><text x="810" y="945" text-anchor="middle" font-size="12" font-weight="bold" fill="#111">OUT−</text>
+<polygon points="713.3,409.1 559.1,563.3 340.9,563.3 186.7,409.1 186.7,190.9 340.9,36.7 559.1,36.7 713.3,190.9" fill="none" stroke="#6b7280" stroke-width="8" stroke-dasharray="3 3"/>
+<text x="450" y="10" text-anchor="middle" font-size="11" fill="#9ca3af">patterned ground shield / guard ring</text>
+<line x1="494.0" y1="406.2" x2="555.2" y2="554.1" stroke="#3b82f6" stroke-width="12" opacity="0.85"/>
+<polyline points="362.0,512.5 242.1,386.1 246.7,215.8 367.7,101.4 530.4,106.0 639.4,221.5 634.8,376.5 524.6,480.2 377.3,475.5 279.1,370.8 283.7,231.1 383.0,138.3 515.1,142.9 602.4,236.9 597.8,361.2 509.3,443.2 392.6,438.6 316.0,355.5 320.7,246.4 398.3,175.3 499.7,179.9 565.5,252.2 560.9,345.9 494.0,406.2" fill="none" stroke="#f59e0b" stroke-width="14" stroke-linejoin="miter" stroke-linecap="butt"/>
+<polyline points="362.0,512.5 242.1,386.1 246.7,215.8 367.7,101.4 530.4,106.0 639.4,221.5 634.8,376.5 524.6,480.2 377.3,475.5 279.1,370.8 283.7,231.1 383.0,138.3 515.1,142.9 602.4,236.9 597.8,361.2 509.3,443.2 392.6,438.6 316.0,355.5 320.7,246.4 398.3,175.3 499.7,179.9 565.5,252.2 560.9,345.9 494.0,406.2" fill="none" stroke="#fde68a" stroke-width="2" stroke-linejoin="miter" opacity="0.6"/>
+<rect x="486.0" y="398.2" width="16" height="16" fill="#e5e7eb" stroke="#111" stroke-width="1.5"/><line x1="486.0" y1="398.2" x2="502.0" y2="414.2" stroke="#111"/><line x1="486.0" y1="414.2" x2="502.0" y2="398.2" stroke="#111"/>
+<rect x="547.2" y="546.1" width="16" height="16" fill="#e5e7eb" stroke="#111" stroke-width="1.5"/><line x1="547.2" y1="546.1" x2="563.2" y2="562.1" stroke="#111"/><line x1="547.2" y1="562.1" x2="563.2" y2="546.1" stroke="#111"/>
+<text x="450" y="295" text-anchor="middle" font-size="16" font-weight="bold" fill="#e5e7eb">3-turn octagonal</text><text x="450" y="316" text-anchor="middle" font-size="16" font-weight="bold" fill="#e5e7eb">spiral inductor</text>
+<text x="450" y="336" text-anchor="middle" font-size="11" fill="#9ca3af">top thick metal (orange) · underpass (blue) · vias (X)</text>
+<text x="348" y="516" text-anchor="end" font-size="12" fill="#fbbf24">P1</text>
+<text x="569" y="558" font-size="12" fill="#60a5fa">P2</text>
+<line x1="362.0" y1="512.5" x2="362.0" y2="585" stroke="#f59e0b" stroke-width="8"/>
+<line x1="285" y1="585" x2="750" y2="585" stroke="#f59e0b" stroke-width="8"/>
+<line x1="285" y1="599" x2="750" y2="599" stroke="#34d399" stroke-width="8"/>
+<line x1="555.2" y1="554.1" x2="555.2" y2="603" stroke="#3b82f6" stroke-width="8" opacity="0.85"/>
+<text x="279" y="589" text-anchor="end" font-size="11" fill="#fbbf24">OUT+</text><text x="279" y="603" text-anchor="end" font-size="11" fill="#34d399">OUT−</text>
+<text x="518" y="613" text-anchor="middle" font-size="12" fill="#9ca3af" dy="0"></text>
+<line x1="270" y1="696" x2="750" y2="696" stroke="#a78bfa" stroke-width="2"/>
+<rect x="290" y="620" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="298" y="626" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="330" y="647" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="298" y="666" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="330" y="678" text-anchor="middle" font-size="10" fill="#fff">NMOS T0</text>
+<line x1="310" y1="585" x2="310" y2="626" stroke="#f59e0b" stroke-width="2"/><line x1="350" y1="599" x2="350" y2="666" stroke="#34d399" stroke-width="2"/>
+<line x1="330" y1="682" x2="330" y2="696" stroke="#a78bfa" stroke-width="2"/>
+<rect x="382" y="620" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="390" y="626" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="422" y="647" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="390" y="666" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="422" y="678" text-anchor="middle" font-size="10" fill="#fff">NMOS T1</text>
+<line x1="402" y1="585" x2="402" y2="626" stroke="#f59e0b" stroke-width="2"/><line x1="442" y1="599" x2="442" y2="666" stroke="#34d399" stroke-width="2"/>
+<line x1="422" y1="682" x2="422" y2="696" stroke="#a78bfa" stroke-width="2"/>
+<rect x="474" y="620" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="482" y="626" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="514" y="647" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="482" y="666" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="514" y="678" text-anchor="middle" font-size="10" fill="#fff">NMOS T2</text>
+<line x1="494" y1="585" x2="494" y2="626" stroke="#f59e0b" stroke-width="2"/><line x1="534" y1="599" x2="534" y2="666" stroke="#34d399" stroke-width="2"/>
+<line x1="514" y1="682" x2="514" y2="696" stroke="#a78bfa" stroke-width="2"/>
+<rect x="566" y="620" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="574" y="626" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="606" y="647" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="574" y="666" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="606" y="678" text-anchor="middle" font-size="10" fill="#fff">NMOS T3</text>
+<line x1="586" y1="585" x2="586" y2="626" stroke="#f59e0b" stroke-width="2"/><line x1="626" y1="599" x2="626" y2="666" stroke="#34d399" stroke-width="2"/>
+<line x1="606" y1="682" x2="606" y2="696" stroke="#a78bfa" stroke-width="2"/>
+<rect x="658" y="620" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="666" y="626" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="698" y="647" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="666" y="666" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="698" y="678" text-anchor="middle" font-size="10" fill="#fff">NMOS T4</text>
+<line x1="678" y1="585" x2="678" y2="626" stroke="#f59e0b" stroke-width="2"/><line x1="718" y1="599" x2="718" y2="666" stroke="#34d399" stroke-width="2"/>
+<line x1="698" y1="682" x2="698" y2="696" stroke="#a78bfa" stroke-width="2"/>
+<line x1="270" y1="778" x2="750" y2="778" stroke="#a78bfa" stroke-width="2"/>
+<rect x="290" y="702" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="298" y="708" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="330" y="729" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="298" y="748" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="330" y="760" text-anchor="middle" font-size="10" fill="#fff">NMOS T5</text>
+<line x1="310" y1="585" x2="310" y2="708" stroke="#f59e0b" stroke-width="2"/><line x1="350" y1="599" x2="350" y2="748" stroke="#34d399" stroke-width="2"/>
+<line x1="330" y1="764" x2="330" y2="778" stroke="#a78bfa" stroke-width="2"/>
+<rect x="382" y="702" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="390" y="708" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="422" y="729" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="390" y="748" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="422" y="760" text-anchor="middle" font-size="10" fill="#fff">NMOS T6</text>
+<line x1="402" y1="585" x2="402" y2="708" stroke="#f59e0b" stroke-width="2"/><line x1="442" y1="599" x2="442" y2="748" stroke="#34d399" stroke-width="2"/>
+<line x1="422" y1="764" x2="422" y2="778" stroke="#a78bfa" stroke-width="2"/>
+<rect x="474" y="702" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="482" y="708" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="514" y="729" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="482" y="748" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="514" y="760" text-anchor="middle" font-size="10" fill="#fff">NMOS T7</text>
+<line x1="494" y1="585" x2="494" y2="708" stroke="#f59e0b" stroke-width="2"/><line x1="534" y1="599" x2="534" y2="748" stroke="#34d399" stroke-width="2"/>
+<line x1="514" y1="764" x2="514" y2="778" stroke="#a78bfa" stroke-width="2"/>
+<rect x="566" y="702" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="574" y="708" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="606" y="729" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="574" y="748" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="606" y="760" text-anchor="middle" font-size="10" fill="#fff">NMOS T8</text>
+<line x1="586" y1="585" x2="586" y2="708" stroke="#f59e0b" stroke-width="2"/><line x1="626" y1="599" x2="626" y2="748" stroke="#34d399" stroke-width="2"/>
+<line x1="606" y1="764" x2="606" y2="778" stroke="#a78bfa" stroke-width="2"/>
+<rect x="658" y="702" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="666" y="708" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="698" y="729" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="666" y="748" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="698" y="760" text-anchor="middle" font-size="10" fill="#fff">NMOS T9</text>
+<line x1="678" y1="585" x2="678" y2="708" stroke="#f59e0b" stroke-width="2"/><line x1="718" y1="599" x2="718" y2="748" stroke="#34d399" stroke-width="2"/>
+<line x1="698" y1="764" x2="698" y2="778" stroke="#a78bfa" stroke-width="2"/>
+<line x1="270" y1="860" x2="750" y2="860" stroke="#a78bfa" stroke-width="2"/>
+<rect x="290" y="784" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="298" y="790" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="330" y="811" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="298" y="830" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="330" y="842" text-anchor="middle" font-size="10" fill="#fff">NMOS T10</text>
+<line x1="310" y1="585" x2="310" y2="790" stroke="#f59e0b" stroke-width="2"/><line x1="350" y1="599" x2="350" y2="830" stroke="#34d399" stroke-width="2"/>
+<line x1="330" y1="846" x2="330" y2="860" stroke="#a78bfa" stroke-width="2"/>
+<rect x="382" y="784" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="390" y="790" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="422" y="811" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="390" y="830" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="422" y="842" text-anchor="middle" font-size="10" fill="#fff">NMOS T11</text>
+<line x1="402" y1="585" x2="402" y2="790" stroke="#f59e0b" stroke-width="2"/><line x1="442" y1="599" x2="442" y2="830" stroke="#34d399" stroke-width="2"/>
+<line x1="422" y1="846" x2="422" y2="860" stroke="#a78bfa" stroke-width="2"/>
+<rect x="474" y="784" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="482" y="790" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="514" y="811" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="482" y="830" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="514" y="842" text-anchor="middle" font-size="10" fill="#fff">NMOS T12</text>
+<line x1="494" y1="585" x2="494" y2="790" stroke="#f59e0b" stroke-width="2"/><line x1="534" y1="599" x2="534" y2="830" stroke="#34d399" stroke-width="2"/>
+<line x1="514" y1="846" x2="514" y2="860" stroke="#a78bfa" stroke-width="2"/>
+<rect x="566" y="784" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="574" y="790" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="606" y="811" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="574" y="830" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="606" y="842" text-anchor="middle" font-size="10" fill="#fff">NMOS T13</text>
+<line x1="586" y1="585" x2="586" y2="790" stroke="#f59e0b" stroke-width="2"/><line x1="626" y1="599" x2="626" y2="830" stroke="#34d399" stroke-width="2"/>
+<line x1="606" y1="846" x2="606" y2="860" stroke="#a78bfa" stroke-width="2"/>
+<rect x="658" y="784" width="80" height="70" fill="#1e3a5f" stroke="#60a5fa" stroke-width="1.5"/>
+<rect x="666" y="790" width="64" height="32" fill="#2563eb" opacity="0.7"/><text x="698" y="811" text-anchor="middle" font-size="11" fill="#fff">MIM C</text>
+<rect x="666" y="830" width="64" height="16" fill="#16a34a" opacity="0.8"/><text x="698" y="842" text-anchor="middle" font-size="10" fill="#fff">NMOS T14</text>
+<line x1="678" y1="585" x2="678" y2="790" stroke="#f59e0b" stroke-width="2"/><line x1="718" y1="599" x2="718" y2="830" stroke="#34d399" stroke-width="2"/>
+<line x1="698" y1="846" x2="698" y2="860" stroke="#a78bfa" stroke-width="2"/>
+<line x1="270" y1="696" x2="270" y2="850" stroke="#a78bfa" stroke-width="5"/>
+<text x="518" y="885" text-anchor="middle" font-size="13" font-weight="bold" fill="#e5e7eb">15-unit thermometer-coded switched-capacitor bank (T0–T14)</text>
+<rect x="45" y="630" width="190" height="150" fill="#3f3a5a" stroke="#a78bfa" stroke-width="2"/>
+<text x="140" y="690" text-anchor="middle" font-size="14" font-weight="bold" fill="#e5e7eb">4-to-15</text><text x="140" y="710" text-anchor="middle" font-size="14" font-weight="bold" fill="#e5e7eb">Binary → Thermometer</text><text x="140" y="730" text-anchor="middle" font-size="14" font-weight="bold" fill="#e5e7eb">Decoder</text>
+<line x1="70" y1="927" x2="70" y2="780" stroke="#7dd3fc" stroke-width="3"/><circle cx="70" cy="780" r="3" fill="#7dd3fc"/>
+<line x1="130" y1="927" x2="130" y2="780" stroke="#7dd3fc" stroke-width="3"/><circle cx="130" cy="780" r="3" fill="#7dd3fc"/>
+<line x1="190" y1="927" x2="190" y2="780" stroke="#7dd3fc" stroke-width="3"/><circle cx="190" cy="780" r="3" fill="#7dd3fc"/>
+<line x1="250" y1="927" x2="250" y2="780" stroke="#7dd3fc" stroke-width="3"/><circle cx="250" cy="780" r="3" fill="#7dd3fc"/>
+<line x1="235" y1="705" x2="270" y2="705" stroke="#a78bfa" stroke-width="5"/>
+<text x="252" y="697" text-anchor="middle" font-size="10" fill="#c4b5fd">T[14:0]</text>
+<rect x="45" y="810" width="190" height="85" fill="#14532d" stroke="#4ade80" stroke-width="2" opacity="0.9"/>
+<rect x="60" y="835" width="60" height="25" fill="#22c55e"/><text x="90" y="852" text-anchor="middle" font-size="11" fill="#052e16">M1</text>
+<rect x="160" y="835" width="60" height="25" fill="#22c55e"/><text x="190" y="852" text-anchor="middle" font-size="11" fill="#052e16">M2</text>
+<text x="140" y="826" text-anchor="middle" font-size="11" fill="#bbf7d0" font-weight="bold">cross-coupled NMOS core</text>
+<line x1="90" y1="835" x2="190" y2="860" stroke="#fbbf24" stroke-width="1.5"/><line x1="190" y1="835" x2="90" y2="860" stroke="#34d399" stroke-width="1.5"/>
+<rect x="60" y="868" width="160" height="14" fill="#166534"/><text x="140" y="879" text-anchor="middle" font-size="10" fill="#dcfce7">tail / bias</text>
+<path d="M 90 835 L 90 790 L 20 790 L 20 120 L 90 105" fill="none" stroke="#9ca3af" stroke-width="3" opacity="0"/>
+<g font-size="11" fill="#d1d5db"><rect x="60" y="100" width="14" height="10" fill="#f59e0b"/><text x="80" y="109">Top metal (inductor, OUT+)</text><rect x="60" y="118" width="14" height="10" fill="#3b82f6"/><text x="80" y="127">Underpass / lower metal</text><rect x="60" y="136" width="14" height="10" fill="#34d399"/><text x="80" y="145">OUT−</text><rect x="60" y="154" width="14" height="10" fill="#a78bfa"/><text x="80" y="163">Thermometer controls</text><rect x="60" y="172" width="14" height="10" fill="#7dd3fc"/><text x="80" y="181">Binary inputs</text></g>
+</svg>

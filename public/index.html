@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chip Pelican · Token Zhang</title>
+  <meta name="description" content="Frontier LLMs drawing a 4-bit thermometer-coded 3-turn octagonal LC DCO chip layout in pure SVG.">
+  <meta name="author" content="Zhishuai (Token) Zhang">
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="color-scheme" content="only light">
+  <link rel="canonical" href="https://pelican.tokenzhang.com/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Geist+Mono:wght@400..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet"></noscript>
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="pelican.tokenzhang.com">
+  <meta property="og:title" content="Chip Pelican · LC-DCO SVG Layout Benchmark">
+  <meta property="og:description" content="Generate an SVG of a 4-bit thermometer-coded 3-turn octagonal LC DCO chip layout. Frontier LLMs compared side by side with raw SVGs and blind voting.">
+  <meta property="og:url" content="https://pelican.tokenzhang.com/">
+  <meta property="og:image" content="https://pelican.tokenzhang.com/og-card-v2.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chip Pelican · LC-DCO SVG Layout Benchmark">
+  <meta name="twitter:description" content="Generate an SVG of a 4-bit thermometer-coded 3-turn octagonal LC DCO chip layout. Frontier LLMs compared side by side with raw SVGs and blind voting.">
+  <meta name="twitter:image" content="https://pelican.tokenzhang.com/og-card-v2.png">
+
+  <link rel="stylesheet" href="/style.css?v=27">
+  <link rel="preload" as="script" href="/app.js?v=27">
+</head>
+<body>
+  <div class="bg-fx" aria-hidden="true"></div>
+
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a href="/" class="logo">
+        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+<defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c9f6e"/><stop offset=".55" stop-color="#0ea5e9"/><stop offset="1" stop-color="#6366f1"/></linearGradient></defs>
+<rect width="64" height="64" rx="15" fill="url(#lg1)"/>
+<path d="M12.5 62 C8.5 49 16.69 49 16.69 37.24 L8.56 27.98 L9.37 16.36 L17.69 9.18 L27.97 9.99 L34.20 17.36 L33.39 26.31 L26.97 31.59 L19.36 30.78 L15.03 25.30 L15.84 19.03 L20.37 15.65 L25.30 16.46 L27.73 20.04 L26.93 23.63" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39 13.2 L61 23.6 C61.9 24.7 61.2 26 60 26 L40.5 26 Z" fill="#fff"/>
+<path d="M41.5 28.2 L59.2 28.2 C56.5 41 44.5 46.5 34.6 37.4 L41.5 30.5 Z" fill="#fcd34d"/>
+</svg>
+        <span>Chip Pelican</span>
+      </a>
+      <span class="nav-meta"><i class="live-dot"></i>26 models · 4 labs · 6 tiers · <b id="stat-votes">0</b> votes</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="prompt-card">
+        <div class="prompt-inner">
+          <button class="btn btn-copy" id="copy-prompt-btn" type="button" title="Copy prompt to clipboard">
+            <svg class="copy-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            <span class="copy-prompt-label">Copy Prompt</span>
+          </button>
+          <span class="prompt-text" id="prompt-text">Generate an SVG of a 4-bit thermometer-coded 3-turn octagonal LC DCO chip layout.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls" aria-label="Gallery controls">
+      <div class="segmented" role="tablist" aria-label="View mode">
+        <button class="seg-btn is-active" type="button" data-view="pk">Blind PK</button>
+        <button class="seg-btn" type="button" data-view="tier">Tier List</button>
+        <button class="seg-btn" type="button" data-view="provider">By Provider</button>
+        <button class="seg-btn" type="button" data-view="grid">Grid</button>
+      </div>
+
+      <div class="filters" id="provider-filters">
+        <button class="chip is-active" type="button" data-provider="All">All <span class="chip-n">26</span></button>
+        <button class="chip" type="button" data-provider="OpenAI">OpenAI <span class="chip-n">4</span></button>
+        <button class="chip" type="button" data-provider="Google">Google <span class="chip-n">4</span></button>
+        <button class="chip" type="button" data-provider="Anthropic">Anthropic <span class="chip-n">11</span></button>
+        <button class="chip" type="button" data-provider="China">China <span class="chip-n">7</span></button>
+      </div>
+
+      <div class="controls-right">
+        <div class="sort-wrap" id="sort-wrap" hidden>
+          <select id="sort-select" class="sort-select" aria-label="Sort models">
+            <option value="tier">Tier (S → F)</option>
+            <option value="votes">Top Voted</option>
+            <option value="kb-desc">Size (Largest)</option>
+          </select>
+        </div>
+        <button class="compare-btn" id="copy-tier-btn" type="button" title="Preview and copy the live tier list as a crisp PNG">
+          <svg class="reveal-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/><path d="M9 3v18"/></svg>
+          <span>Tier PNG</span>
+        </button>
+        <button class="compare-btn" id="open-compare-btn" type="button" title="Compare 2, 3, or 4 models and copy a PNG collage">
+          <svg class="reveal-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="7.5" height="16" rx="1.8"/><rect x="13.5" y="4" width="7.5" height="16" rx="1.8"/></svg>
+          <span>Compare</span>
+        </button>
+        <button class="reveal-btn" id="reveal-all-btn" data-reveal-toggle type="button" aria-pressed="false" title="Show all model names without voting">
+          <svg class="reveal-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
+          <span class="reveal-label">Reveal all</span>
+        </button>
+      </div>
+    </section>
+
+    <div class="tier-mode-bar" id="tier-mode-bar" hidden></div>
+    <section id="gallery" class="gallery" aria-live="polite"></section>
+    <div class="gallery-foot-actions">
+      <button class="reveal-btn reveal-btn-lg" id="reveal-all-btn-bottom" data-reveal-toggle type="button" aria-pressed="false" title="Show all model names without voting">
+        <svg class="reveal-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg>
+        <span class="reveal-label">Reveal all</span>
+      </button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
+<defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c9f6e"/><stop offset=".55" stop-color="#0ea5e9"/><stop offset="1" stop-color="#6366f1"/></linearGradient></defs>
+<rect width="64" height="64" rx="15" fill="url(#lg2)"/>
+<path d="M12.5 62 C8.5 49 16.69 49 16.69 37.24 L8.56 27.98 L9.37 16.36 L17.69 9.18 L27.97 9.99 L34.20 17.36 L33.39 26.31 L26.97 31.59 L19.36 30.78 L15.03 25.30 L15.84 19.03 L20.37 15.65 L25.30 16.46 L27.73 20.04 L26.93 23.63" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39 13.2 L61 23.6 C61.9 24.7 61.2 26 60 26 L40.5 26 Z" fill="#fff"/>
+<path d="M41.5 28.2 L59.2 28.2 C56.5 41 44.5 46.5 34.6 37.4 L41.5 30.5 Z" fill="#fcd34d"/>
+</svg>
+        <p>© 2026 Chip Pelican</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://razavi-bench.tokenzhang.com/" target="_blank" rel="noopener">Razavi-Bench ↗</a>
+        <a href="https://analog-design-bench.tokenzhang.com/" target="_blank" rel="noopener">Analog Design Bench ↗</a>
+        <a href="https://tokenzhang.com/" target="_blank" rel="noopener">Homepage ↗</a>
+        <a class="visit-stats" id="visitStats" href="/analytics" title="Open visitor analytics" hidden aria-live="polite"><span id="visitUniqueVisitors"></span> visitors · <span id="visitPageViews"></span> views</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lossless SVG Inspector Lightbox -->
+  <div class="modal" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="SVG Inspector">
+    <div class="modal-bar">
+      <div class="modal-title-group">
+        <span class="tier-badge" id="lb-tier">S</span>
+        <div>
+          <div class="modal-title" id="lb-name">GPT-6.3 Astra</div>
+          <div class="modal-sub" id="lb-meta">OpenAI · 209 KB · 1600×1920</div>
+        </div>
+      </div>
+      <div class="modal-tools">
+        <div class="zoom-group">
+          <button class="icon-btn" id="lb-zoom-out" type="button" title="Zoom out">−</button>
+          <span class="zoom-readout" id="lb-zoom-val">Fit</span>
+          <button class="icon-btn" id="lb-zoom-in" type="button" title="Zoom in">+</button>
+          <button class="icon-btn" id="lb-zoom-fit" type="button" title="Fit (0)">Fit</button>
+          <button class="icon-btn" id="lb-zoom-200" type="button">200%</button>
+          <button class="icon-btn" id="lb-zoom-400" type="button">400%</button>
+        </div>
+        <div class="vote-pill" id="lb-votes">
+          <button class="vote-btn vote-up" id="lb-up" type="button" aria-label="Upvote"><svg class="v-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v12"/><path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z"/></svg><span class="v-num">0</span></button>
+          <button class="vote-btn vote-down" id="lb-down" type="button" aria-label="Downvote"><svg class="v-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M17 14V2"/><path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/></svg><span class="v-num">0</span></button>
+        </div>
+        <button class="btn btn-outline btn-sm" id="lb-compare" type="button" title="Compare this layout side by side with another model">Compare</button>
+        <button class="btn btn-outline btn-sm" id="lb-copy-png" type="button" title="Copy high-res PNG to clipboard">Copy PNG</button>
+        <a class="btn btn-outline btn-sm" id="lb-raw" href="#" target="_blank" rel="noopener">Raw SVG</a>
+        <a class="btn btn-primary btn-sm" id="lb-download" href="#" download>Download</a>
+        <button class="icon-btn close-btn" id="lb-close" type="button" title="Close (Esc)">✕</button>
+      </div>
+    </div>
+
+    <div class="modal-stage" id="lb-stage">
+      <button class="nav-arrow nav-prev" id="lb-prev" type="button" title="Previous (←)">‹</button>
+      <div class="pan-viewport" id="lb-viewport">
+        <img id="lb-img" alt="" draggable="false">
+      </div>
+      <button class="nav-arrow nav-next" id="lb-next" type="button" title="Next (→)">›</button>
+    </div>
+
+    <div class="modal-foot">
+      <p class="lb-note" id="lb-note"></p>
+      <div class="lb-tags" id="lb-tags"></div>
+    </div>
+  </div>
+
+  <!-- Side-by-Side / 3-up / 2x2 Compare Collage Modal (WYSIWYG exact PNG preview) -->
+  <div class="modal cmp-modal" id="compare-modal" hidden role="dialog" aria-modal="true" aria-label="Compare Models">
+    <div class="modal-bar cmp-bar">
+      <div class="cmp-controls-left">
+        <div class="segmented cmp-count-seg" role="tablist" aria-label="Layout count">
+          <button class="seg-btn is-active" type="button" data-cmp-count="2">2-up</button>
+          <button class="seg-btn" type="button" data-cmp-count="3">3-up</button>
+          <button class="seg-btn" type="button" data-cmp-count="4">2×2</button>
+        </div>
+      </div>
+      <div class="modal-tools cmp-tools">
+        <button class="btn btn-primary btn-sm" id="cmp-copy-png" type="button" title="Copy this exact PNG collage to clipboard">Copy PNG</button>
+        <button class="btn btn-outline btn-sm" id="cmp-download-png" type="button" title="Save this exact PNG collage">Save PNG</button>
+        <button class="icon-btn close-btn" id="cmp-close" type="button" title="Close (Esc)">✕</button>
+      </div>
+    </div>
+
+    <div class="cmp-dock" id="cmp-dock" aria-label="Slot controls"></div>
+
+    <div class="cmp-stage" id="cmp-stage">
+      <div class="cmp-preview-wrap" id="cmp-preview-wrap">
+        <img class="cmp-preview-img" id="cmp-preview-img" alt="Model comparison collage preview">
+        <div class="cmp-loading" id="cmp-loading" hidden>Rendering…</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Live Tier List PNG Preview Modal (WYSIWYG exact PNG preview) -->
+  <div class="modal tier-modal" id="tier-modal" hidden role="dialog" aria-modal="true" aria-label="Tier List PNG Preview">
+    <div class="modal-bar">
+      <div class="modal-title-group">
+        <div class="modal-title" id="tier-modal-title">Tier List PNG</div>
+      </div>
+      <div class="modal-tools">
+        <button class="btn btn-primary btn-sm" id="tier-copy-png" type="button" title="Copy this exact tier list PNG to clipboard">Copy PNG</button>
+        <button class="btn btn-outline btn-sm" id="tier-download-png" type="button" title="Save this exact tier list PNG">Save PNG</button>
+        <button class="icon-btn close-btn" id="tier-close" type="button" title="Close (Esc)">✕</button>
+      </div>
+    </div>
+    <div class="tier-preview-stage" id="tier-stage">
+      <img class="tier-preview-img" id="tier-preview-img" alt="Live tier list PNG preview">
+      <div class="cmp-loading" id="tier-loading" hidden>Rendering…</div>
+    </div>
+  </div>
+
+  <!-- Custom right-click menu for layout images (Copy PNG / Save PNG / Open) -->
+  <div class="ctx-menu" id="img-ctx-menu" role="menu" hidden></div>
+  <div class="toast" id="site-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/app.js?v=27" defer></script>
+</body>
+</html>

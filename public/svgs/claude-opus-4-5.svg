@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 660" role="img" aria-label="4-bit Thermometer-Coded 3-Turn Octagonal LC DCO Layout" style="">
+  <title style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <desc style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">Chip layout showing a 3-turn octagonal inductor with 15-element thermometer-coded capacitor bank and cross-coupled transistor pair for a digitally controlled oscillator</desc>
+  
+  <defs style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    <linearGradient id="metal1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a90d9"/>
+      <stop offset="100%" style="stop-color:#2d5a87"/>
+    </linearGradient>
+    <linearGradient id="metal2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#e8a855"/>
+      <stop offset="100%" style="stop-color:#b8842a"/>
+    </linearGradient>
+    <linearGradient id="metal3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7bc96f"/>
+      <stop offset="100%" style="stop-color:#4a8a3f"/>
+    </linearGradient>
+    <linearGradient id="poly" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#d94a4a"/>
+      <stop offset="100%" style="stop-color:#8a2d2d"/>
+    </linearGradient>
+    <linearGradient id="diffusion" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9b59b6"/>
+      <stop offset="100%" style="stop-color:#6c3483"/>
+    </linearGradient>
+    
+    
+    <pattern id="viaPattern" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="none"/>
+      <rect x="1" y="1" width="4" height="4" fill="#333" rx="0.5"/>
+    </pattern>
+    
+    
+    <g id="capUnit">
+      <rect x="0" y="0" width="22" height="28" fill="url(#metal2)" stroke="#8a6420" stroke-width="0.5" rx="1"/>
+      <rect x="3" y="3" width="16" height="8" fill="url(#metal3)" stroke="#3a6a30" stroke-width="0.3"/>
+      <rect x="3" y="17" width="16" height="8" fill="url(#metal1)" stroke="#1a4a67" stroke-width="0.3"/>
+      <rect x="8" y="12" width="6" height="4" fill="#333"/>
+    </g>
+    
+    
+    <g id="capActive">
+      <rect x="0" y="0" width="22" height="28" fill="url(#metal2)" stroke="#ffd700" stroke-width="1.5" rx="1"/>
+      <rect x="3" y="3" width="16" height="8" fill="url(#metal3)" stroke="#3a6a30" stroke-width="0.3"/>
+      <rect x="3" y="17" width="16" height="8" fill="url(#metal1)" stroke="#1a4a67" stroke-width="0.3"/>
+      <rect x="8" y="12" width="6" height="4" fill="#ffd700"/>
+    </g>
+  </defs>
+  
+  
+  <rect width="600" height="650" fill="#1a1a2e" style="fill:rgb(26, 26, 46);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  
+  
+  <rect x="20" y="20" width="560" height="610" fill="#252540" stroke="#444" stroke-width="2" rx="8" style="fill:rgb(37, 37, 64);stroke:rgb(68, 68, 68);color:rgb(26, 26, 26);stroke-width:2px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  
+  
+  <rect x="35" y="35" width="530" height="580" fill="none" stroke="#555" stroke-width="4" rx="4" style="fill:none;stroke:rgb(85, 85, 85);color:rgb(26, 26, 26);stroke-width:4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  
+  
+  <text x="300" y="58" fill="#aaa" font-family="monospace" font-size="11" text-anchor="middle" style="fill:rgb(170, 170, 170);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:11px;font-weight:400;text-anchor:middle;dominant-baseline:auto">4-BIT THERMOMETER LC DCO</text>
+  
+  
+  <g transform="translate(300, 280)" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    <polygon points="0,-130 92,-92 130,0 92,92 0,130 -92,92 -130,0 -92,-92" fill="none" stroke="url(#metal3)" stroke-width="12" stroke-linejoin="round" style="fill:none;color:rgb(26, 26, 26);stroke-width:12px;stroke-linecap:butt;stroke-linejoin:round;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    
+    
+    <polygon points="0,-100 71,-71 100,0 71,71 0,100 -71,71 -100,0 -71,-71" fill="none" stroke="url(#metal2)" stroke-width="10" stroke-linejoin="round" style="fill:none;color:rgb(26, 26, 26);stroke-width:10px;stroke-linecap:butt;stroke-linejoin:round;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    
+    
+    <polygon points="0,-70 50,-50 70,0 50,50 0,70 -50,50 -70,0 -50,-50" fill="none" stroke="url(#metal1)" stroke-width="8" stroke-linejoin="round" style="fill:none;color:rgb(26, 26, 26);stroke-width:8px;stroke-linecap:butt;stroke-linejoin:round;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    
+    
+    <circle cx="0" cy="0" r="12" fill="url(#metal1)" stroke="#1a4a67" stroke-width="2" style="stroke:rgb(26, 74, 103);color:rgb(26, 26, 26);stroke-width:2px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text x="0" y="4" fill="#fff" font-family="monospace" font-size="8" text-anchor="middle" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:8px;font-weight:400;text-anchor:middle;dominant-baseline:auto">CT</text>
+    
+    
+    <rect x="85" y="-8" width="20" height="16" fill="url(#viaPattern)" stroke="#666" stroke-width="0.5" style="stroke:rgb(102, 102, 102);color:rgb(26, 26, 26);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <rect x="-105" y="-8" width="20" height="16" fill="url(#viaPattern)" stroke="#666" stroke-width="0.5" style="stroke:rgb(102, 102, 102);color:rgb(26, 26, 26);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    
+    
+    <rect x="120" y="-15" width="30" height="30" fill="url(#metal3)" stroke="#3a6a30" stroke-width="1" rx="2" style="stroke:rgb(58, 106, 48);color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text x="135" y="5" fill="#fff" font-family="monospace" font-size="9" text-anchor="middle" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:9px;font-weight:400;text-anchor:middle;dominant-baseline:auto">OUT+</text>
+    
+    <rect x="-150" y="-15" width="30" height="30" fill="url(#metal3)" stroke="#3a6a30" stroke-width="1" rx="2" style="stroke:rgb(58, 106, 48);color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text x="-135" y="5" fill="#fff" font-family="monospace" font-size="9" text-anchor="middle" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:9px;font-weight:400;text-anchor:middle;dominant-baseline:auto">OUT-</text>
+  </g>
+  
+  
+  
+  <g transform="translate(80, 75)" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <use href="#capActive" x="0" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <use href="#capActive" x="28" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <use href="#capActive" x="56" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <use href="#capActive" x="84" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <use href="#capActive" x="112" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <use href="#capActive" x="140" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <use href="#capActive" x="168" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <use href="#capActive" x="196" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    
+    
+    <use href="#capActive" x="224" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <use href="#capActive" x="252" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <use href="#capActive" x="280" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <use href="#capUnit" x="308" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <use href="#capUnit" x="336" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <use href="#capUnit" x="364" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <use href="#capUnit" x="392" y="0" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    
+    
+    <rect x="-5" y="32" width="420" height="6" fill="url(#metal2)" stroke="#8a6420" stroke-width="0.5" style="stroke:rgb(138, 100, 32);color:rgb(26, 26, 26);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  </g>
+  
+  
+  <text x="300" y="130" fill="#aaa" font-family="monospace" font-size="9" text-anchor="middle" style="fill:rgb(170, 170, 170);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:9px;font-weight:400;text-anchor:middle;dominant-baseline:auto">C[14:0] THERMOMETER BANK — CODE: 1011 (11 of 15 enabled)</text>
+  
+  
+  <g transform="translate(300, 500)" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    
+    <rect x="-120" y="-40" width="240" height="100" fill="#1e1e32" stroke="#555" stroke-width="1" rx="4" style="fill:rgb(30, 30, 50);stroke:rgb(85, 85, 85);color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    
+    
+    <g transform="translate(-60, 0)" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+      
+      <rect x="-35" y="-25" width="70" height="50" fill="url(#diffusion)" stroke="#5a2a6a" stroke-width="1" rx="2" style="stroke:rgb(90, 42, 106);color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+      
+      <rect x="-8" y="-35" width="16" height="70" fill="url(#poly)" stroke="#6a1a1a" stroke-width="1" style="stroke:rgb(106, 26, 26);color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+      
+      <rect x="-30" y="-15" width="12" height="30" fill="url(#metal1)" stroke="#1a4a67" stroke-width="0.5" style="stroke:rgb(26, 74, 103);color:rgb(26, 26, 26);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+      <rect x="18" y="-15" width="12" height="30" fill="url(#metal1)" stroke="#1a4a67" stroke-width="0.5" style="stroke:rgb(26, 74, 103);color:rgb(26, 26, 26);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+      
+      <text x="-24" y="45" fill="#888" font-family="monospace" font-size="7" text-anchor="middle" style="fill:rgb(136, 136, 136);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:7px;font-weight:400;text-anchor:middle;dominant-baseline:auto">S</text>
+      <text x="24" y="45" fill="#888" font-family="monospace" font-size="7" text-anchor="middle" style="fill:rgb(136, 136, 136);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:7px;font-weight:400;text-anchor:middle;dominant-baseline:auto">D</text>
+      <text x="0" y="-42" fill="#d94a4a" font-family="monospace" font-size="8" text-anchor="middle" style="fill:rgb(217, 74, 74);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:8px;font-weight:400;text-anchor:middle;dominant-baseline:auto">G1</text>
+    </g>
+    
+    
+    <g transform="translate(60, 0)" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+      
+      <rect x="-35" y="-25" width="70" height="50" fill="url(#diffusion)" stroke="#5a2a6a" stroke-width="1" rx="2" style="stroke:rgb(90, 42, 106);color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+      
+      <rect x="-8" y="-35" width="16" height="70" fill="url(#poly)" stroke="#6a1a1a" stroke-width="1" style="stroke:rgb(106, 26, 26);color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+      
+      <rect x="-30" y="-15" width="12" height="30" fill="url(#metal1)" stroke="#1a4a67" stroke-width="0.5" style="stroke:rgb(26, 74, 103);color:rgb(26, 26, 26);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+      <rect x="18" y="-15" width="12" height="30" fill="url(#metal1)" stroke="#1a4a67" stroke-width="0.5" style="stroke:rgb(26, 74, 103);color:rgb(26, 26, 26);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+      
+      <text x="-24" y="45" fill="#888" font-family="monospace" font-size="7" text-anchor="middle" style="fill:rgb(136, 136, 136);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:7px;font-weight:400;text-anchor:middle;dominant-baseline:auto">S</text>
+      <text x="24" y="45" fill="#888" font-family="monospace" font-size="7" text-anchor="middle" style="fill:rgb(136, 136, 136);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:7px;font-weight:400;text-anchor:middle;dominant-baseline:auto">D</text>
+      <text x="0" y="-42" fill="#d94a4a" font-family="monospace" font-size="8" text-anchor="middle" style="fill:rgb(217, 74, 74);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:8px;font-weight:400;text-anchor:middle;dominant-baseline:auto">G2</text>
+    </g>
+    
+    
+    <path d="M -52,-35 L -52,-55 L 68,-55 L 68,-35" fill="none" stroke="url(#metal2)" stroke-width="3" style="fill:none;color:rgb(26, 26, 26);stroke-width:3px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <path d="M 52,-35 L 52,-65 L -68,-65 L -68,-35" fill="none" stroke="url(#metal2)" stroke-width="3" style="fill:none;color:rgb(26, 26, 26);stroke-width:3px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    
+    
+    <rect x="-15" y="35" width="30" height="20" fill="url(#metal1)" stroke="#1a4a67" stroke-width="1" style="stroke:rgb(26, 74, 103);color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text x="0" y="49" fill="#fff" font-family="monospace" font-size="7" text-anchor="middle" style="fill:rgb(255, 255, 255);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:7px;font-weight:400;text-anchor:middle;dominant-baseline:auto">ITAIL</text>
+  </g>
+  
+  
+  <text x="300" y="575" fill="#aaa" font-family="monospace" font-size="9" text-anchor="middle" style="fill:rgb(170, 170, 170);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:9px;font-weight:400;text-anchor:middle;dominant-baseline:auto">CROSS-COUPLED NMOS PAIR (-Gm)</text>
+  
+  
+  <line x1="165" y1="280" x2="165" y2="460" stroke="url(#metal3)" stroke-width="4" style="fill:rgb(0, 0, 0);color:rgb(26, 26, 26);stroke-width:4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <line x1="435" y1="280" x2="435" y2="460" stroke="url(#metal3)" stroke-width="4" style="fill:rgb(0, 0, 0);color:rgb(26, 26, 26);stroke-width:4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <line x1="165" y1="460" x2="240" y2="460" stroke="url(#metal3)" stroke-width="4" style="fill:rgb(0, 0, 0);color:rgb(26, 26, 26);stroke-width:4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <line x1="435" y1="460" x2="360" y2="460" stroke="url(#metal3)" stroke-width="4" style="fill:rgb(0, 0, 0);color:rgb(26, 26, 26);stroke-width:4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  
+  
+  <line x1="300" y1="145" x2="300" y2="150" stroke="url(#metal2)" stroke-width="4" style="fill:rgb(0, 0, 0);color:rgb(26, 26, 26);stroke-width:4px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  
+  
+  <g transform="translate(40, 595)" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <rect x="0" y="0" width="520" height="25" fill="#1e1e32" stroke="#444" stroke-width="1" rx="3" style="fill:rgb(30, 30, 50);stroke:rgb(68, 68, 68);color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    
+    <rect x="10" y="7" width="12" height="12" fill="url(#metal1)" style="stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text x="26" y="16" fill="#aaa" font-family="monospace" font-size="8" style="fill:rgb(170, 170, 170);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:8px;font-weight:400;text-anchor:start;dominant-baseline:auto">M1</text>
+    
+    <rect x="55" y="7" width="12" height="12" fill="url(#metal2)" style="stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text x="71" y="16" fill="#aaa" font-family="monospace" font-size="8" style="fill:rgb(170, 170, 170);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:8px;font-weight:400;text-anchor:start;dominant-baseline:auto">M2</text>
+    
+    <rect x="100" y="7" width="12" height="12" fill="url(#metal3)" style="stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text x="116" y="16" fill="#aaa" font-family="monospace" font-size="8" style="fill:rgb(170, 170, 170);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:8px;font-weight:400;text-anchor:start;dominant-baseline:auto">M3</text>
+    
+    <rect x="145" y="7" width="12" height="12" fill="url(#poly)" style="stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text x="161" y="16" fill="#aaa" font-family="monospace" font-size="8" style="fill:rgb(170, 170, 170);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:8px;font-weight:400;text-anchor:start;dominant-baseline:auto">Poly</text>
+    
+    <rect x="195" y="7" width="12" height="12" fill="url(#diffusion)" style="stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text x="211" y="16" fill="#aaa" font-family="monospace" font-size="8" style="fill:rgb(170, 170, 170);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:8px;font-weight:400;text-anchor:start;dominant-baseline:auto">Diff</text>
+    
+    <rect x="250" y="7" width="12" height="12" fill="url(#viaPattern)" stroke="#666" stroke-width="0.5" style="stroke:rgb(102, 102, 102);color:rgb(26, 26, 26);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text x="266" y="16" fill="#aaa" font-family="monospace" font-size="8" style="fill:rgb(170, 170, 170);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:8px;font-weight:400;text-anchor:start;dominant-baseline:auto">Via</text>
+    
+    <rect x="305" y="7" width="12" height="12" fill="url(#metal2)" stroke="#ffd700" stroke-width="2" style="stroke:rgb(255, 215, 0);color:rgb(26, 26, 26);stroke-width:2px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text x="321" y="16" fill="#aaa" font-family="monospace" font-size="8" style="fill:rgb(170, 170, 170);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:8px;font-weight:400;text-anchor:start;dominant-baseline:auto">Cap ON</text>
+    
+    <rect x="380" y="7" width="12" height="12" fill="url(#metal2)" stroke="#8a6420" stroke-width="0.5" style="stroke:rgb(138, 100, 32);color:rgb(26, 26, 26);stroke-width:0.5px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:ui-sans-serif, system-ui, -apple-system, &quot;Segoe UI&quot;, Roboto, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+    <text x="396" y="16" fill="#aaa" font-family="monospace" font-size="8" style="fill:rgb(170, 170, 170);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:8px;font-weight:400;text-anchor:start;dominant-baseline:auto">Cap OFF</text>
+    
+    <text x="460" y="16" fill="#666" font-family="monospace" font-size="8" style="fill:rgb(102, 102, 102);stroke:none;color:rgb(26, 26, 26);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:monospace;font-size:8px;font-weight:400;text-anchor:start;dominant-baseline:auto">3 turns</text>
+  </g>
+</svg>

@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 940" width="800" height="940" font-family="Menlo, Consolas, monospace">
+  <rect width="800" height="940" fill="#ffffff"/>
+  <text x="400" y="22" text-anchor="middle" font-size="14" font-weight="bold">4-bit thermometer-coded 3-turn octagonal LC DCO: chip floorplan (schematic, not to scale)</text>
+
+  <!-- Die outline -->
+  <rect x="40" y="40" width="720" height="820" fill="#fafafa" stroke="#333" stroke-width="2"/>
+
+  <!-- Pads -->
+  <g fill="#bfbfbf" stroke="#333" stroke-width="1">
+    <rect x="42" y="110" width="12" height="12"/>
+    <rect x="42" y="140" width="12" height="12"/>
+    <rect x="42" y="170" width="12" height="12"/>
+    <rect x="42" y="200" width="12" height="12"/>
+    <rect x="42" y="434" width="12" height="12"/>
+    <rect x="748" y="354" width="12" height="12"/>
+    <rect x="396" y="46" width="12" height="12"/>
+    <rect x="394" y="848" width="12" height="12"/>
+  </g>
+  <g font-size="9" text-anchor="middle">
+    <text x="48" y="106">B0</text>
+    <text x="48" y="136">B1</text>
+    <text x="48" y="166">B2</text>
+    <text x="48" y="196">B3</text>
+    <text x="48" y="428">CKN</text>
+    <text x="742" y="350">CKP</text>
+  </g>
+  <text x="414" y="56" font-size="9">VDD</text>
+  <text x="414" y="857" font-size="9">GND</text>
+
+  <!-- 4-bit to 15-bit thermometer decoder -->
+  <rect x="80" y="90" width="80" height="160" fill="#dae3f3" stroke="#2f5597" stroke-width="1.5"/>
+  <g font-size="9" text-anchor="middle" fill="#1f3864">
+    <text x="120" y="118">4-bit to</text>
+    <text x="120" y="132">15-bit</text>
+    <text x="120" y="146">thermometer</text>
+    <text x="120" y="160">decoder</text>
+    <text x="120" y="240">therm[14:0]</text>
+  </g>
+  <g stroke="#2f5597" stroke-width="1.2">
+    <line x1="54" y1="116" x2="80" y2="116"/>
+    <line x1="54" y1="146" x2="80" y2="146"/>
+    <line x1="54" y1="176" x2="80" y2="176"/>
+    <line x1="54" y1="206" x2="80" y2="206"/>
+  </g>
+  <!-- Thermometer bus to drivers -->
+  <polyline points="92,250 92,740 102,740" fill="none" stroke="#2f5597" stroke-width="3"/>
+
+  <!-- 3-turn octagonal spiral inductor (turns shown as concentric octagons) -->
+  <polygon points="621.7,308.2 491.8,178.3 308.2,178.3 178.3,308.2 178.3,491.8 308.2,621.7 491.8,621.7 621.7,491.8"
+           fill="none" stroke="#1f4e79" stroke-width="12" stroke-linejoin="miter"/>
+  <polygon points="584.8,323.5 476.5,215.2 323.5,215.2 215.2,323.5 215.2,476.5 323.5,584.8 476.5,584.8 584.8,476.5"
+           fill="none" stroke="#2e75b6" stroke-width="10" stroke-linejoin="miter"/>
+  <polygon points="547.8,338.8 461.2,252.2 338.8,252.2 252.2,338.8 252.2,461.2 338.8,547.8 461.2,547.8 547.8,461.2"
+           fill="none" stroke="#9dc3e6" stroke-width="8" stroke-linejoin="miter"/>
+  <!-- Turn-to-turn connectors -->
+  <g stroke="#1f4e79" stroke-width="6">
+    <line x1="308.2" y1="178.3" x2="323.5" y2="215.2"/>
+    <line x1="323.5" y1="215.2" x2="338.8" y2="252.2"/>
+  </g>
+  <!-- Center tap -->
+  <circle cx="402" cy="178.3" r="4" fill="#1f4e79"/>
+  <text x="412" y="172" font-size="9" fill="#1f4e79">CT</text>
+
+  <!-- Differential output wires -->
+  <line x1="621.7" y1="360" x2="748" y2="360" stroke="#1f4e79" stroke-width="2"/>
+  <line x1="178.3" y1="440" x2="54" y2="440" stroke="#1f4e79" stroke-width="2"/>
+
+  <!-- Supply rail -->
+  <g stroke="#c00000" stroke-width="2" fill="none">
+    <polyline points="402,58 402,75"/>
+    <line x1="180" y1="75" x2="620" y2="75"/>
+    <line x1="402" y1="75" x2="402" y2="178.3"/>
+  </g>
+
+  <!-- Cross-coupled -gm core inside inner ring -->
+  <g fill="#fce4d6" stroke="#833c0b" stroke-width="1.5">
+    <rect x="350" y="330" width="36" height="80"/>
+    <rect x="414" y="330" width="36" height="80"/>
+  </g>
+  <g font-size="10" text-anchor="middle" fill="#833c0b">
+    <text x="368" y="374">M1</text>
+    <text x="432" y="374">M2</text>
+  </g>
+  <text x="320" y="374" font-size="9" text-anchor="end" fill="#833c0b">-gm core</text>
+  <g stroke="#833c0b" stroke-width="1.5">
+    <line x1="368" y1="330" x2="368" y2="300"/>
+    <line x1="432" y1="330" x2="432" y2="300"/>
+    <line x1="368" y1="300" x2="432" y2="300"/>
+    <line x1="402" y1="300" x2="402" y2="330"/>
+    <line x1="368" y1="410" x2="432" y2="410"/>
+    <line x1="400" y1="410" x2="400" y2="500"/>
+  </g>
+
+  <!-- Tail current source -->
+  <rect x="370" y="500" width="60" height="26" fill="#ededed" stroke="#7f7f7f" stroke-width="1.5"/>
+  <text x="400" y="517" font-size="10" text-anchor="middle">Itail</text>
+
+  <!-- Thermometer-coded cap bank: 15 unit cells (2^4 - 1) -->
+  <line x1="400" y1="621.7" x2="400" y2="645" stroke="#c55a11" stroke-width="2"/>
+  <line x1="120" y1="645" x2="680" y2="645" stroke="#c55a11" stroke-width="2"/>
+  <g fill="#f4b183" stroke="#c55a11" stroke-width="1">
+    <rect x="102" y="668" width="36" height="44"/>
+    <rect x="142" y="668" width="36" height="44"/>
+    <rect x="182" y="668" width="36" height="44"/>
+    <rect x="222" y="668" width="36" height="44"/>
+    <rect x="262" y="668" width="36" height="44"/>
+    <rect x="302" y="668" width="36" height="44"/>
+    <rect x="342" y="668" width="36" height="44"/>
+    <rect x="382" y="668" width="36" height="44"/>
+    <rect x="422" y="668" width="36" height="44"/>
+    <rect x="462" y="668" width="36" height="44"/>
+    <rect x="502" y="668" width="36" height="44"/>
+    <rect x="542" y="668" width="36" height="44"/>
+    <rect x="582" y="668" width="36" height="44"/>
+    <rect x="622" y="668" width="36" height="44"/>
+    <rect x="662" y="668" width="36" height="44"/>
+  </g>
+  <g stroke="#c55a11" stroke-width="1">
+    <line x1="120" y1="645" x2="120" y2="668"/>
+    <line x1="160" y1="645" x2="160" y2="668"/>
+    <line x1="200" y1="645" x2="200" y2="668"/>
+    <line x1="240" y1="645" x2="240" y2="668"/>
+    <line x1="280" y1="645" x2="280" y2="668"/>
+    <line x1="320" y1="645" x2="320" y2="668"/>
+    <line x1="360" y1="645" x2="360" y2="668"/>
+    <line x1="400" y1="645" x2="400" y2="668"/>
+    <line x1="440" y1="645" x2="440" y2="668"/>
+    <line x1="480" y1="645" x2="480" y2="668"/>
+    <line x1="520" y1="645" x2="520" y2="668"/>
+    <line x1="560" y1="645" x2="560" y2="668"/>
+    <line x1="600" y1="645" x2="600" y2="668"/>
+    <line x1="640" y1="645" x2="640" y2="668"/>
+    <line x1="680" y1="645" x2="680" y2="668"/>
+  </g>
+  <g font-size="7" text-anchor="middle" fill="#843c0c">
+    <text x="120" y="694">T1</text>
+    <text x="160" y="694">T2</text>
+    <text x="200" y="694">T3</text>
+    <text x="240" y="694">T4</text>
+    <text x="280" y="694">T5</text>
+    <text x="320" y="694">T6</text>
+    <text x="360" y="694">T7</text>
+    <text x="400" y="694">T8</text>
+    <text x="440" y="694">T9</text>
+    <text x="480" y="694">T10</text>
+    <text x="520" y="694">T11</text>
+    <text x="560" y="694">T12</text>
+    <text x="600" y="694">T13</text>
+    <text x="640" y="694">T14</text>
+    <text x="680" y="694">T15</text>
+  </g>
+  <text x="400" y="662" font-size="9" text-anchor="middle" fill="#843c0c" dy="-2">cap bank: 15 thermometer-coded unit cells</text>
+
+  <!-- Cell drivers -->
+  <g fill="#c5e0b4" stroke="#548235" stroke-width="1">
+    <rect x="102" y="730" width="36" height="20"/>
+    <rect x="142" y="730" width="36" height="20"/>
+    <rect x="182" y="730" width="36" height="20"/>
+    <rect x="222" y="730" width="36" height="20"/>
+    <rect x="262" y="730" width="36" height="20"/>
+    <rect x="302" y="730" width="36" height="20"/>
+    <rect x="342" y="730" width="36" height="20"/>
+    <rect x="382" y="730" width="36" height="20"/>
+    <rect x="422" y="730" width="36" height="20"/>
+    <rect x="462" y="730" width="36" height="20"/>
+    <rect x="502" y="730" width="36" height="20"/>
+    <rect x="542" y="730" width="36" height="20"/>
+    <rect x="582" y="730" width="36" height="20"/>
+    <rect x="622" y="730" width="36" height="20"/>
+    <rect x="662" y="730" width="36" height="20"/>
+  </g>
+  <g stroke="#548235" stroke-width="1">
+    <line x1="120" y1="712" x2="120" y2="730"/>
+    <line x1="160" y1="712" x2="160" y2="730"/>
+    <line x1="200" y1="712" x2="200" y2="730"/>
+    <line x1="240" y1="712" x2="240" y2="730"/>
+    <line x1="280" y1="712" x2="280" y2="730"/>
+    <line x1="320" y1="712" x2="320" y2="730"/>
+    <line x1="360" y1="712" x2="360" y2="730"/>
+    <line x1="400" y1="712" x2="400" y2="730"/>
+    <line x1="440" y1="712" x2="440" y2="730"/>
+    <line x1="480" y1="712" x2="480" y2="730"/>
+    <line x1="520" y1="712" x2="520" y2="730"/>
+    <line x1="560" y1="712" x2="560" y2="730"/>
+    <line x1="600" y1="712" x2="600" y2="730"/>
+    <line x1="640" y1="712" x2="640" y2="730"/>
+    <line x1="680" y1="712" x2="680" y2="730"/>
+  </g>
+  <g font-size="7" text-anchor="middle" fill="#375623">
+    <text x="120" y="743">D1</text>
+    <text x="160" y="743">D2</text>
+    <text x="200" y="743">D3</text>
+    <text x="240" y="743">D4</text>
+    <text x="280" y="743">D5</text>
+    <text x="320" y="743">D6</text>
+    <text x="360" y="743">D7</text>
+    <text x="400" y="743">D8</text>
+    <text x="440" y="743">D9</text>
+    <text x="480" y="743">D10</text>
+    <text x="520" y="743">D11</text>
+    <text x="560" y="743">D12</text>
+    <text x="600" y="743">D13</text>
+    <text x="640" y="743">D14</text>
+    <text x="680" y="743">D15</text>
+  </g>
+
+  <!-- Bias block and ground rail -->
+  <rect x="300" y="780" width="200" height="40" fill="#ededed" stroke="#7f7f7f" stroke-width="1.5"/>
+  <text x="400" y="804" font-size="10" text-anchor="middle">Bias / tail mirror (VBIAS)</text>
+  <line x1="400" y1="820" x2="400" y2="830" stroke="#333" stroke-width="2"/>
+  <line x1="120" y1="830" x2="680" y2="830" stroke="#333" stroke-width="2"/>
+  <line x1="400" y1="830" x2="400" y2="848" stroke="#333" stroke-width="2"/>
+
+  <!-- Legend -->
+  <g font-size="10">
+    <rect x="40" y="895" width="12" height="12" fill="#1f4e79"/>
+    <text x="58" y="906">3-turn octagonal spiral L</text>
+    <rect x="260" y="895" width="12" height="12" fill="#f4b183" stroke="#c55a11"/>
+    <text x="278" y="906">15 thermometer cap cells</text>
+    <rect x="480" y="895" width="12" height="12" fill="#c5e0b4" stroke="#548235"/>
+    <text x="498" y="906">cell drivers</text>
+    <rect x="40" y="917" width="12" height="12" fill="#bfbfbf" stroke="#333"/>
+    <text x="58" y="928">I/O and supply pads</text>
+    <rect x="260" y="917" width="12" height="12" fill="#dae3f3" stroke="#2f5597"/>
+    <text x="278" y="928">4-to-15 thermometer decoder</text>
+  </g>
+</svg>

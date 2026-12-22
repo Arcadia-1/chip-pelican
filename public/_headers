@@ -1,0 +1,16 @@
+/svgs/*
+  Cache-Control: public, max-age=31536000, immutable
+  X-Content-Type-Options: nosniff
+
+/models.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+
+/og-card.png
+  Cache-Control: public, max-age=86400
+
+/og-card-v2.png
+  Cache-Control: public, max-age=86400
+
+/*
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin

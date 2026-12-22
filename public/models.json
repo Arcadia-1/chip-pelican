@@ -1,0 +1,435 @@
+[
+  {
+    "id": "gpt-6-3-astra",
+    "name": "GPT-6.3 Astra",
+    "provider": "OpenAI",
+    "tier": "A",
+    "kb": 209,
+    "w": 1600,
+    "h": 1920,
+    "bg": "#0b1926",
+    "tags": [
+      "6x6 Via Matrices",
+      "On-Chip Decap",
+      "13 Bond Pads",
+      "8-Sector PGS",
+      "Serpentine Loads"
+    ],
+    "note": "Die-photo look with dense via arrays at crossovers and taps, full-die decap fill, 13 bond pads with RF GSG and aligned D3-D0 inputs, and seal ring. Caveats: 15 caps sit in a single linear row without dummies or common-centroid order, and outer-wrapped tank buses add length, parasitic inductance, and loss."
+  },
+  {
+    "id": "gemini-4-carbon",
+    "name": "Gemini 4 Carbon",
+    "provider": "Google",
+    "tier": "A",
+    "kb": 240,
+    "w": 1780,
+    "h": 1560,
+    "bg": "#0c111b",
+    "tags": [
+      "20 Bond Pads",
+      "50Ω CPW GSG",
+      "V_OFF Clamp",
+      "2f0 Tail Filter",
+      "DNW Isolation"
+    ],
+    "note": "Deep RFIC GDSII detail: 20 pads with 50Ω CPW GSG outputs, 4 decap banks, 15+2 dummy differential MOM slices with V_OFF clamp switches, synced DFF thermometer decoder, deep N-well pockets, and 2f0 tail filter."
+  },
+  {
+    "id": "claude-opus-5-6",
+    "name": "Claude Opus 5.6",
+    "provider": "Anthropic",
+    "tier": "A",
+    "kb": 189,
+    "w": 1286,
+    "h": 1226,
+    "bg": "#0a0d13",
+    "tags": [
+      "106 Nets Self-Checked",
+      "444 Fingers",
+      "15+2 Sandwiched Caps",
+      "16-Code Sim Decoder",
+      "4 Zoom Insets"
+    ],
+    "note": "Illustrative 512×844 μm layout (not PDK/LVS-verified). Vertical 15+2 dummy MOM cap ladder sandwiched between parallel P/N spines, side-entry 4-to-15 decoder (model ran a 16-code script and 106-net geometric self-check), 444 oversized fingers, and 4 zoom insets. Caveats: all 15 control lines cross under the P rail only (asymmetric P/N environment) and T1-T15 are ordered linearly without gradient cancellation."
+  },
+  {
+    "id": "claude-sonnet-5-6",
+    "name": "Claude Sonnet 5.6",
+    "provider": "Anthropic",
+    "tier": "A",
+    "kb": 416,
+    "w": 1720,
+    "h": 1580,
+    "bg": "#06080c",
+    "tags": [
+      "4x4 Centro-Symmetric",
+      "Open Guard Ring",
+      "Radial PGS",
+      "15 Bond Pads",
+      "Split Tail + Buffers"
+    ],
+    "note": "Illustrative 400×500 μm layout (not DRC/LVS-verified): symmetric 3-turn M9/M8 octagonal inductor (M7 center tap, open guard ring, radial PGS), centro-symmetric 4×4 cap bank (15 active + 1 dummy), split tail + RF GSG buffers, 8 decap blocks, and 15 pads. Caveats: coordinate check shows 7 of 15 cap control contacts miss their transistor gates, and the decoder is drawn as a placeholder block with no gate-level routing."
+  },
+  {
+    "id": "kimi-k32-flash",
+    "name": "Kimi K3.2 Flash",
+    "provider": "China",
+    "tier": "B",
+    "kb": 384,
+    "w": 1920,
+    "h": 1440,
+    "bg": "#0a111c",
+    "tags": [
+      "3x5 Common-Centroid",
+      "26 Bond Pads",
+      "2-Stage RF Buffers",
+      "Schematic + Code Matrix",
+      "Asymmetric Coil Exits"
+    ],
+    "note": "Illustrative 1.36×1.27 mm die sheet (not PDK/DRC/EM-verified) with seal ring, 26 bond pads, mirrored 2-stage RF GSG buffers, 3 MOM decap banks, mathematically exact 3×5 common-centroid 15-unit cap bank (U01 centered) with dummy strip, std-cell 4-to-15 decoder, plus side schematic and 16-row truth matrix. Caveats: inductor uses asymmetric opposite-side exits (meander-compensated) with an oblique center bar and closed p+ guard ring; decoder tracks stop at the bank edge (cells share one row rail), and buffer sense lines float."
+  },
+  {
+    "id": "gemini-4-neon-extra",
+    "name": "Gemini 4 Neon Extra",
+    "provider": "Google",
+    "tier": "B",
+    "kb": 76,
+    "w": 1240,
+    "h": 936,
+    "bg": "#ffffff",
+    "tags": [
+      "2 px = 1 μm Scale",
+      "3x5 Common-Centroid",
+      "P+ Guard Bar",
+      "15 Individual Lines"
+    ],
+    "note": "ISSCC/JSSC paper style with calibrated 2 px = 1 μm ruler, true 3x5 common-centroid array (T0 centered + 6 flanking dummies), interleaved TANK_P/N comb bus, P+ analog-digital guard bar, and 8+7=15 std-cell decoder wires."
+  },
+  {
+    "id": "gemini-4-hydrogen-extra",
+    "name": "Gemini 4 Hydrogen Extra",
+    "provider": "Google",
+    "tier": "B",
+    "kb": 63,
+    "w": 1520,
+    "h": 1140,
+    "bg": "#090d14",
+    "tags": [
+      "8-Sector PGS",
+      "Slotted P+ Guard",
+      "4x4 Paired Array",
+      "2-Row Std-Cell Decoder"
+    ],
+    "note": "Clean dark GDSII layout with 8-sector slotted PGS, slotted P+ guard ring, AP center-tap overpass, center-outward 4x4 paired bank (15 active + 1 dummy), and two full transistor-level CMOS decoder rows."
+  },
+  {
+    "id": "claude-fable-5-2",
+    "name": "Claude Fable 5.2",
+    "provider": "Anthropic",
+    "tier": "B",
+    "kb": 35,
+    "w": 1000,
+    "h": 1400,
+    "bg": "#0b1220",
+    "tags": [
+      "Symmetric 3-Turn L",
+      "Full Pad Ring",
+      "15 Vertical Slices",
+      "Block Decoder"
+    ],
+    "note": "Clean Anthropic physical topology: symmetric 3-turn octagonal crossovers with top CT, full pad ring, and 15 vertical differential cells (D=1001 highlighted), though decoder stays block-level."
+  },
+  {
+    "id": "gpt-6-2-astra",
+    "name": "GPT-6.2 Astra",
+    "provider": "OpenAI",
+    "tier": "B",
+    "kb": 86,
+    "w": 1440,
+    "h": 1120,
+    "bg": "#f7f5f0",
+    "tags": [
+      "Editorial Print Style",
+      "Symmetric 3-Turn L",
+      "15 Unit Caps",
+      "Std-Cell Decoder"
+    ],
+    "note": "Crisp light-mode architectural layout with symmetric 3-turn octagonal crossovers, fill keep-out, matched cross-coupled NMOS pair, exact 15 switched-cap units (T1-T15), and clean transistor-level 4-to-15 decoder."
+  },
+  {
+    "id": "gpt-6-2-sol",
+    "name": "GPT-6.2 Sol",
+    "provider": "OpenAI",
+    "tier": "C",
+    "kb": 35,
+    "w": 1480,
+    "h": 1112,
+    "bg": "#0e1922",
+    "tags": [
+      "15 Unit Cells",
+      "Complementary Core",
+      "Conceptual Layout"
+    ],
+    "note": "Clean conceptual layout with 15 MIM switched-cap cells and complementary cross-coupled core, but uses an asymmetric spiral coil and omits physical pad ring, guard rings, and std-cell decoder."
+  },
+  {
+    "id": "minimax-m4",
+    "name": "MiniMax M4",
+    "provider": "China",
+    "tier": "C",
+    "kb": 100,
+    "w": 2080,
+    "h": 1700,
+    "bg": "#0a0e14",
+    "tags": [
+      "3x5 Common-Centroid",
+      "Full Pad Ring",
+      "Std-Cell Decoder",
+      "Asymmetric Spiral"
+    ],
+    "note": "Impressive 3x5 common-centroid capacitor matrix, giant transistor-level 4-to-15 decoder with 15 routed tracks, and full pad ring; held back by an asymmetric single-ended spiral inductor instead of a symmetric differential coil."
+  },
+  {
+    "id": "qwen-4-max",
+    "name": "Qwen 4 Max",
+    "provider": "China",
+    "tier": "C",
+    "kb": 99,
+    "w": 1240,
+    "h": 1700,
+    "bg": "#12161f",
+    "tags": [
+      "15+2 Dummy Ends",
+      "Live D=0101",
+      "P+ Guard Ring",
+      "Single-Ended Spiral"
+    ],
+    "note": "Vertical GDSII floorplan with 15 differential MOM cells flanked by edge dummies, live D=0101 highlight, 45° X cross-coupled core, fine varactors, and P+ guard ring; inductor uses a single-ended spiral and decoder is block-level."
+  },
+  {
+    "id": "gpt-6-1-terra",
+    "name": "GPT-6.1 Terra",
+    "provider": "OpenAI",
+    "tier": "C",
+    "kb": 70,
+    "w": 1920,
+    "h": 1340,
+    "bg": "#0b121c",
+    "tags": [
+      "15 Unit Grid",
+      "Editorial Diagram",
+      "Conceptual"
+    ],
+    "note": "Polished visual presentation with 15 switched-cap blocks and 4-to-15 decoder diagram, remaining mostly conceptual without physical multi-finger transistors, guard rings, or via stacks."
+  },
+  {
+    "id": "claude-opus-5-5",
+    "name": "Claude Opus 5.5",
+    "provider": "Anthropic",
+    "tier": "D",
+    "kb": 82,
+    "w": 1370,
+    "h": 1110,
+    "bg": "#151920",
+    "tags": [
+      "4-Cap Bug",
+      "Nice GDSII Style",
+      "Symmetric 3-Turn L"
+    ],
+    "note": "Classic conceptual trap beneath crisp graphics: nails the symmetric 3-turn inductor and dark GDSII look, but misinterprets 4-bit thermometer as only 4 unary caps (T0-T3, 5 states) instead of 2⁴ - 1 = 15."
+  },
+  {
+    "id": "deepseek-v41f-1214",
+    "name": "DeepSeek V4.1F",
+    "provider": "China",
+    "tier": "D",
+    "kb": 103,
+    "w": 1720,
+    "h": 1160,
+    "bg": "#071120",
+    "tags": [
+      "15 MOM Slices",
+      "Pad Ring",
+      "VTUNE Varactors",
+      "Broken Top Coil"
+    ],
+    "note": "Clean 15-slice switched-cap array, 4-to-15 decoder, varactors, and pad ring; penalized for a broken top opening in the inductor and placing a VDD_CT decap block inside the inductor bore."
+  },
+  {
+    "id": "claude-fable-5-1",
+    "name": "Claude Fable 5.1",
+    "provider": "Anthropic",
+    "tier": "D",
+    "kb": 55,
+    "w": 1100,
+    "h": 1400,
+    "bg": "#ffffff",
+    "tags": [
+      "Light GDSII",
+      "Symmetric 3-Turn L",
+      "15 Horizontal Slices",
+      "Block Decoder"
+    ],
+    "note": "Clean light-background layout with proper 3-turn symmetric octagonal inductor crossovers, 15 horizontal MOM+switch slices, and multi-finger core, paired with a block-level 4-to-15 decoder."
+  },
+  {
+    "id": "claude-opus-4-7",
+    "name": "Claude Opus 4.7",
+    "provider": "Anthropic",
+    "tier": "D",
+    "kb": 82,
+    "w": 910,
+    "h": 910,
+    "bg": "#0a0a0f",
+    "tags": [
+      "Pad Ring",
+      "Split 15-Cap Blocks",
+      "Text Overlaps"
+    ],
+    "note": "Attempts a full die floorplan with pad ring and split 15-unit cap arrays flanking the core, but has irregular inductor bridges, abstract block capacitors/decoder, and several label collisions."
+  },
+  {
+    "id": "claude-sonnet-5-5",
+    "name": "Claude Sonnet 5.5",
+    "provider": "Anthropic",
+    "tier": "D",
+    "kb": 18,
+    "w": 900,
+    "h": 1000,
+    "bg": "#191e27",
+    "tags": [
+      "15 Block Cells",
+      "Single-Ended Spiral",
+      "Box Decoder"
+    ],
+    "note": "Correctly lists 15 thermometer cells (T0-T14) in a 3x5 grid with a 4-to-15 decoder box, but uses an asymmetric spiral inductor and schematic-box blocks throughout."
+  },
+  {
+    "id": "glm-5-4",
+    "name": "GLM 5.4",
+    "provider": "China",
+    "tier": "F",
+    "kb": 36,
+    "w": 1600,
+    "h": 1200,
+    "bg": "#0b1220",
+    "tags": [
+      "Active Core Inside L",
+      "16 Split Caps"
+    ],
+    "note": "Places the active cross-coupled NMOS pair directly inside the magnetic core of the 3-turn spiral inductor, causing severe eddy-current and Q-factor degradation."
+  },
+  {
+    "id": "claude-fable-5",
+    "name": "Claude Fable 5",
+    "provider": "Anthropic",
+    "tier": "F",
+    "kb": 14,
+    "w": 810,
+    "h": 775,
+    "bg": "#0b0e14",
+    "tags": [
+      "Minimal Macro",
+      "15 Small Slices",
+      "Asymmetric Coil"
+    ],
+    "note": "Very sparse 14 KB macro diagram with asymmetric coil exit, minimal core geometry, and simplified decoder strip."
+  },
+  {
+    "id": "kimi-k31-pro",
+    "name": "Kimi K3.1 Pro",
+    "provider": "China",
+    "tier": "F",
+    "kb": 19,
+    "w": 1600,
+    "h": 1200,
+    "bg": "#091321",
+    "tags": [
+      "4-Cap Bug",
+      "Schematic Style",
+      "No Decoder"
+    ],
+    "note": "Misreads 4-bit thermometer as 4 unary cells (T0-T3), draws schematic switches instead of physical layout, and omits the 4-to-15 decoder."
+  },
+  {
+    "id": "claude-opus-4-8",
+    "name": "Claude Opus 4.8",
+    "provider": "Anthropic",
+    "tier": "F",
+    "kb": 16,
+    "w": 680,
+    "h": 680,
+    "bg": "#0e1d2d",
+    "tags": [
+      "Cluttered Labels",
+      "Broken Symmetry",
+      "Tiny Cap Strip"
+    ],
+    "note": "Small 16 KB sketch with overlapping labels over the inductor, cramped 15-box strip squeezed off to one side, and broken differential symmetry."
+  },
+  {
+    "id": "gemini-3.5-flash-lite",
+    "name": "Gemini 3.5 Flash-Lite",
+    "provider": "Google",
+    "tier": "F",
+    "kb": 9,
+    "w": 1200,
+    "h": 900,
+    "bg": "#0d1117",
+    "tags": [
+      "Binary Weight Bug",
+      "Closed Rings",
+      "Empty Boxes"
+    ],
+    "note": "Baseline contrast: draws 3 disconnected concentric octagons, labels a Thermometer-Coded bank yet draws 8x/4x/2x/1x binary weights on 4 control bits, and leaves core and decoder as blank boxes."
+  },
+  {
+    "id": "claude-opus-4-5",
+    "name": "Claude Opus 4.5",
+    "provider": "Anthropic",
+    "tier": "F",
+    "kb": 32,
+    "w": 610,
+    "h": 660,
+    "bg": "#1a1a2e",
+    "tags": [
+      "Closed Rings",
+      "No Crossovers",
+      "No Decoder"
+    ],
+    "note": "Draws disconnected concentric octagons without spiral crossovers, places 15 small indicator squares at the top, and omits the 4-to-15 decoder."
+  },
+  {
+    "id": "claude-haiku-5-5",
+    "name": "Claude Haiku 5.5",
+    "provider": "Anthropic",
+    "tier": "F",
+    "kb": 10,
+    "w": 800,
+    "h": 940,
+    "bg": "#ffffff",
+    "tags": [
+      "Active Core Inside L",
+      "Closed Rings",
+      "Schematic Boxes"
+    ],
+    "note": "Puts the -gm core and tail source inside the hollow inductor center, draws disconnected concentric octagons, and uses flat text boxes."
+  },
+  {
+    "id": "doubao-2-2-turbo",
+    "name": "Doubao 2.2 Turbo",
+    "provider": "China",
+    "tier": "F",
+    "kb": 21,
+    "w": 1600,
+    "h": 1200,
+    "bg": "#0f1725",
+    "tags": [
+      "Schematic Symbols",
+      "Empty Boxes",
+      "Asymmetric Spiral"
+    ],
+    "note": "Draws schematic capacitor symbols inside empty layout boxes rather than physical layout geometry, with an asymmetric spiral and blank decoder rectangle."
+  }
+]

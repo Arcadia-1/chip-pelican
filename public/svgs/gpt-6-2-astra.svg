@@ -1,0 +1,1094 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1120" viewBox="0 0 1440 1120" role="img" aria-labelledby="figure-title figure-description" lang="en">
+  <title id="figure-title">4-bit thermometer-coded LC DCO chip layout</title>
+  <desc id="figure-description">Top view of a process-independent differential LC oscillator layout. A three-turn octagonal winding runs between RF+ and RF−. Its electrical midpoint is tapped to VDD. Two insulated crossovers use lower metal. A grounded-source cross-coupled NMOS pair sustains oscillation. A 4-to-15 binary-to-thermometer decoder drives fifteen equal differential switched-capacitor cells. A circuit inset, example control words and a layer key accompany the layout.</desc>
+  <defs>
+    <style>.sans{font-family:Inter,"Helvetica Neue",Helvetica,Arial,sans-serif}.mono{font-family:"IBM Plex Mono",Menlo,Consolas,monospace}text{font-variant-ligatures:none}</style>
+    <linearGradient id="substrate" x1="48" y1="142" x2="948" y2="1072" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#182831" />
+      <stop offset="0.55" stop-color="#14212A" />
+      <stop offset="1" stop-color="#101B22" />
+    </linearGradient>
+    <linearGradient id="rf-alloy" x1="306" y1="200" x2="699" y2="672" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F1CF96" />
+      <stop offset="0.37" stop-color="#E8B87A" />
+      <stop offset="0.68" stop-color="#D5A168" />
+      <stop offset="1" stop-color="#C58E5B" />
+    </linearGradient>
+    <linearGradient id="mim-alloy" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#77BEAB" />
+      <stop offset="0.52" stop-color="#5FA899" />
+      <stop offset="1" stop-color="#47877E" />
+    </linearGradient>
+    <pattern id="layout-grid" patternUnits="userSpaceOnUse" width="16" height="16">
+      <circle cx="0.8" cy="0.8" r="0.65" fill="#70919A" opacity=".31" />
+    </pattern>
+    <pattern id="fill-tiles" patternUnits="userSpaceOnUse" width="20" height="20">
+      <rect x="1" y="1" width="6" height="5" fill="#789197" opacity=".21" />
+      <rect x="11" y="11" width="6" height="5" fill="#789197" opacity=".21" />
+    </pattern>
+    <pattern id="plate-etch" patternUnits="userSpaceOnUse" width="4" height="4">
+      <path d="M -1 3 L 3 -1 M 0 6 L 6 0 M 3 7 L 7 3" fill="none" stroke="#C0E2D4" stroke-width="0.55" opacity=".45" />
+    </pattern>
+    <pattern id="guard-contacts" patternUnits="userSpaceOnUse" width="8" height="8">
+      <rect x="2" y="2" width="2" height="2" fill="#A7BCAA" />
+    </pattern>
+    <g id="rf-vias">
+      <rect x="-5.6" y="-5.6" width="11.2" height="11.2" fill="#73604C" stroke="#D7B784" stroke-width="0.65" />
+      <rect x="-4.55" y="-4.55" width="1.9" height="1.9" fill="#F4DBB2" />
+      <rect x="-4.55" y="-0.95" width="1.9" height="1.9" fill="#F4DBB2" />
+      <rect x="-4.55" y="2.65" width="1.9" height="1.9" fill="#F4DBB2" />
+      <rect x="-0.95" y="-4.55" width="1.9" height="1.9" fill="#F4DBB2" />
+      <rect x="-0.95" y="-0.95" width="1.9" height="1.9" fill="#F4DBB2" />
+      <rect x="-0.95" y="2.65" width="1.9" height="1.9" fill="#F4DBB2" />
+      <rect x="2.65" y="-4.55" width="1.9" height="1.9" fill="#F4DBB2" />
+      <rect x="2.65" y="-0.95" width="1.9" height="1.9" fill="#F4DBB2" />
+      <rect x="2.65" y="2.65" width="1.9" height="1.9" fill="#F4DBB2" />
+    </g>
+    <g id="local-vias">
+      <rect x="-2.85" y="-2.85" width="5.7" height="5.7" fill="#485B62" stroke="#889C99" stroke-width="0.65" />
+      <rect x="-1.8" y="-1.8" width="1.3" height="1.3" fill="#DAE2D6" />
+      <rect x="-1.8" y="0.5" width="1.3" height="1.3" fill="#DAE2D6" />
+      <rect x="0.5" y="-1.8" width="1.3" height="1.3" fill="#DAE2D6" />
+      <rect x="0.5" y="0.5" width="1.3" height="1.3" fill="#DAE2D6" />
+    </g>
+    <g id="pin-vias">
+      <rect x="-8.5" y="-5.2" width="17" height="10.4" fill="#52666B" stroke="#839794" stroke-width="0.65" />
+      <rect x="-7.45" y="-4.15" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="-7.45" y="-0.85" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="-7.45" y="2.45" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="-4.15" y="-4.15" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="-4.15" y="-0.85" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="-4.15" y="2.45" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="-0.85" y="-4.15" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="-0.85" y="-0.85" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="-0.85" y="2.45" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="2.45" y="-4.15" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="2.45" y="-0.85" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="2.45" y="2.45" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="5.75" y="-4.15" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="5.75" y="-0.85" width="1.7" height="1.7" fill="#D4DCD2" />
+      <rect x="5.75" y="2.45" width="1.7" height="1.7" fill="#D4DCD2" />
+    </g>
+    <path id="winding-a" d="M 407 697 L 452 697 L 474 675 L 474 666 L 404.317 666 L 269 530.683 L 269 339.317 L 404.317 204 L 474 204" />
+    <path id="winding-b" d="M 526 231 L 584.5 231 L 704 350.5 L 704 519.5 L 584.5 639 L 526 639 L 513.5 639 L 486.5 612 L 474 612 L 426.684 612 L 323 508.316 L 323 361.684 L 426.684 258 L 474 258 L 526 258 L 573.316 258 L 677 361.684 L 677 508.316 L 573.316 612 L 526 612" />
+    <path id="winding-c" d="M 474 639 L 415.5 639 L 296 519.5 L 296 350.5 L 415.5 231 L 474 231 L 486.5 231 L 513.5 204 L 526 204 L 595.683 204 L 731 339.317 L 731 530.683 L 595.683 666 L 526 666 L 526 675 L 548 697 L 593 697" />
+    <path id="north-underpass" d="M 474 204 L 486.5 204 L 513.5 231 L 526 231" />
+    <path id="south-underpass" d="M 526 612 L 513.5 612 L 486.5 639 L 474 639" />
+    <g id="switched-unit">
+      <desc>Two matched MIM capacitors. The upper plate of each connects to its RF bus. The lower plates connect to opposite ends of a MOS switch driven by this cell’s select line.</desc>
+      <rect x="-20.2" y="0" width="18.4" height="31.5" fill="#2C6865" stroke="#87BBAC" stroke-width="0.8" />
+      <rect x="-18.25" y="2.1" width="14.5" height="25.4" fill="url(#mim-alloy)" stroke="#ABD9C6" stroke-width="0.65" />
+      <rect x="-18.1" y="2.3" width="14.2" height="25" fill="url(#plate-etch)" />
+      <rect x="-14.25" y="-2.4" width="6.5" height="9.5" fill="#6A9B90" stroke="#A4CAAD" stroke-width="0.65" />
+      <use href="#local-vias" x="-11" y="2.6" xlink:href="#local-vias" />
+      <rect x="-13.8" y="28.7" width="5.6" height="5.8" fill="#416B68" stroke="#79A894" stroke-width="0.55" />
+      <path d="M -11 32 V 42.5" fill="none" stroke="#8EAABB" stroke-width="2.6" />
+      <use href="#local-vias" x="-11" y="31.5" xlink:href="#local-vias" />
+      <rect x="1.8" y="0" width="18.4" height="31.5" fill="#2C6865" stroke="#87BBAC" stroke-width="0.8" />
+      <rect x="3.75" y="2.1" width="14.5" height="25.4" fill="url(#mim-alloy)" stroke="#ABD9C6" stroke-width="0.65" />
+      <rect x="3.9" y="2.3" width="14.2" height="25" fill="url(#plate-etch)" />
+      <rect x="7.75" y="-2.4" width="6.5" height="9.5" fill="#6A9B90" stroke="#A4CAAD" stroke-width="0.65" />
+      <use href="#local-vias" x="11" y="2.6" xlink:href="#local-vias" />
+      <rect x="8.2" y="28.7" width="5.6" height="5.8" fill="#416B68" stroke="#79A894" stroke-width="0.55" />
+      <path d="M 11 32 V 42.5" fill="none" stroke="#8EAABB" stroke-width="2.6" />
+      <use href="#local-vias" x="11" y="31.5" xlink:href="#local-vias" />
+      <rect x="-15" y="38" width="30" height="10" fill="#607F70" stroke="#8BB7A0" stroke-width="0.85" />
+      <rect x="-1.7" y="35.5" width="3.4" height="16" fill="#BC99BB" stroke="#D8BCD2" stroke-width="0.5" />
+      <use href="#local-vias" x="-11" y="42.7" xlink:href="#local-vias" />
+      <use href="#local-vias" x="11" y="42.7" xlink:href="#local-vias" />
+      <rect x="-2.3" y="49.2" width="4.6" height="4.4" fill="#8C7796" stroke="#D3B5D4" stroke-width="0.6" />
+    </g>
+    <g id="core-nmos">
+      <rect x="-30" y="727" width="60" height="20" fill="#476D60" stroke="#92BCA2" stroke-width="1" />
+      <rect x="-29" y="729" width="58" height="16" fill="#628F79" />
+      <rect x="-19.65" y="722" width="3.3" height="28" fill="#BC99BB" stroke="#DAC5D1" stroke-width="0.45" />
+      <rect x="-7.65" y="722" width="3.3" height="28" fill="#BC99BB" stroke="#DAC5D1" stroke-width="0.45" />
+      <rect x="4.35" y="722" width="3.3" height="28" fill="#BC99BB" stroke="#DAC5D1" stroke-width="0.45" />
+      <rect x="16.35" y="722" width="3.3" height="28" fill="#BC99BB" stroke="#DAC5D1" stroke-width="0.45" />
+      <path d="M -19.7 723 H 19.7" fill="none" stroke="#BC99BB" stroke-width="3" />
+      <path d="M -12 736 V 715.5" fill="none" stroke="#8EAABB" stroke-width="3.1" />
+      <use href="#local-vias" x="-12" y="735.3" xlink:href="#local-vias" />
+      <path d="M 12 736 V 715.5" fill="none" stroke="#8EAABB" stroke-width="3.1" />
+      <use href="#local-vias" x="12" y="735.3" xlink:href="#local-vias" />
+      <path d="M -13.5 715.5 H 13.5" fill="none" stroke="#8EAABB" stroke-width="3.1" />
+      <path d="M -24 740 V 757.5" fill="none" stroke="#8EAABB" stroke-width="3.1" />
+      <use href="#local-vias" x="-24" y="739.8" xlink:href="#local-vias" />
+      <path d="M 0 740 V 757.5" fill="none" stroke="#8EAABB" stroke-width="3.1" />
+      <use href="#local-vias" y="739.8" xlink:href="#local-vias" />
+      <path d="M 24 740 V 757.5" fill="none" stroke="#8EAABB" stroke-width="3.1" />
+      <use href="#local-vias" x="24" y="739.8" xlink:href="#local-vias" />
+    </g>
+    <mask id="fill-exclusion" maskUnits="userSpaceOnUse" x="75" y="183" width="850" height="494">
+      <rect x="75" y="183" width="850" height="494" fill="white" />
+      <path d="M 394.376 180 L 605.624 180 L 755 329.376 L 755 540.624 L 605.624 690 L 394.376 690 L 245 540.624 L 245 329.376 Z" fill="black" />
+      <rect x="390" y="183" width="190" height="20" fill="black" />
+      <rect x="77" y="395" width="152" height="45" fill="black" />
+      <rect x="740" y="279" width="171" height="48" fill="black" />
+    </mask>
+  </defs>
+  <rect x="0" y="0" width="1440" height="1120" fill="#F5F3EC" />
+  <g id="figure-heading">
+    <text x="48" y="79" class="sans" font-size="59" fill="#1B292B" font-weight="600" letter-spacing="-2.9">4-bit LC DCO</text>
+    <text x="50" y="114" class="sans" font-size="21" fill="#52625F" letter-spacing="-0.25">Three-turn octagonal tank with thermometer-coded tuning</text>
+    <text x="1392" y="72" class="mono" font-size="13" fill="#1B292B" text-anchor="end" font-weight="600" letter-spacing="1.6">CHIP LAYOUT</text>
+    <text x="1392" y="99" class="sans" font-size="16" fill="#52625F" text-anchor="end">Process-independent top view</text>
+    <path d="M 48 131 L 1392 131" fill="none" stroke="#BDC3BA" stroke-width="1" />
+  </g>
+  <g id="chip-layout">
+    <title>Physical layout, top view</title>
+    <rect x="48" y="150" width="904" height="922" fill="url(#substrate)" />
+    <rect x="61" y="163" width="878" height="896" fill="url(#layout-grid)" />
+    <rect x="58" y="160" width="884" height="902" fill="none" stroke="#35474E" stroke-width="1" />
+    <path d="M 61 177 V 163 h 14" fill="none" stroke="#9BAEAA" stroke-width="1.55" />
+    <path d="M 939 177 V 163 h -14" fill="none" stroke="#9BAEAA" stroke-width="1.55" />
+    <path d="M 61 1045 V 1059 h 14" fill="none" stroke="#9BAEAA" stroke-width="1.55" />
+    <path d="M 939 1045 V 1059 h -14" fill="none" stroke="#9BAEAA" stroke-width="1.55" />
+    <g id="dummy-metal-fill" mask="url(#fill-exclusion)">
+      <rect x="78" y="201" width="844" height="470" fill="url(#fill-tiles)" />
+    </g>
+    <path d="M 394.376 180 L 605.624 180 L 755 329.376 L 755 540.624 L 605.624 690 L 394.376 690 L 245 540.624 L 245 329.376 Z" fill="none" stroke="#617778" stroke-width="0.95" stroke-dasharray="3 6" opacity=".72" id="inductor-fill-keepout" />
+    <g id="rf-distribution">
+      <title>RF+ and RF− distribution straps</title>
+      <path d="M 110 697 H 444 M 117 697 V 781 L 131 795 H 849" fill="none" stroke="#473B32" stroke-width="7.7" stroke-linejoin="miter" />
+      <path d="M 110 697 H 444 M 117 697 V 781 L 131 795 H 849" fill="none" stroke="#C6A06E" stroke-width="5.5" id="rf-plus-strap" stroke-linejoin="miter" />
+      <path d="M 110 697 H 444 M 117 697 V 781 L 131 795 H 849" fill="none" stroke="#E4C390" stroke-width="1" opacity=".42" />
+      <path d="M 556 697 H 890 M 883 697 V 795 L 869 809 H 151" fill="none" stroke="#473B32" stroke-width="7.7" stroke-linejoin="miter" />
+      <path d="M 556 697 H 890 M 883 697 V 795 L 869 809 H 151" fill="none" stroke="#C6A06E" stroke-width="5.5" id="rf-minus-strap" stroke-linejoin="miter" />
+      <path d="M 556 697 H 890 M 883 697 V 795 L 869 809 H 151" fill="none" stroke="#E4C390" stroke-width="1" opacity=".42" />
+    </g>
+    <g id="unit-cell-rf-feeds">
+      <path d="M 139 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 161 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <use href="#local-vias" x="139" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="161" y="809" xlink:href="#local-vias" />
+      <path d="M 189 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 211 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 186 809 L 192 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="189" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="211" y="809" xlink:href="#local-vias" />
+      <path d="M 239 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 261 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 236 809 L 242 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="239" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="261" y="809" xlink:href="#local-vias" />
+      <path d="M 289 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 311 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 286 809 L 292 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="289" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="311" y="809" xlink:href="#local-vias" />
+      <path d="M 339 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 361 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 336 809 L 342 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="339" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="361" y="809" xlink:href="#local-vias" />
+      <path d="M 389 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 411 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 386 809 L 392 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="389" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="411" y="809" xlink:href="#local-vias" />
+      <path d="M 439 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 461 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 436 809 L 442 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="439" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="461" y="809" xlink:href="#local-vias" />
+      <path d="M 489 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 511 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 486 809 L 492 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="489" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="511" y="809" xlink:href="#local-vias" />
+      <path d="M 539 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 561 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 536 809 L 542 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="539" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="561" y="809" xlink:href="#local-vias" />
+      <path d="M 589 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 611 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 586 809 L 592 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="589" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="611" y="809" xlink:href="#local-vias" />
+      <path d="M 639 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 661 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 636 809 L 642 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="639" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="661" y="809" xlink:href="#local-vias" />
+      <path d="M 689 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 711 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 686 809 L 692 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="689" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="711" y="809" xlink:href="#local-vias" />
+      <path d="M 739 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 761 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 736 809 L 742 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="739" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="761" y="809" xlink:href="#local-vias" />
+      <path d="M 789 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 811 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 786 809 L 792 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="789" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="811" y="809" xlink:href="#local-vias" />
+      <path d="M 839 795 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 861 809 V 826" fill="none" stroke="#829EAB" stroke-width="2.4" />
+      <path d="M 836 809 L 842 809" fill="none" stroke="#C6A06E" stroke-width="5.5" />
+      <use href="#local-vias" x="839" y="795" xlink:href="#local-vias" />
+      <use href="#local-vias" x="861" y="809" xlink:href="#local-vias" />
+    </g>
+    <g id="three-turn-octagonal-inductor" data-turns="3">
+      <title>L1, center-tapped three-turn octagonal differential winding</title>
+      <g id="underpass-metal" stroke-linecap="square">
+        <path d="M 500 258 L 446 204 V 177" fill="none" stroke="#364A57" stroke-width="10.5" stroke-linejoin="round" />
+        <path d="M 500 258 L 446 204 V 177" fill="none" stroke="#87A3B2" stroke-width="7.8" id="vdd-center-tap" stroke-linejoin="round" />
+        <use href="#north-underpass" fill="none" stroke="#32434E" stroke-width="17.5" stroke-linejoin="miter" xlink:href="#north-underpass" />
+        <use href="#north-underpass" fill="none" stroke="#B2C6CB" stroke-width="13.8" stroke-linejoin="miter" xlink:href="#north-underpass" />
+        <use href="#north-underpass" fill="none" stroke="#7998AC" stroke-width="11.7" stroke-linejoin="miter" xlink:href="#north-underpass" />
+        <use href="#south-underpass" fill="none" stroke="#32434E" stroke-width="17.5" stroke-linejoin="miter" xlink:href="#south-underpass" />
+        <use href="#south-underpass" fill="none" stroke="#B2C6CB" stroke-width="13.8" stroke-linejoin="miter" xlink:href="#south-underpass" />
+        <use href="#south-underpass" fill="none" stroke="#7998AC" stroke-width="11.7" stroke-linejoin="miter" xlink:href="#south-underpass" />
+      </g>
+      <g id="thick-top-metal" fill="none" stroke-linejoin="miter" stroke-linecap="square">
+        <use href="#winding-a" stroke="#44392F" stroke-width="19.5" xlink:href="#winding-a" />
+        <use href="#winding-b" stroke="#44392F" stroke-width="19.5" xlink:href="#winding-b" />
+        <use href="#winding-c" stroke="#44392F" stroke-width="19.5" xlink:href="#winding-c" />
+        <use href="#winding-a" stroke="#EFD2A3" stroke-width="16.9" xlink:href="#winding-a" />
+        <use href="#winding-b" stroke="#EFD2A3" stroke-width="16.9" xlink:href="#winding-b" />
+        <use href="#winding-c" stroke="#EFD2A3" stroke-width="16.9" xlink:href="#winding-c" />
+        <use href="#winding-a" stroke="url(#rf-alloy)" stroke-width="14.7" xlink:href="#winding-a" />
+        <use href="#winding-b" stroke="url(#rf-alloy)" stroke-width="14.7" xlink:href="#winding-b" />
+        <use href="#winding-c" stroke="url(#rf-alloy)" stroke-width="14.7" xlink:href="#winding-c" />
+      </g>
+      <use href="#rf-vias" x="474" y="204" xlink:href="#rf-vias" />
+      <use href="#rf-vias" x="526" y="231" xlink:href="#rf-vias" />
+      <use href="#rf-vias" x="526" y="612" xlink:href="#rf-vias" />
+      <use href="#rf-vias" x="474" y="639" xlink:href="#rf-vias" />
+      <use href="#rf-vias" x="500" y="258" xlink:href="#rf-vias" />
+      <use href="#rf-vias" x="407" y="697" xlink:href="#rf-vias" />
+      <use href="#rf-vias" x="593" y="697" xlink:href="#rf-vias" />
+    </g>
+    <g id="rf-and-supply-pins">
+      <rect x="94" y="687" width="30" height="20" fill="#9D8059" stroke="#E5C594" stroke-width="1" />
+      <use href="#pin-vias" x="109" y="697" xlink:href="#pin-vias" />
+      <rect x="876" y="687" width="30" height="20" fill="#9D8059" stroke="#E5C594" stroke-width="1" />
+      <use href="#pin-vias" x="891" y="697" xlink:href="#pin-vias" />
+      <text x="109" y="680" class="mono" font-size="15" fill="#F1CEA0" text-anchor="middle" font-weight="600">RF+</text>
+      <text x="891" y="680" class="mono" font-size="15" fill="#F1CEA0" text-anchor="middle" font-weight="600">RF−</text>
+      <rect x="433" y="167.5" width="26" height="19" fill="#5C747F" stroke="#A9C0C8" stroke-width="1" />
+      <use href="#pin-vias" x="446" y="177" xlink:href="#pin-vias" />
+      <text x="425" y="182" class="mono" font-size="14" fill="#D8E2DD" text-anchor="end">VDD</text>
+    </g>
+    <g id="layout-annotations">
+      <text x="500" y="437" class="mono" font-size="36" fill="#C1CFCA" text-anchor="middle" font-weight="500" letter-spacing="-1.8">L1</text>
+      <text x="500" y="461" class="mono" font-size="12" fill="#9CB0AB" text-anchor="middle" letter-spacing="1.35">3 TURNS</text>
+      <text x="85" y="410" class="sans" font-size="16" fill="#DAE4E1" font-weight="500">Fill keep-out</text>
+      <path d="M 86 424 H 245" fill="none" stroke="#8C9E99" stroke-width="0.9" />
+      <circle cx="245" cy="424" r="2.4" fill="#A9B9B1" />
+      <text x="908" y="297" class="sans" font-size="16" fill="#DAE4E1" text-anchor="end" font-weight="500">Winding crossover</text>
+      <path d="M 908 311 H 766 L 675 220 H 527 L 515.5 231" fill="none" stroke="#93A29B" stroke-width="0.95" stroke-linejoin="round" />
+      <circle cx="515.5" cy="231" r="2.4" fill="#CDD4C4" />
+      <text x="156" y="740" class="sans" font-size="15.5" fill="#DAE4E1" font-weight="500">Cross-coupled NMOS pair</text>
+      <path d="M 344 736 H 396" fill="none" stroke="#91A29B" stroke-width="0.9" />
+      <circle cx="396" cy="736" r="2" fill="#A8BBB3" />
+    </g>
+    <g id="negative-gm-core">
+      <title>Cross-coupled NMOS pair with sources tied to VSS</title>
+      <rect x="397" y="707" width="206" height="59" fill="#192C2D" stroke="#58786C" stroke-width="1.2" />
+      <rect x="400.5" y="710.5" width="199" height="52" fill="none" stroke="#446253" stroke-width="2.5" />
+      <rect x="405" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="405" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="413" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="413" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="421" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="421" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="429" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="429" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="437" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="437" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="445" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="445" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="453" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="453" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="461" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="461" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="469" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="469" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="477" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="477" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="485" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="485" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="493" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="493" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="501" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="501" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="509" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="509" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="517" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="517" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="525" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="525" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="533" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="533" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="541" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="541" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="549" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="549" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="557" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="557" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="565" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="565" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="573" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="573" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="581" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="581" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="589" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="589" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="597" y="709.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="597" y="761.8" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="399.8" y="717" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="598.8" y="717" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="399.8" y="725" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="598.8" y="725" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="399.8" y="733" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="598.8" y="733" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="399.8" y="741" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="598.8" y="741" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="399.8" y="749" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="598.8" y="749" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="399.8" y="757" width="1.4" height="1.4" fill="#96AE96" />
+      <rect x="598.8" y="757" width="1.4" height="1.4" fill="#96AE96" />
+      <use href="#core-nmos" x="444" xlink:href="#core-nmos" />
+      <path d="M 444 697 V 715.5" fill="none" stroke="#8EAABB" stroke-width="3.6" />
+      <use href="#local-vias" x="444" y="697" xlink:href="#local-vias" />
+      <use href="#core-nmos" x="556" xlink:href="#core-nmos" />
+      <path d="M 556 697 V 715.5" fill="none" stroke="#8EAABB" stroke-width="3.6" />
+      <use href="#local-vias" x="556" y="697" xlink:href="#local-vias" />
+      <path d="M 444 705 H 491 L 509 723 H 538" fill="none" stroke="#96ADBB" stroke-width="2.8" />
+      <path d="M 556 705 H 509 L 491 723 H 462" fill="none" stroke="#192C2D" stroke-width="6.1" />
+      <path d="M 556 705 H 509 L 491 723 H 462" fill="none" stroke="#B6A0BC" stroke-width="2.8" />
+      <use href="#local-vias" x="444" y="705" xlink:href="#local-vias" />
+      <use href="#local-vias" x="556" y="705" xlink:href="#local-vias" />
+      <use href="#local-vias" x="462" y="723" xlink:href="#local-vias" />
+      <use href="#local-vias" x="538" y="723" xlink:href="#local-vias" />
+      <path d="M 419 757.5 H 581 M 500 757.5 V 770" fill="none" stroke="#8EAABB" stroke-width="4.2" />
+      <use href="#local-vias" x="500" y="762.5" xlink:href="#local-vias" />
+      <rect x="490" y="767" width="20" height="9" fill="#667D83" stroke="#ABC1BB" stroke-width="0.75" />
+      <text x="518" y="776" class="mono" font-size="12" fill="#ADBFBD">VSS</text>
+    </g>
+    <g id="thermometer-capacitor-bank" data-unit-count="15">
+      <title>Fifteen equal differential switched-capacitor cells</title>
+      <text x="132" y="783" class="sans" font-size="16.5" fill="#DAE4E1" font-weight="500">Switched-capacitor bank</text>
+      <text x="867" y="783" class="mono" font-size="11.5" fill="#ADBFBD" text-anchor="end" letter-spacing="1.3">15 UNITS</text>
+      <g id="unit-01" data-select="T1" transform="translate(150 824)">
+        <title>Unit capacitor cell 1, controlled by T1</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-02" data-select="T2" transform="translate(200 824)">
+        <title>Unit capacitor cell 2, controlled by T2</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-03" data-select="T3" transform="translate(250 824)">
+        <title>Unit capacitor cell 3, controlled by T3</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-04" data-select="T4" transform="translate(300 824)">
+        <title>Unit capacitor cell 4, controlled by T4</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-05" data-select="T5" transform="translate(350 824)">
+        <title>Unit capacitor cell 5, controlled by T5</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-06" data-select="T6" transform="translate(400 824)">
+        <title>Unit capacitor cell 6, controlled by T6</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-07" data-select="T7" transform="translate(450 824)">
+        <title>Unit capacitor cell 7, controlled by T7</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-08" data-select="T8" transform="translate(500 824)">
+        <title>Unit capacitor cell 8, controlled by T8</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-09" data-select="T9" transform="translate(550 824)">
+        <title>Unit capacitor cell 9, controlled by T9</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-10" data-select="T10" transform="translate(600 824)">
+        <title>Unit capacitor cell 10, controlled by T10</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-11" data-select="T11" transform="translate(650 824)">
+        <title>Unit capacitor cell 11, controlled by T11</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-12" data-select="T12" transform="translate(700 824)">
+        <title>Unit capacitor cell 12, controlled by T12</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-13" data-select="T13" transform="translate(750 824)">
+        <title>Unit capacitor cell 13, controlled by T13</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-14" data-select="T14" transform="translate(800 824)">
+        <title>Unit capacitor cell 14, controlled by T14</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+      <g id="unit-15" data-select="T15" transform="translate(850 824)">
+        <title>Unit capacitor cell 15, controlled by T15</title>
+        <use href="#switched-unit" xlink:href="#switched-unit" />
+      </g>
+    </g>
+    <g id="thermometer-decoder" data-input-bits="4" data-outputs="15">
+      <title>Binary-to-thermometer decoder. Output Ti is high when unsigned input D is at least i.</title>
+      <rect x="124" y="912" width="752" height="79" fill="#1E2D33" stroke="#74878C" stroke-width="1.2" />
+      <rect x="130" y="937" width="740" height="38" fill="#273735" stroke="#446256" stroke-width="0.8" />
+      <g id="thermometer-01" data-threshold="1">
+        <path d="M 150 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="150" y="877" xlink:href="#local-vias" />
+        <rect x="146.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="155.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T1</text>
+      </g>
+      <g id="logic-slice-01" data-function="(D3 OR (D2 OR (D1 OR D0)))" transform="translate(150 0)">
+        <title>T1 = (D3 OR (D2 OR (D1 OR D0)))</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-7.35" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -8.7 947 L -8.7 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-9.2" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-9.2" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-2.75" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -4.1 947 L -4.1 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-4.6" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-4.6" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-02" data-threshold="2">
+        <path d="M 200 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="200" y="877" xlink:href="#local-vias" />
+        <rect x="196.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="205.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T2</text>
+      </g>
+      <g id="logic-slice-02" data-function="(D3 OR (D2 OR D1))" transform="translate(200 0)">
+        <title>T2 = (D3 OR (D2 OR D1))</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="16.8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="16.8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-7.35" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -8.7 947 L -8.7 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-9.2" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-9.2" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-03" data-threshold="3">
+        <path d="M 250 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="250" y="877" xlink:href="#local-vias" />
+        <rect x="246.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="255.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T3</text>
+      </g>
+      <g id="logic-slice-03" data-function="(D3 OR (D2 OR (D1 AND D0)))" transform="translate(250 0)">
+        <title>T3 = (D3 OR (D2 OR (D1 AND D0)))</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-7.35" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -8.7 947 L -8.7 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-9.2" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-9.2" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-2.75" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -4.1 947 L -4.1 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-4.6" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-4.6" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-04" data-threshold="4">
+        <path d="M 300 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="300" y="877" xlink:href="#local-vias" />
+        <rect x="296.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="305.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T4</text>
+      </g>
+      <g id="logic-slice-04" data-function="(D3 OR D2)" transform="translate(300 0)">
+        <title>T4 = (D3 OR D2)</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="12.2" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="12.2" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-05" data-threshold="5">
+        <path d="M 350 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="350" y="877" xlink:href="#local-vias" />
+        <rect x="346.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="355.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T5</text>
+      </g>
+      <g id="logic-slice-05" data-function="(D3 OR (D2 AND (D1 OR D0)))" transform="translate(350 0)">
+        <title>T5 = (D3 OR (D2 AND (D1 OR D0)))</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-7.35" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -8.7 947 L -8.7 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-9.2" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-9.2" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-2.75" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -4.1 947 L -4.1 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-4.6" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-4.6" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-06" data-threshold="6">
+        <path d="M 400 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="400" y="877" xlink:href="#local-vias" />
+        <rect x="396.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="405.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T6</text>
+      </g>
+      <g id="logic-slice-06" data-function="(D3 OR (D2 AND D1))" transform="translate(400 0)">
+        <title>T6 = (D3 OR (D2 AND D1))</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="16.8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="16.8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-7.35" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -8.7 947 L -8.7 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-9.2" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-9.2" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-07" data-threshold="7">
+        <path d="M 450 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="450" y="877" xlink:href="#local-vias" />
+        <rect x="446.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="455.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T7</text>
+      </g>
+      <g id="logic-slice-07" data-function="(D3 OR (D2 AND (D1 AND D0)))" transform="translate(450 0)">
+        <title>T7 = (D3 OR (D2 AND (D1 AND D0)))</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-7.35" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -8.7 947 L -8.7 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-9.2" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-9.2" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-2.75" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -4.1 947 L -4.1 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-4.6" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-4.6" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-08" data-threshold="8">
+        <path d="M 500 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="500" y="877" xlink:href="#local-vias" />
+        <rect x="496.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="505.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T8</text>
+      </g>
+      <g id="logic-slice-08" data-function="D3" transform="translate(500 0)">
+        <title>T8 = D3</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="7.6" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="7.6" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-09" data-threshold="9">
+        <path d="M 550 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="550" y="877" xlink:href="#local-vias" />
+        <rect x="546.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="555.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T9</text>
+      </g>
+      <g id="logic-slice-09" data-function="(D3 AND (D2 OR (D1 OR D0)))" transform="translate(550 0)">
+        <title>T9 = (D3 AND (D2 OR (D1 OR D0)))</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-7.35" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -8.7 947 L -8.7 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-9.2" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-9.2" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-2.75" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -4.1 947 L -4.1 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-4.6" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-4.6" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-10" data-threshold="10">
+        <path d="M 600 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="600" y="877" xlink:href="#local-vias" />
+        <rect x="596.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="605.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T10</text>
+      </g>
+      <g id="logic-slice-10" data-function="(D3 AND (D2 OR D1))" transform="translate(600 0)">
+        <title>T10 = (D3 AND (D2 OR D1))</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="16.8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="16.8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-7.35" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -8.7 947 L -8.7 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-9.2" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-9.2" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-11" data-threshold="11">
+        <path d="M 650 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="650" y="877" xlink:href="#local-vias" />
+        <rect x="646.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="655.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T11</text>
+      </g>
+      <g id="logic-slice-11" data-function="(D3 AND (D2 OR (D1 AND D0)))" transform="translate(650 0)">
+        <title>T11 = (D3 AND (D2 OR (D1 AND D0)))</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-7.35" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -8.7 947 L -8.7 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-9.2" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-9.2" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-2.75" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -4.1 947 L -4.1 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-4.6" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-4.6" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-12" data-threshold="12">
+        <path d="M 700 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="700" y="877" xlink:href="#local-vias" />
+        <rect x="696.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="705.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T12</text>
+      </g>
+      <g id="logic-slice-12" data-function="(D3 AND D2)" transform="translate(700 0)">
+        <title>T12 = (D3 AND D2)</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="12.2" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="12.2" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-13" data-threshold="13">
+        <path d="M 750 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="750" y="877" xlink:href="#local-vias" />
+        <rect x="746.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="755.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T13</text>
+      </g>
+      <g id="logic-slice-13" data-function="(D3 AND (D2 AND (D1 OR D0)))" transform="translate(750 0)">
+        <title>T13 = (D3 AND (D2 AND (D1 OR D0)))</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-7.35" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -8.7 947 L -8.7 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-9.2" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-9.2" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-2.75" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -4.1 947 L -4.1 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-4.6" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-4.6" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-14" data-threshold="14">
+        <path d="M 800 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="800" y="877" xlink:href="#local-vias" />
+        <rect x="796.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="805.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T14</text>
+      </g>
+      <g id="logic-slice-14" data-function="(D3 AND (D2 AND D1))" transform="translate(800 0)">
+        <title>T14 = (D3 AND (D2 AND D1))</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="16.8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="16.8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-7.35" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -8.7 947 L -8.7 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-9.2" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-9.2" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <g id="thermometer-15" data-threshold="15">
+        <path d="M 850 877 V 915" fill="none" stroke="#A38BB0" stroke-width="2.15" />
+        <use href="#local-vias" x="850" y="877" xlink:href="#local-vias" />
+        <rect x="846.2" y="909" width="7.6" height="6.3" fill="#AD95B2" stroke="#D1BCCB" stroke-width="0.6" />
+        <text x="855.4" y="898" class="mono" font-size="10" fill="#C8C1CE">T15</text>
+      </g>
+      <g id="logic-slice-15" data-function="(D3 AND (D2 AND (D1 AND D0)))" transform="translate(850 0)">
+        <title>T15 = (D3 AND (D2 AND (D1 AND D0)))</title>
+        <path d="M -24.8 938 L -24.8 974" fill="none" stroke="#52645D" stroke-width="0.7" />
+        <rect x="-19" y="943" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="943" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-19" y="962" width="21.4" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="11.5" y="962" width="8" height="7" fill="#4C6F5E" stroke="#71917A" stroke-width="0.45" />
+        <rect x="-16.55" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -17.9 947 L -17.9 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-18.4" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-18.4" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-11.95" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -13.3 947 L -13.3 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-13.8" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-13.8" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-7.35" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -8.7 947 L -8.7 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-9.2" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-9.2" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-2.75" y="941.5" width="1.3" height="28.6" fill="#AA8EA8" />
+        <path d="M -4.1 947 L -4.1 951.8" fill="none" stroke="#91A4A4" stroke-width="0.85" />
+        <rect x="-4.6" y="945.7" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="-4.6" y="964.5" width="1.1" height="1.1" fill="#C3CFBC" />
+        <rect x="15" y="941.5" width="1.4" height="28.6" fill="#B799AF" />
+        <path d="M 17.7 946 V 956 H 6 V 965 H 1" fill="none" stroke="#91A4A4" stroke-width="1.15" />
+        <path d="M 18 966 V 970 H 22 V 939" fill="none" stroke="#7D9298" stroke-width="0.95" />
+      </g>
+      <path d="M 122 939 L 875 939" fill="none" stroke="#8FA4AA" stroke-width="2.4" />
+      <path d="M 125 973 L 878 973" fill="none" stroke="#80949C" stroke-width="2.4" />
+      <text x="115" y="943" class="mono" font-size="11" fill="#ADBFBD" text-anchor="end">VDD</text>
+      <text x="886" y="977" class="mono" font-size="11" fill="#ADBFBD">VSS</text>
+      <use href="#local-vias" x="124" y="939" xlink:href="#local-vias" />
+      <use href="#local-vias" x="876" y="973" xlink:href="#local-vias" />
+      <text x="140" y="930" class="sans" font-size="15.5" fill="#DAE4E1" font-weight="500">4-to-15 thermometer decoder</text>
+      <g id="binary-input-bus">
+        <path d="M 139 980 L 861 980" fill="none" stroke="#8F7D99" stroke-width="1.1" />
+        <path d="M 139 982.5 L 861 982.5" fill="none" stroke="#8F7D99" stroke-width="1.1" />
+        <path d="M 139 985 L 861 985" fill="none" stroke="#8F7D99" stroke-width="1.1" />
+        <path d="M 139 987.5 L 861 987.5" fill="none" stroke="#8F7D99" stroke-width="1.1" />
+        <path d="M 286 987.5 V 1018" fill="none" stroke="#AC93B6" stroke-width="2.5" />
+        <use href="#local-vias" x="286" y="987.5" xlink:href="#local-vias" />
+        <rect x="273.5" y="1015" width="25" height="15" fill="#675B71" stroke="#B5A1C0" stroke-width="0.95" />
+        <use href="#pin-vias" x="286" y="1022.5" xlink:href="#pin-vias" />
+        <text x="286" y="1046" class="mono" font-size="13" fill="#D0C2D5" text-anchor="middle">D[3]</text>
+        <path d="M 429 985.0 V 1018" fill="none" stroke="#AC93B6" stroke-width="2.5" />
+        <use href="#local-vias" x="429" y="985" xlink:href="#local-vias" />
+        <rect x="416.5" y="1015" width="25" height="15" fill="#675B71" stroke="#B5A1C0" stroke-width="0.95" />
+        <use href="#pin-vias" x="429" y="1022.5" xlink:href="#pin-vias" />
+        <text x="429" y="1046" class="mono" font-size="13" fill="#D0C2D5" text-anchor="middle">D[2]</text>
+        <path d="M 572 982.5 V 1018" fill="none" stroke="#AC93B6" stroke-width="2.5" />
+        <use href="#local-vias" x="572" y="982.5" xlink:href="#local-vias" />
+        <rect x="559.5" y="1015" width="25" height="15" fill="#675B71" stroke="#B5A1C0" stroke-width="0.95" />
+        <use href="#pin-vias" x="572" y="1022.5" xlink:href="#pin-vias" />
+        <text x="572" y="1046" class="mono" font-size="13" fill="#D0C2D5" text-anchor="middle">D[1]</text>
+        <path d="M 715 980.0 V 1018" fill="none" stroke="#AC93B6" stroke-width="2.5" />
+        <use href="#local-vias" x="715" y="980" xlink:href="#local-vias" />
+        <rect x="702.5" y="1015" width="25" height="15" fill="#675B71" stroke="#B5A1C0" stroke-width="0.95" />
+        <use href="#pin-vias" x="715" y="1022.5" xlink:href="#pin-vias" />
+        <text x="715" y="1046" class="mono" font-size="13" fill="#D0C2D5" text-anchor="middle">D[0]</text>
+      </g>
+    </g>
+  </g>
+  <g id="circuit-and-encoding">
+    <g id="equivalent-tank-circuit">
+      <title>Equivalent differential tank and sustaining transistors</title>
+      <text x="998" y="178" class="sans" font-size="27" fill="#1B292B" font-weight="600" letter-spacing="-0.8">Tank circuit</text>
+      <path d="M 1030 266 L 1030 386" fill="none" stroke="#364A49" stroke-width="2" />
+      <path d="M 1360 266 L 1360 386" fill="none" stroke="#364A49" stroke-width="2" />
+      <text x="1030" y="254" class="mono" font-size="15" fill="#1B292B" font-weight="600">RF+</text>
+      <text x="1360" y="254" class="mono" font-size="15" fill="#1B292B" text-anchor="end" font-weight="600">RF−</text>
+      <text x="1195" y="207" class="mono" font-size="14" fill="#1B292B" text-anchor="middle">VDD</text>
+      <path d="M 1186 218 L 1204 218" fill="none" stroke="#364A49" stroke-width="2.2" />
+      <path d="M 1195 218 L 1195 266" fill="none" stroke="#364A49" stroke-width="1.9" />
+      <path d="M 1030 266 L 1111 266" fill="none" stroke="#364A49" stroke-width="2" />
+      <path d="M 1279 266 L 1360 266" fill="none" stroke="#364A49" stroke-width="2" />
+      <path d="M 1111 266 c 0 -20 28 -20 28 0 c 0 -20 28 -20 28 0 c 0 -20 28 -20 28 0 c 0 -20 28 -20 28 0 c 0 -20 28 -20 28 0 c 0 -20 28 -20 28 0" fill="none" stroke="#A66F37" stroke-width="2.8" stroke-linecap="round" />
+      <circle cx="1195" cy="266" r="3.15" fill="#364A49" />
+      <rect x="1053" y="303" width="284" height="66" fill="none" stroke="#8CA39B" stroke-width="1" stroke-dasharray="4 4" />
+      <rect x="1136" y="294" width="118" height="17" fill="#F5F3EC" />
+      <text x="1195" y="308" class="mono" font-size="13.5" fill="#476F63" text-anchor="middle">15 × unit cell</text>
+      <path d="M 1030 336 L 1099 336" fill="none" stroke="#364A49" stroke-width="2" />
+      <path d="M 1107 336 L 1179 336" fill="none" stroke="#364A49" stroke-width="2" />
+      <path d="M 1211 336 L 1283 336" fill="none" stroke="#364A49" stroke-width="2" />
+      <path d="M 1291 336 L 1360 336" fill="none" stroke="#364A49" stroke-width="2" />
+      <path d="M 1099 324 L 1099 348" fill="none" stroke="#32776C" stroke-width="2.7" />
+      <path d="M 1107 324 L 1107 348" fill="none" stroke="#32776C" stroke-width="2.7" />
+      <path d="M 1283 324 L 1283 348" fill="none" stroke="#32776C" stroke-width="2.7" />
+      <path d="M 1291 324 L 1291 348" fill="none" stroke="#32776C" stroke-width="2.7" />
+      <circle cx="1179" cy="336" r="3.3" fill="#F5F3EC" stroke="#364A49" stroke-width="1.9" />
+      <circle cx="1211" cy="336" r="3.3" fill="#F5F3EC" stroke="#364A49" stroke-width="1.9" />
+      <path d="M 1181 334.5 L 1207 320" fill="none" stroke="#364A49" stroke-width="2.1" />
+      <text x="1195" y="357" class="mono" font-size="14.5" fill="#805D83" text-anchor="middle">Tᵢ</text>
+      <circle cx="1030" cy="336" r="3.6" fill="#364A49" />
+      <circle cx="1360" cy="336" r="3.6" fill="#364A49" />
+      <path d="M 1030 386 L 1089 386 L 1089 407 L 1100 407" fill="none" stroke="#364A49" stroke-width="2" />
+      <path d="M 1100 436 L 1089 436 L 1089 451 L 1195 451" fill="none" stroke="#364A49" stroke-width="2" />
+      <path d="M 1100 405.5 L 1100 437.5" fill="none" stroke="#364A49" stroke-width="3.4" />
+      <path d="M 1107 408 L 1107 435" fill="none" stroke="#806681" stroke-width="2.2" />
+      <circle cx="1089" cy="386" r="3.1" fill="#364A49" />
+      <path d="M 1360 386 L 1301 386 L 1301 407 L 1290 407" fill="none" stroke="#364A49" stroke-width="2" />
+      <path d="M 1290 436 L 1301 436 L 1301 451 L 1195 451" fill="none" stroke="#364A49" stroke-width="2" />
+      <path d="M 1290 405.5 L 1290 437.5" fill="none" stroke="#364A49" stroke-width="3.4" />
+      <path d="M 1283 408 L 1283 435" fill="none" stroke="#806681" stroke-width="2.2" />
+      <circle cx="1301" cy="386" r="3.1" fill="#364A49" />
+      <path d="M 1089 386 H 1125 L 1244 421 H 1283" fill="none" stroke="#364A49" stroke-width="1.8" />
+      <path d="M 1301 386 H 1265 L 1146 421 H 1107" fill="none" stroke="#F5F3EC" stroke-width="6.5" />
+      <path d="M 1301 386 H 1265 L 1146 421 H 1107" fill="none" stroke="#364A49" stroke-width="1.8" />
+      <circle cx="1195" cy="451" r="3" fill="#364A49" />
+      <path d="M 1195 451 L 1195 461" fill="none" stroke="#364A49" stroke-width="2" />
+      <path d="M 1185 461 L 1205 461" fill="none" stroke="#364A49" stroke-width="2" />
+      <path d="M 1188.5 465 L 1201.5 465" fill="none" stroke="#364A49" stroke-width="1.8" />
+      <path d="M 1192 469 L 1198 469" fill="none" stroke="#364A49" stroke-width="1.6" />
+      <text x="1195" y="491" class="mono" font-size="14" fill="#1B292B" text-anchor="middle">VSS</text>
+    </g>
+    <path d="M 998 519 L 1392 519" fill="none" stroke="#BAC1B8" stroke-width="1" />
+    <g id="thermometer-code-examples">
+      <title>Thermometer code examples for zero, six and fifteen enabled cells</title>
+      <text x="998" y="559" class="sans" font-size="27" fill="#1B292B" font-weight="600" letter-spacing="-0.8">Thermometer code</text>
+      <text x="998" y="588" class="sans" font-size="17" fill="#52625F">Each count enables one more unit cell.</text>
+      <text x="998" y="627" class="mono" font-size="12.5" fill="#52625F">D[3:0]</text>
+      <text x="1092" y="627" class="mono" font-size="12.5" fill="#52625F">T1</text>
+      <text x="1329.6" y="627" class="mono" font-size="12.5" fill="#52625F" text-anchor="end">T15</text>
+      <text x="1392" y="627" class="mono" font-size="12.5" fill="#52625F" text-anchor="end">ON</text>
+      <g id="example-0" data-input="0000" data-enabled="0">
+        <text x="998" y="654" class="mono" font-size="18" fill="#1B292B" letter-spacing="0.8">0000</text>
+        <rect x="1092" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1108.1" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1124.2" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1140.3" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1156.4" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1172.5" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1188.6" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1204.7" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1220.8" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1236.9" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1253" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1269.1" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1285.2" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1301.3" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1317.4" y="640" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <text x="1392" y="654" class="mono" font-size="17.5" fill="#1B292B" text-anchor="end">0</text>
+      </g>
+      <g id="example-6" data-input="0110" data-enabled="6">
+        <text x="998" y="689" class="mono" font-size="18" fill="#1B292B" letter-spacing="0.8">0110</text>
+        <rect x="1092" y="675" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1108.1" y="675" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1124.2" y="675" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1140.3" y="675" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1156.4" y="675" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1172.5" y="675" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1188.6" y="675" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1204.7" y="675" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1220.8" y="675" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1236.9" y="675" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1253" y="675" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1269.1" y="675" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1285.2" y="675" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1301.3" y="675" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <rect x="1317.4" y="675" width="12.2" height="16" fill="#E1E5DC" stroke="#B9C3B8" stroke-width="0.8" />
+        <text x="1392" y="689" class="mono" font-size="17.5" fill="#1B292B" text-anchor="end">6</text>
+      </g>
+      <g id="example-15" data-input="1111" data-enabled="15">
+        <text x="998" y="724" class="mono" font-size="18" fill="#1B292B" letter-spacing="0.8">1111</text>
+        <rect x="1092" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1108.1" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1124.2" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1140.3" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1156.4" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1172.5" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1188.6" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1204.7" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1220.8" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1236.9" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1253" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1269.1" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1285.2" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1301.3" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <rect x="1317.4" y="710" width="12.2" height="16" fill="#388579" stroke="#2B766B" stroke-width="0.8" />
+        <text x="1392" y="724" class="mono" font-size="17.5" fill="#1B292B" text-anchor="end">15</text>
+      </g>
+    </g>
+    <path d="M 998 760 L 1392 760" fill="none" stroke="#BAC1B8" stroke-width="1" />
+    <g id="material-key">
+      <title>Material and contact key</title>
+      <text x="998" y="801" class="sans" font-size="27" fill="#1B292B" font-weight="600" letter-spacing="-0.8">Layer key</text>
+      <g id="layer-sample-1">
+        <rect x="998" y="828" width="53" height="28" fill="#1D2A31" rx="2" />
+        <path d="M 1005 847 H 1018 L 1028 837 H 1044" fill="none" stroke="#E9C895" stroke-width="7" />
+        <path d="M 1005 847 H 1018 L 1028 837 H 1044" fill="none" stroke="#D4A369" stroke-width="5.2" />
+        <text x="1067" y="848" class="sans" font-size="17.5" fill="#1B292B">Top RF metal</text>
+      </g>
+      <g id="layer-sample-2">
+        <rect x="998" y="873" width="53" height="28" fill="#1D2A31" rx="2" />
+        <path d="M 1005 882 H 1018 L 1028 892 H 1044" fill="none" stroke="#AFC3CB" stroke-width="5.4" />
+        <path d="M 1005 882 H 1018 L 1028 892 H 1044" fill="none" stroke="#7996A8" stroke-width="3.7" />
+        <text x="1067" y="893" class="sans" font-size="17.5" fill="#1B292B">Underpass and local metal</text>
+      </g>
+      <g id="layer-sample-3">
+        <rect x="998" y="918" width="53" height="28" fill="#1D2A31" rx="2" />
+        <rect x="1009" y="925" width="27" height="17" fill="#2F6A65" stroke="#8CC1AE" stroke-width="0.9" />
+        <rect x="1014" y="922" width="27" height="17" fill="url(#mim-alloy)" stroke="#ACD7C2" stroke-width="0.75" />
+        <rect x="1014" y="922" width="27" height="17" fill="url(#plate-etch)" />
+        <text x="1067" y="938" class="sans" font-size="17.5" fill="#1B292B">MIM capacitor plates</text>
+      </g>
+      <g id="layer-sample-4">
+        <rect x="998" y="963" width="53" height="28" fill="#1D2A31" rx="2" />
+        <rect x="1007" y="971" width="35" height="12" fill="#688C73" stroke="#9CBC9C" stroke-width="0.8" />
+        <rect x="1012.6" y="967" width="2.8" height="20" fill="#BC99BB" stroke="#D5BDD2" stroke-width="0.45" />
+        <rect x="1022.6" y="967" width="2.8" height="20" fill="#BC99BB" stroke="#D5BDD2" stroke-width="0.45" />
+        <rect x="1032.6" y="967" width="2.8" height="20" fill="#BC99BB" stroke="#D5BDD2" stroke-width="0.45" />
+        <text x="1067" y="983" class="sans" font-size="17.5" fill="#1B292B">Active diffusion and gate</text>
+      </g>
+      <g id="layer-sample-5">
+        <rect x="998" y="1008" width="53" height="28" fill="#1D2A31" rx="2" />
+        <rect x="1012.4" y="1017" width="3.2" height="3.2" fill="#DED9BD" />
+        <rect x="1012.4" y="1023.5" width="3.2" height="3.2" fill="#DED9BD" />
+        <rect x="1019.4" y="1017" width="3.2" height="3.2" fill="#DED9BD" />
+        <rect x="1019.4" y="1023.5" width="3.2" height="3.2" fill="#DED9BD" />
+        <rect x="1026.4" y="1017" width="3.2" height="3.2" fill="#DED9BD" />
+        <rect x="1026.4" y="1023.5" width="3.2" height="3.2" fill="#DED9BD" />
+        <rect x="1033.4" y="1017" width="3.2" height="3.2" fill="#DED9BD" />
+        <rect x="1033.4" y="1023.5" width="3.2" height="3.2" fill="#DED9BD" />
+        <text x="1067" y="1028" class="sans" font-size="17.5" fill="#1B292B">Via array</text>
+      </g>
+    </g>
+  </g>
+</svg>
