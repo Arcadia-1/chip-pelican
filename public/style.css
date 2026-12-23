@@ -189,35 +189,30 @@ a { color: inherit; text-decoration: none; }
 }
 .prompt-inner {
   display: flex;
-  align-items: center;
-  gap: 0.65rem;
+  flex-direction: column;
   border-radius: 12px;
   background: rgb(255 255 255 / 0.96);
-  padding: 0.4rem 0.85rem 0.4rem 0.44rem;
+  overflow: hidden;
+}
+.prompt-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.34rem 0.85rem 0.34rem 0.42rem;
   min-width: 0;
 }
-.prompt-seg {
-  flex-shrink: 0;
-  padding: 2px;
-  border-radius: 9px;
-}
-.prompt-seg .seg-btn {
-  padding: 0.24rem 0.62rem;
-  font-size: 0.75rem;
-  border-radius: 7px;
+.prompt-row + .prompt-row {
+  border-top: 1px solid var(--line);
 }
 .prompt-text {
   flex: 1;
   min-width: 0;
   font-family: var(--sans);
-  font-size: 0.94rem;
+  font-size: 0.92rem;
   font-weight: 650;
   letter-spacing: -0.015em;
   line-height: 1.35;
   color: #090e18;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 .btn-copy {
   flex-shrink: 0;
@@ -225,9 +220,9 @@ a { color: inherit; text-decoration: none; }
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  padding: 0.34rem 0.78rem;
+  padding: 0.28rem 0.72rem;
   border-radius: 8px;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 650;
   background: #f1f4f9;
   border-color: var(--line-strong);
@@ -953,7 +948,7 @@ a { color: inherit; text-decoration: none; }
 .pk-media {
   position: relative;
   aspect-ratio: 4 / 3;
-  max-height: clamp(300px, 52vh, 540px);
+  max-height: clamp(280px, 48vh, 520px);
   width: 100%;
   border-radius: 13px;
   overflow: hidden;

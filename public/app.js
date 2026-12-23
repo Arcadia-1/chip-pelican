@@ -3,7 +3,6 @@ const PROMPTS = {
   virtuoso: "Generate an virtuoso layout style SVG of a 4-bit thermometer-coded 3-turn octagonal LC DCO chip layout.",
 };
 const PROMPT_TEXT = PROMPTS.standard;
-let activePromptKey = "standard";
 
 const TIER_ORDER = ["S", "A", "B", "C", "D", "F"];
 const PROVIDER_ORDER = ["OpenAI", "Google", "Anthropic", "China"];
@@ -1685,34 +1684,21 @@ async function init() {
     }
   }
 
-  // Prompt variant switcher (Standard / Virtuoso) + Copy Prompt
-  const promptTextEl = document.getElementById("prompt-text");
-  document.querySelectorAll("[data-prompt-key]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const key = btn.dataset.promptKey;
-      if (!PROMPTS[key]) return;
-      activePromptKey = key;
-      document.querySelectorAll("[data-prompt-key]").forEach((b) => {
-        const active = b === btn;
-        b.classList.toggle("is-active", active);
-        b.setAttribute("aria-selected", String(active));
-      });
-      if (promptTextEl) promptTextEl.textContent = PROMPTS[key];
+  // Copy prompt buttons (both Standard and Virtuoso rows shown directly)
+  document.querySelectorAll("[data-copy-prompt]").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const lbl = btn.querySelector(".copy-prompt-label") || btn;
+      const key = btn.dataset.copyPrompt;
+      const text = PROMPTS[key] || PROMPT_TEXT;
+      btn.blur();
+      try {
+        await navigator.clipboard.writeText(text);
+        lbl.textContent = "Copied ✓";
+        setTimeout(() => { lbl.textContent = "Copy Prompt"; }, 1400);
+      } catch {
+        lbl.textContent = "Copy Prompt";
+      }
     });
-  });
-
-  document.getElementById("copy-prompt-btn").addEventListener("click", async (e) => {
-    const btn = e.currentTarget;
-    const lbl = btn.querySelector(".copy-prompt-label") || btn;
-    btn.blur();
-    const text = PROMPTS[activePromptKey] || PROMPT_TEXT;
-    try {
-      await navigator.clipboard.writeText(text);
-      lbl.textContent = "Copied ✓";
-      setTimeout(() => { lbl.textContent = "Copy Prompt"; }, 1400);
-    } catch {
-      lbl.textContent = "Copy Prompt";
-    }
   });
 
   // View switch (scoped strictly to [data-view] so modal & tier-mode segmented controls stay independent)

@@ -31,8 +31,8 @@
   <meta name="twitter:description" content="Generate an SVG of a 4-bit thermometer-coded 3-turn octagonal LC DCO chip layout. Frontier LLMs compared side by side with raw SVGs and blind voting.">
   <meta name="twitter:image" content="https://pelican.tokenzhang.com/og-card-v2.png">
 
-  <link rel="stylesheet" href="/style.css?v=28">
-  <link rel="preload" as="script" href="/app.js?v=28">
+  <link rel="stylesheet" href="/style.css?v=29">
+  <link rel="preload" as="script" href="/app.js?v=29">
 </head>
 <body>
   <div class="bg-fx" aria-hidden="true"></div>
@@ -57,15 +57,20 @@
     <section class="hero">
       <div class="prompt-card">
         <div class="prompt-inner">
-          <button class="btn btn-copy" id="copy-prompt-btn" type="button" title="Copy selected prompt to clipboard">
-            <svg class="copy-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-            <span class="copy-prompt-label">Copy Prompt</span>
-          </button>
-          <div class="segmented prompt-seg" role="tablist" aria-label="Prompt variant">
-            <button class="seg-btn is-active" type="button" data-prompt-key="standard" aria-selected="true">Standard</button>
-            <button class="seg-btn" type="button" data-prompt-key="virtuoso" aria-selected="false">Virtuoso</button>
+          <div class="prompt-row">
+            <button class="btn btn-copy" data-copy-prompt="standard" type="button" title="Copy standard prompt">
+              <svg class="copy-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span class="copy-prompt-label">Copy Prompt</span>
+            </button>
+            <span class="prompt-text">Generate an SVG of a 4-bit thermometer-coded 3-turn octagonal LC DCO chip layout.</span>
           </div>
-          <span class="prompt-text" id="prompt-text">Generate an SVG of a 4-bit thermometer-coded 3-turn octagonal LC DCO chip layout.</span>
+          <div class="prompt-row">
+            <button class="btn btn-copy" data-copy-prompt="virtuoso" type="button" title="Copy Virtuoso-style prompt">
+              <svg class="copy-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              <span class="copy-prompt-label">Copy Prompt</span>
+            </button>
+            <span class="prompt-text">Generate an virtuoso layout style SVG of a 4-bit thermometer-coded 3-turn octagonal LC DCO chip layout.</span>
+          </div>
         </div>
       </div>
     </section>
@@ -234,6 +239,6 @@
   <div class="ctx-menu" id="img-ctx-menu" role="menu" hidden></div>
   <div class="toast" id="site-toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="/app.js?v=28" defer></script>
+  <script src="/app.js?v=29" defer></script>
 </body>
 </html>
