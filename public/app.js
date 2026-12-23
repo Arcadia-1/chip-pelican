@@ -1,4 +1,9 @@
-const PROMPT_TEXT = "Generate an SVG of a 4-bit thermometer-coded 3-turn octagonal LC DCO chip layout.";
+const PROMPTS = {
+  standard: "Generate an SVG of a 4-bit thermometer-coded 3-turn octagonal LC DCO chip layout.",
+  virtuoso: "Generate an virtuoso layout style SVG of a 4-bit thermometer-coded 3-turn octagonal LC DCO chip layout.",
+};
+const PROMPT_TEXT = PROMPTS.standard;
+let activePromptKey = "standard";
 
 const TIER_ORDER = ["S", "A", "B", "C", "D", "F"];
 const PROVIDER_ORDER = ["OpenAI", "Google", "Anthropic", "China"];
@@ -7,7 +12,7 @@ const PROVIDER_DISPLAY_ORDER = {
   OpenAI: ["gpt-6-1-terra", "gpt-6-2-sol", "gpt-6-2-astra", "gpt-6-3-astra"],
   Google: ["gemini-3.5-flash-lite", "gemini-4-hydrogen-extra", "gemini-4-neon-extra", "gemini-4-carbon"],
   Anthropic: [
-    "claude-opus-4-5", "claude-opus-4-7", "claude-opus-4-8", "claude-opus-5-5", "claude-opus-5-6",
+    "claude-opus-4-5", "claude-opus-4-7", "claude-opus-4-8", "claude-opus-5-5", "claude-opus-5-6", "claude-opus-5-6-virtuoso",
     "claude-fable-5", "claude-fable-5-1", "claude-fable-5-2", "claude-haiku-5-5", "claude-sonnet-5-5", "claude-sonnet-5-6"
   ],
   China: ["deepseek-v41f-1214", "minimax-m4", "qwen-4-max", "glm-5-4", "kimi-k31-pro", "kimi-k32-flash", "doubao-2-2-turbo"],
@@ -503,7 +508,7 @@ async function loadVisitStats() {
 }
 
 const CACHE_KEYS = {
-  models: "pelican-cache-models-v2",
+  models: "pelican-cache-models-v3",
   state: "pelican-cache-state-v1",
   pkPair: "pelican-cache-pkpair-v1",
 };
@@ -1680,13 +1685,29 @@ async function init() {
     }
   }
 
-  // Copy prompt
+  // Prompt variant switcher (Standard / Virtuoso) + Copy Prompt
+  const promptTextEl = document.getElementById("prompt-text");
+  document.querySelectorAll("[data-prompt-key]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const key = btn.dataset.promptKey;
+      if (!PROMPTS[key]) return;
+      activePromptKey = key;
+      document.querySelectorAll("[data-prompt-key]").forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle("is-active", active);
+        b.setAttribute("aria-selected", String(active));
+      });
+      if (promptTextEl) promptTextEl.textContent = PROMPTS[key];
+    });
+  });
+
   document.getElementById("copy-prompt-btn").addEventListener("click", async (e) => {
     const btn = e.currentTarget;
     const lbl = btn.querySelector(".copy-prompt-label") || btn;
     btn.blur();
+    const text = PROMPTS[activePromptKey] || PROMPT_TEXT;
     try {
-      await navigator.clipboard.writeText(PROMPT_TEXT);
+      await navigator.clipboard.writeText(text);
       lbl.textContent = "Copied ✓";
       setTimeout(() => { lbl.textContent = "Copy Prompt"; }, 1400);
     } catch {
@@ -2022,7 +2043,8 @@ const FAMILY_PRESETS = {
 };
 
 const SAME_FAMILY_PARTNER = {
-  "claude-opus-5-6": "claude-opus-5-5",
+  "claude-opus-5-6-virtuoso": "claude-opus-5-6",
+  "claude-opus-5-6": "claude-opus-5-6-virtuoso",
   "claude-opus-5-5": "claude-opus-5-6",
   "claude-sonnet-5-6": "claude-sonnet-5-5",
   "claude-sonnet-5-5": "claude-sonnet-5-6",
@@ -2448,7 +2470,8 @@ async function renderCompareCollage(models, count) {
   ctx.fillStyle = fgMuted;
   ctx.textBaseline = "middle";
   ctx.textAlign = "left";
-  ctx.fillText(`"${PROMPT_TEXT}"`, minX + 4, fy);
+  const footerPrompt = models.every((m) => m.id.endsWith("-virtuoso")) ? PROMPTS.virtuoso : PROMPT_TEXT;
+  ctx.fillText(`"${footerPrompt}"`, minX + 4, fy);
   ctx.font = `650 20px "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace`;
   ctx.textAlign = "right";
   ctx.fillText("pelican.tokenzhang.com", maxX - 4, fy);

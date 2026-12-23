@@ -2,6 +2,7 @@ const VALID_MODELS = new Set([
   "gpt-6-3-astra",
   "gemini-4-carbon",
   "claude-opus-5-6",
+  "claude-opus-5-6-virtuoso",
   "claude-sonnet-5-6",
   "gemini-4-neon-extra",
   "gemini-4-hydrogen-extra",

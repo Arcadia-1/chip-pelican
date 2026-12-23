@@ -54,6 +54,24 @@
     "note": "Illustrative 512×844 μm layout (not PDK/LVS-verified). Vertical 15+2 dummy MOM cap ladder sandwiched between parallel P/N spines, side-entry 4-to-15 decoder (model ran a 16-code script and 106-net geometric self-check), 444 oversized fingers, and 4 zoom insets. Caveats: all 15 control lines cross under the P rail only (asymmetric P/N environment) and T1-T15 are ordered linearly without gradient cancellation."
   },
   {
+    "id": "claude-opus-5-6-virtuoso",
+    "name": "Claude Opus 5.6 (Virtuoso)",
+    "provider": "Anthropic",
+    "tier": "A",
+    "kb": 441,
+    "w": 1552,
+    "h": 1376,
+    "bg": "#000000",
+    "tags": [
+      "Virtuoso Prompt",
+      "LSW Stipple Layers",
+      "15+2 Sandwiched Caps",
+      "Mirrored RF Buffers",
+      "ESD + MOS Decap"
+    ],
+    "note": "Generated with the Virtuoso layout-style prompt (illustrative 720×790 μm layout, not PDK/DRC/LVS-verified). Authentic Virtuoso LSW stipple layer palette (OD/PO/M1–M5/CTM/TM/V1–V5/INDDMY) on a μm grid, symmetric 3-turn octagonal CT inductor with PGS, vertical 15+2 unary MIM cap bank sandwiched between OUTP/OUTN, gate-level 4:15 decoder, mirrored BUF_P/BUF_N, 4 MOS decap arrays, ESD pad diodes, and full pad/seal ring."
+  },
+  {
     "id": "claude-sonnet-5-6",
     "name": "Claude Sonnet 5.6",
     "provider": "Anthropic",
