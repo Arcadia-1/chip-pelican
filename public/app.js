@@ -2426,11 +2426,11 @@ async function renderCompareCollage(models, count) {
 
     const label = p.model.name;
     let fontSize = count === 2 ? 34 : 30;
-    ctx.font = `700 ${fontSize}px "Geist", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif`;
+    ctx.font = `700 ${fontSize}px "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif`;
     const maxTitleW = p.cardW - 44;
     while (ctx.measureText(label).width > maxTitleW && fontSize > 20) {
       fontSize -= 2;
-      ctx.font = `700 ${fontSize}px "Geist", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif`;
+      ctx.font = `700 ${fontSize}px "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif`;
     }
     ctx.fillStyle = fgTitle;
     ctx.textAlign = "center";
@@ -2452,13 +2452,13 @@ async function renderCompareCollage(models, count) {
   const minX = Math.min(...boxes.map((b) => b.x));
   const maxX = Math.max(...boxes.map((b) => b.x + b.w));
   const fy = H - pad - Math.round(footerH / 2) + 12;
-  ctx.font = `500 20px "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace`;
+  ctx.font = `500 20px "Google Sans Code", ui-monospace, SFMono-Regular, Menlo, monospace`;
   ctx.fillStyle = fgMuted;
   ctx.textBaseline = "middle";
   ctx.textAlign = "left";
   const footerPrompt = models.every((m) => m.id.endsWith("-virtuoso")) ? PROMPTS.virtuoso : PROMPT_TEXT;
   ctx.fillText(`"${footerPrompt}"`, minX + 4, fy);
-  ctx.font = `650 20px "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace`;
+  ctx.font = `650 20px "Google Sans Code", ui-monospace, SFMono-Regular, Menlo, monospace`;
   ctx.textAlign = "right";
   ctx.fillText("pelican.tokenzhang.com", maxX - 4, fy);
 
@@ -2628,14 +2628,14 @@ async function renderTierListPngBlob() {
     ctx.fillRect(pad + badgeW - 12, y, 12, rh);
     ctx.restore();
 
-    ctx.font = `800 84px "Geist", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif`;
+    ctx.font = `800 84px "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif`;
     ctx.fillStyle = spec.fg;
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
     ctx.fillText(tier, pad + badgeW / 2, y + rh / 2 + 2);
 
     if (!subrows.length) {
-      ctx.font = `500 26px "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace`;
+      ctx.font = `500 26px "Google Sans Code", ui-monospace, SFMono-Regular, Menlo, monospace`;
       ctx.fillStyle = "#64748b";
       ctx.textAlign = "left";
       const sPngEmpty = mineActive
@@ -2668,10 +2668,10 @@ async function renderTierListPngBlob() {
         ctx.fillRect(cx, sy + hdrH - 1.5, cw, 1.5);
 
         let fsize = Math.round(hdrH * 0.52);
-        ctx.font = `700 ${fsize}px "Geist", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif`;
+        ctx.font = `700 ${fsize}px "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif`;
         while (ctx.measureText(t.m.name).width > cw - 18 && fsize > 14) {
           fsize -= 1;
-          ctx.font = `700 ${fsize}px "Geist", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif`;
+          ctx.font = `700 ${fsize}px "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif`;
         }
         ctx.fillStyle = "#0f172a";
         ctx.textAlign = "center";
@@ -2706,12 +2706,12 @@ async function renderTierListPngBlob() {
 
   // Subtle footer strip
   const fy = H - pad - Math.round(footerH / 2) + 12;
-  ctx.font = `500 22px "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace`;
+  ctx.font = `500 22px "Google Sans Code", ui-monospace, SFMono-Regular, Menlo, monospace`;
   ctx.fillStyle = "#64748b";
   ctx.textBaseline = "middle";
   ctx.textAlign = "left";
   ctx.fillText(`"${PROMPT_TEXT}"`, pad + 4, fy);
-  ctx.font = `650 22px "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace`;
+  ctx.font = `650 22px "Google Sans Code", ui-monospace, SFMono-Regular, Menlo, monospace`;
   ctx.textAlign = "right";
   ctx.fillText(mineActive ? "My Ranking · pelican.tokenzhang.com" : "pelican.tokenzhang.com", W - pad - 4, fy);
 

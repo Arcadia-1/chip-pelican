@@ -13,10 +13,8 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Geist+Mono:wght@400..600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet"></noscript>
+  <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/gsc-latin.woff2" as="font" type="font/woff2" crossorigin>
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="pelican.tokenzhang.com">
@@ -31,8 +29,8 @@
   <meta name="twitter:description" content="Generate an SVG of a 4-bit thermometer-coded 3-turn octagonal LC DCO chip layout. Frontier LLMs compared side by side with raw SVGs and blind voting.">
   <meta name="twitter:image" content="https://pelican.tokenzhang.com/og-card-v2.png">
 
-  <link rel="stylesheet" href="/style.css?v=30">
-  <link rel="preload" as="script" href="/app.js?v=29">
+  <link rel="stylesheet" href="/style.css?v=31">
+  <link rel="preload" as="script" href="/app.js?v=31">
 </head>
 <body>
   <div class="bg-fx" aria-hidden="true"></div>
@@ -126,22 +124,13 @@
 
   <footer class="site-footer">
     <div class="footer-inner">
-      <div class="footer-brand">
-        <svg viewBox="0 0 64 64" fill="none" aria-hidden="true">
-<defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c9f6e"/><stop offset=".55" stop-color="#0ea5e9"/><stop offset="1" stop-color="#6366f1"/></linearGradient></defs>
-<rect width="64" height="64" rx="15" fill="url(#lg2)"/>
-<path d="M12.5 62 C8.5 49 16.69 49 16.69 37.24 L8.56 27.98 L9.37 16.36 L17.69 9.18 L27.97 9.99 L34.20 17.36 L33.39 26.31 L26.97 31.59 L19.36 30.78 L15.03 25.30 L15.84 19.03 L20.37 15.65 L25.30 16.46 L27.73 20.04 L26.93 23.63" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M39 13.2 L61 23.6 C61.9 24.7 61.2 26 60 26 L40.5 26 Z" fill="#fff"/>
-<path d="M41.5 28.2 L59.2 28.2 C56.5 41 44.5 46.5 34.6 37.4 L41.5 30.5 Z" fill="#fcd34d"/>
-</svg>
-        <p>© 2026 Chip Pelican</p>
-      </div>
-      <div class="footer-links">
-        <a href="https://razavi-bench.tokenzhang.com/" target="_blank" rel="noopener">Razavi-Bench ↗</a>
-        <a href="https://analog-design-bench.tokenzhang.com/" target="_blank" rel="noopener">Analog Design Bench ↗</a>
-        <a href="https://tokenzhang.com/" target="_blank" rel="noopener">Homepage ↗</a>
+      <span class="footer-copy">© 2026 Zhishuai Zhang · Chip Pelican</span>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="https://github.com/Arcadia-1/chip-pelican" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://chip-arena.com/" target="_blank" rel="noopener">Chip Arena ↗</a>
+        <a href="https://tokenzhang.com/" target="_blank" rel="noopener">tokenzhang.com ↗</a>
         <a class="visit-stats" id="visitStats" href="/analytics" title="Open visitor analytics" hidden aria-live="polite"><span id="visitUniqueVisitors"></span> visitors · <span id="visitPageViews"></span> views</a>
-      </div>
+      </nav>
     </div>
   </footer>
 
@@ -239,6 +228,6 @@
   <div class="ctx-menu" id="img-ctx-menu" role="menu" hidden></div>
   <div class="toast" id="site-toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="/app.js?v=29" defer></script>
+  <script src="/app.js?v=31" defer></script>
 </body>
 </html>
