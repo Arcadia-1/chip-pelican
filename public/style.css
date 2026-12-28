@@ -34,8 +34,6 @@
   --line-strong: #cfd6e2;
   --accent: #0c9f6e;
   --accent-2: #0ea5e9;
-  --accent-3: #6366f1;
-  --grad: linear-gradient(100deg, #0c9f6e 0%, #0ea5e9 52%, #6366f1 100%);
   --sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --mono: "Google Sans Code", ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
   --shadow-sm: 0 1px 2px rgb(13 20 32 / 0.05), 0 2px 8px -2px rgb(13 20 32 / 0.06);
